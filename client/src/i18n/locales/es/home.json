@@ -1,52 +1,84 @@
 {
   "hero": {
-    "title": "Encuentra Tus Palos de Golf Perfectos",
-    "subtitle": "Obtén recomendaciones personalizadas según tu nivel, swing y preferencias",
-    "cta": "Obtener Mis Recomendaciones",
-    "resumeCta": "Resume Quiz",
-    "lastSession": "Last completed fitting: {{date}}"
+    "title": "Encuentra tus palos de golf ideales",
+    "subtitle": "Recibe recomendaciones personalizadas según tu nivel, tu swing y tus preferencias",
+    "cta": "Ver mis recomendaciones",
+    "resumeCta": "Continuar test",
+    "lastSession": "Último fitting completado: {{date}}",
+    "quickFitCta": "Fitting rápido (60 s)",
+    "eyebrow": "Fitting de palos con tus propios datos"
   },
   "features": {
-    "title": "¿Por Qué Usar GolfClub Finder?",
+    "title": "¿Por qué usar GolfClub Finder?",
     "personalized": {
-      "title": "Recomendaciones Personalizadas",
-      "description": "Nuestro algoritmo analiza tu nivel, velocidad de swing y objetivos para encontrar los mejores palos."
+      "title": "Recomendaciones personalizadas",
+      "description": "Nuestro algoritmo analiza tu nivel, tu velocidad de swing y tus objetivos para encontrar los palos que mejor te van."
     },
     "comprehensive": {
-      "title": "Base de Datos Completa",
-      "description": "Explora más de 60 palos de marcas como TaylorMade, Callaway, Titleist, Ping y más."
+      "title": "Base de datos completa",
+      "description": "Explora más de 60 palos de las mejores marcas: TaylorMade, Callaway, Titleist, Ping y más."
     },
     "expert": {
-      "title": "Análisis de Nivel Experto",
-      "description": "Cada recomendación incluye razones detalladas de por qué un palo se adapta a tu juego."
+      "title": "Análisis de nivel experto",
+      "description": "Cada recomendación explica en detalle por qué ese palo encaja con tu juego."
     }
   },
   "howItWorks": {
-    "title": "Cómo Funciona",
+    "title": "Cómo funciona",
     "step1": {
       "number": "1",
-      "title": "Haz el Test",
-      "description": "Responde algunas preguntas sobre tu juego, preferencias y presupuesto."
+      "title": "Haz el test",
+      "description": "Responde unas preguntas sobre tu juego, tus preferencias y tu presupuesto."
     },
     "step2": {
       "number": "2",
-      "title": "Obtén tu Match",
-      "description": "Nuestro algoritmo evalúa cada palo según tu perfil para encontrar los mejores."
+      "title": "Recibe tus resultados",
+      "description": "Nuestro algoritmo puntúa cada palo según tu perfil para encontrar los que mejor encajan."
     },
     "step3": {
       "number": "3",
-      "title": "Revisa y Elige",
-      "description": "Ve tu set personalizado con puntuaciones, razones y desglose de costos."
+      "title": "Revisa y elige",
+      "description": "Consulta tu set personalizado con puntuaciones, motivos y desglose del costo total."
     }
   },
   "heroVariants": {
     "guided": {
-      "title": "Build A Precision Bag Setup",
-      "subtitle": "Take the full guided flow for confidence-scored club and shaft recommendations."
+      "title": "Arma tu bolsa con precisión",
+      "subtitle": "Sigue el proceso guiado completo y recibe recomendaciones de palos y varillas con nivel de confianza."
     },
     "express": {
-      "title": "Express Fitting In Minutes",
-      "subtitle": "Start in fast mode with fewer decisions, then refine with simulator and comparison tools."
+      "title": "Fitting exprés en minutos",
+      "subtitle": "Empieza en modo rápido, con menos decisiones, y afina después con el simulador y el comparador."
+    }
+  },
+  "retention": {
+    "resumeTitle": "Continuar el fitting",
+    "resumeDescription": "Tu borrador está guardado. Termínalo para recibir recomendaciones de esta temporada.",
+    "refitTitle": "Toca repetir el fitting",
+    "refitDescription": "Han pasado {{days}} días desde tu último fitting.",
+    "dispersionTitle": "Revisa tu dispersión",
+    "dispersionDescription": "Tu última comparación de varillas fue hace {{days}} días."
+  },
+  "tools": {
+    "fitting": {
+      "name": "Fitting de palos",
+      "description": "Responde unas preguntas y recibe una bolsa completa adaptada a tu swing."
+    },
+    "catalog": {
+      "name": "Catálogo de palos",
+      "description": "Filtra todos los palos por tipo, marca, nivel y precio."
+    },
+    "shafts": {
+      "name": "Fitting de varillas",
+      "description": "Encuentra la flexión, el peso y el perfil de vuelo que encajan con tu tempo."
+    },
+    "simulator": {
+      "name": "Simulador de vuelo",
+      "description": "Mira en 3D el vuelo, la altura máxima y la curva de cualquier golpe."
+    },
+    "compare": {
+      "name": "Comparar varillas",
+      "description": "Compara dos varillas y mira cómo cambia tu golpe."
     }
   }
 }

@@ -11,6 +11,8 @@ import type {
   ShaftFilters,
   ClubOffersResponse,
   BundleOffersResponse,
+  FitChatContext,
+  FitChatResponse,
 } from "../types";
 
 const api = axios.create({
@@ -80,6 +82,15 @@ export async function getShafts(filters: ShaftFilters = {}): Promise<ShaftsRespo
   return data;
 }
 
+export async function getStockShafts(): Promise<Shaft[]> {
+  const { data } = await api.get<Shaft[]>("/shafts/stock");
+  return data.map((shaft) => ({
+    ...shaft,
+    weight: Number(shaft.weight),
+    dataConfidence: shaft.dataConfidence == null ? null : Number(shaft.dataConfidence),
+  }));
+}
+
 export async function getShaft(id: string): Promise<Shaft> {
   const { data } = await api.get<Shaft>(`/shafts/${id}`);
   return data;
@@ -112,5 +123,17 @@ export async function getClubOffers(id: number): Promise<ClubOffersResponse> {
 
 export async function getBundleOffers(clubIds: number[]): Promise<BundleOffersResponse> {
   const { data } = await api.post<BundleOffersResponse>("/commerce/bundle", { clubIds });
+  return data;
+}
+
+export async function askFitCopilot(
+  message: string,
+  context: FitChatContext
+): Promise<FitChatResponse> {
+  const { data } = await api.post<FitChatResponse>("/chat", {
+    message,
+    locale: getLang(),
+    context,
+  });
   return data;
 }

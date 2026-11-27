@@ -1,52 +1,84 @@
 {
   "hero": {
-    "title": "あなたに最適なゴルフクラブを見つけよう",
-    "subtitle": "スキルレベル、スイング、好みに基づいたパーソナライズされたクラブ推薦",
+    "title": "あなたにぴったりのゴルフクラブを見つけよう",
+    "subtitle": "レベル、スイング、好みに合わせて最適なクラブをご提案します",
     "cta": "おすすめを見る",
-    "resumeCta": "Resume Quiz",
-    "lastSession": "Last completed fitting: {{date}}"
+    "resumeCta": "診断を再開",
+    "lastSession": "前回のフィッティング: {{date}}",
+    "quickFitCta": "クイック診断（60秒）",
+    "eyebrow": "自分のスイングデータでクラブフィッティング"
   },
   "features": {
     "title": "ゴルフクラブファインダーの特長",
     "personalized": {
-      "title": "パーソナライズされた推薦",
-      "description": "スキルレベル、スイングスピード、目標を分析し、最適なクラブをご提案します。"
+      "title": "あなた専用の提案",
+      "description": "レベル、ヘッドスピード、目標を分析して、最適なクラブをご提案します。"
     },
     "comprehensive": {
-      "title": "充実したデータベース",
-      "description": "テーラーメイド、キャロウェイ、タイトリスト、ピンなど、60以上のクラブを比較できます。"
+      "title": "充実のクラブデータ",
+      "description": "テーラーメイド、キャロウェイ、タイトリスト、ピンなど、人気ブランドの60本以上を掲載しています。"
     },
     "expert": {
-      "title": "エキスパートレベルの分析",
-      "description": "各推薦には、なぜそのクラブがあなたに合うのか詳細な理由が付いています。"
+      "title": "フィッター目線の分析",
+      "description": "すべての提案に、そのクラブが合う理由を詳しく添えています。"
     }
   },
   "howItWorks": {
-    "title": "ご利用方法",
+    "title": "ご利用の流れ",
     "step1": {
       "number": "1",
       "title": "診断を受ける",
-      "description": "あなたのプレースタイル、好み、予算についていくつかの質問にお答えください。"
+      "description": "プレースタイル、好み、予算についての質問に答えます。"
     },
     "step2": {
       "number": "2",
       "title": "マッチング",
-      "description": "アルゴリズムがすべてのクラブを分析し、最適な組み合わせを見つけます。"
+      "description": "すべてのクラブをプロフィールと照らして採点し、最も合うものを選びます。"
     },
     "step3": {
       "number": "3",
       "title": "確認して選ぶ",
-      "description": "スコア、推薦理由、合計費用と共にカスタムセットをご確認ください。"
+      "description": "スコア、おすすめの理由、合計金額とあわせてセットを確認できます。"
     }
   },
   "heroVariants": {
     "guided": {
-      "title": "Build A Precision Bag Setup",
-      "subtitle": "Take the full guided flow for confidence-scored club and shaft recommendations."
+      "title": "精度の高いクラブセッティングを組む",
+      "subtitle": "すべての質問に答えて、信頼度スコア付きのクラブとシャフトの提案を受け取れます。"
     },
     "express": {
-      "title": "Express Fitting In Minutes",
-      "subtitle": "Start in fast mode with fewer decisions, then refine with simulator and comparison tools."
+      "title": "数分でできるクイックフィッティング",
+      "subtitle": "質問を絞ったクイックモードで始めて、シミュレーターと比較ツールで仕上げます。"
+    }
+  },
+  "retention": {
+    "resumeTitle": "フィッティングを再開",
+    "resumeDescription": "途中の回答を保存しています。最後まで進めて今シーズンのおすすめを確認しましょう。",
+    "refitTitle": "そろそろ再フィッティングの時期です",
+    "refitDescription": "前回のフィッティングから{{days}}日が経ちました。",
+    "dispersionTitle": "左右ブレを再チェック",
+    "dispersionDescription": "前回のシャフト比較から{{days}}日が経ちました。"
+  },
+  "tools": {
+    "fitting": {
+      "name": "クラブフィッティング",
+      "description": "いくつかの質問に答えると、スイングに合うセットを提案します。"
+    },
+    "catalog": {
+      "name": "クラブカタログ",
+      "description": "種類・ブランド・レベル・価格ですべてのクラブを絞り込めます。"
+    },
+    "shafts": {
+      "name": "シャフトフィッティング",
+      "description": "テンポに合うフレックス・重量・弾道特性を探します。"
+    },
+    "simulator": {
+      "name": "弾道シミュレーター",
+      "description": "打ち出し条件からキャリー・最高到達点・曲がりを3Dで確認します。"
+    },
+    "compare": {
+      "name": "シャフト比較",
+      "description": "2本のシャフトを並べて、ショットの変化を確認します。"
     }
   }
 }

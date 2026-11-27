@@ -1,0 +1,189 @@
+[
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "Betzler NF, Monk SA, Wallace ES, Otto SR (2012). Effects of golf shaft stiffness on strain, clubhead presentation and wrist kinematics. Sports Biomechanics 11(2):223-238. doi:10.1080/14763141.2012.681796",
+    "url": "https://people.stfx.ca/smackenz/Courses/DirectedStudy/Articles/Betzler%202012%20Effects%20of%20golf%20shaft%20stiffness%20on%20strain,%20clubhead%20presentation%20and%20wrist%20kinematics.pdf",
+    "method": "Golfers, within-subject. Two drivers differing only in shaft bending stiffness: 'ladies' (L) vs 'x-stiff' (X). Shaft first bending frequency 3.62 vs 4.52 Hz (= 217 vs 271 cpm), rigidity 38.3 vs 57.6 Nm^2, shaft mass 56.8 vs 57.7 g, bend point 514 vs 521 mm, static head loft 10.8 vs 11.5 deg. Optical motion capture for clubhead; TrackMan for ball. 24 shots per player, second 12 analysed.",
+    "sample": "20 right-handed male golfers, handicap <=5 (mean 0.25 +/- 1.68); mean clubhead speed ~46 m/s",
+    "result": "L vs X (means): clubhead speed 46.1 vs 45.9 m/s (+0.18 m/s, +0.4% for L, p<0.001, eta2=0.002); ball speed 67.5 vs 67.2 m/s (text: +0.4 m/s, 0.4%; abstract says 0.7%; p=0.008, eta2=0.003); face angle 2.84 vs 2.19 deg (p=0.025, eta2=0.009); effective loft 11.23 vs 11.67 deg (X higher by 0.45 deg, p=0.045 in ANOVA, but static head loft was 0.7 deg higher on the X club); launch 10.96 vs 11.01 deg; spin 2824 vs 2874 rpm (no significance test reported for launch/spin). Impact location unaffected (p=0.29, 0.48). Lead strain at impact slightly higher for the STIFFER shaft. 3/20 players did not follow the speed trend; 13/20 had higher effective loft with X. Players released the X club slightly earlier.",
+    "significant": "Speed, ball speed, face angle, effective loft: statistically significant but very small effect sizes; authors conclude no meaningful effect. Launch and spin: no difference of note (not tested).",
+    "readFrom": "Full text (author-course PDF hosted at St. Francis Xavier University).",
+    "caveats": "Only two extreme flexes (about 4 label steps L-A-R-S-X). Static loft mismatch (0.7 deg) confounds the loft result. Face-angle sign convention not stated as open/closed. High-skill sample only. No torsional data for the shafts."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "MacKenzie SJ, Boucher DE (2017). The influence of golf shaft stiffness on grip and clubhead kinematics. Journal of Sports Sciences 35(2):105-111. doi:10.1080/02640414.2016.1157262",
+    "url": "http://people.stfx.ca/smackenz/Publications/MacKenzie%202017%20The%20influence%20of%20golf%20shaft%20stiffness%20on%20grip%20and%20clubhead%20kinematics.pdf",
+    "method": "Golfers, blinded within-subject. Ping i25 10.5 deg head; Ping PWR 65 Regular vs PWR 65 Tour X-Stiff shafts matched for mass and MOI. 14 drives per shaft, 8-camera optical motion capture.",
+    "sample": "33 right-handed male golfers, handicap 12.1 +/- 7.4",
+    "result": "Clubhead speed: no significant difference (p=0.14, about 0.2 mph on average); kick velocity 1.7 vs 1.2 m/s (R higher, p<0.001) offset by lower grip angular velocity with R (p=0.001). 17/33 individuals had a significant speed difference (12 of them faster with R); no individual difference >1 m/s; faster swingers tended to respond better to X. Bend loft 5.82 (R) vs 3.84 (X) deg (p<0.001), but delivered loft only +0.39 deg for R (n.s.) because golfers leaned the shaft more with R. Delivered face angle -0.71 (R) vs -0.23 (X) deg, i.e. R about 0.5 deg more closed, p=0.06. Bend lie 10.1 vs 8.0 deg (R more toe-down). Path and delivered lie: no difference.",
+    "significant": "Clubhead speed: no. Delivered loft: no (p=0.28 per the 2015 companion report). Delivered face angle: no (p=0.06). Bend loft/lie/close (shaft-only contributions): yes.",
+    "readFrom": "Full text (author-hosted PDF).",
+    "caveats": "R vs X is about 2 label steps; shaft cpm not given in text I read. Shows that golfers partly cancel shaft bending with grip orientation, so shaft-only bending numbers overstate the delivered change."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "MacKenzie SJ, Boucher DE (2015). Golfer specific responses to shaft stiffness: implications for optimizing loft during driver fitting. Journal of Applied Golf Research 14 (author version)",
+    "url": "http://people.stfx.ca/smackenz/Publications/MacKenzie%202015%20Golfer%20Specific%20Responses%20to%20Shaft%20Stiffness%20-%20Author%20version.pdf",
+    "method": "Same 33-golfer dataset as MacKenzie & Boucher 2017, analysed per golfer (top 12 swings by speed per shaft).",
+    "sample": "33 male golfers, range of ability",
+    "result": "Shaft-induced ('dynamic') loft averaged 1.98 deg more with Regular than X-Stiff (significant). Delivered loft: 21/33 had more with Regular (significant for 7), 12/33 had more with X-Stiff (significant for 3); mean +0.39 deg for Regular, t(32)=1.1, p=0.28. Several participants added up to ~8 deg to static loft solely from shaft bending. The paper's opening fitting example (2.5 deg loft -> +2 deg launch, +700 rpm) is an illustrative scenario, not measured data.",
+    "significant": "Group delivered loft: no. Individual: yes for 10/33, in both directions.",
+    "readFrom": "Full text (author version PDF).",
+    "caveats": "Individual responses go both ways, so a population model should centre near zero with a wide individual spread."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "Worobets J, Stefanyshyn D (2012). The influence of golf club shaft stiffness on clubhead kinematics at ball impact. Sports Biomechanics 11(2):239-248. doi:10.1080/14763141.2012.674154",
+    "url": "https://doi.org/10.1080/14763141.2012.674154",
+    "method": "Golfers, double-blind, five drivers from 'Ladies' to 'Extra-Stiff'; 10 balls each; high-speed motion capture of clubhead markers.",
+    "sample": "40 golfers (skill not stated in abstract)",
+    "result": "Shaft stiffness significantly affected clubhead speed for 27/40 individuals, loft for 11/40, lie for 40/40. No effect on face angle, in-to-out path, or attack angle. Group mean magnitudes not available in what I read.",
+    "significant": "Individual-level analyses: speed 27/40, loft 11/40, lie 40/40 significant; face angle, path, attack angle not significant.",
+    "readFrom": "Abstract only (Europe PMC / sport-iat record). Full text paywalled.",
+    "caveats": "No group effect sizes or directions available to me; 'significant for N subjects' does not give a mean direction. The 2008 Science and Golf V chapter and 2008 Calgary thesis by the same authors were not reachable."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "MacKenzie SJ (2005). Understanding the role of shaft stiffness in the golf swing. PhD thesis, University of Saskatchewan (supervisor E. Sprigings); published as MacKenzie & Sprigings (2009) Sports Engineering 12:13-19",
+    "url": "https://hdl.handle.net/10388/etd-12212005-163850",
+    "method": "Simulation: 3D six-segment forward-dynamics golfer-club model, swing optimised for clubhead speed. Three shafts (Flexible/Regular/Stiff) with spring constants fitted to real drivers (e.g. tip spring 81/87/148 Nm/rad). Three golfer speeds: 38, 45, 53 m/s. Plus 4 live golfers x 3 swings (video).",
+    "sample": "Simulation (9 optimised swings); 4 live golfers for qualitative check",
+    "result": "Clubhead speed differed by <=0.1 m/s across stiffness at every swing speed (e.g. 44.96/44.98/45.04 m/s at 45 m/s). Dynamic loft (deg) Flex/Reg/Stiff: slow 4.68/4.62/4.42; medium 5.47/5.20/4.82; fast 6.27/5.97/5.54. Dynamic close (deg): slow 4.19/4.15/4.01; medium 4.75/4.49/4.23; fast 5.17/4.97/4.65. Lead deflection: 5.83-7.20 cm, rises with lower stiffness and higher speed. Each 1 cm lead deflection = ~0.8 deg dynamic loft and ~0.7 deg dynamic close; each 1 cm toe-down = ~0.5 deg less close.",
+    "significant": "Not applicable (deterministic simulation).",
+    "readFrom": "Full thesis PDF (University of Saskatchewan HARVEST repository) and author's 2011 J Applied Golf Research summary.",
+    "caveats": "Model golfer does not adapt grip orientation the way real golfers do (see MacKenzie & Boucher 2017), so model loft/close changes are an upper bound. Dynamic close is relative to the shaft, not delivered face angle to target."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex)",
+    "citation": "Wallace ES, Hubbell JE (2001). The effect of golf club shaft stiffness on golf performance variables: implications for club-fitting. (as cited by Betzler et al. 2012)",
+    "url": "https://people.stfx.ca/smackenz/Courses/DirectedStudy/Articles/Betzler%202012%20Effects%20of%20golf%20shaft%20stiffness%20on%20strain,%20clubhead%20presentation%20and%20wrist%20kinematics.pdf",
+    "method": "Golfers, five-irons with three shaft stiffness ratings; launch data.",
+    "sample": "84 golfers",
+    "result": "Small (0.9%; 0.3 m/s, 0.8% in Betzler's discussion) but statistically significant increase in clubhead speed with the flexible vs the stiff shaft.",
+    "significant": "Yes (as reported secondhand).",
+    "readFrom": "Citing paper (Betzler et al. 2012), not the original.",
+    "caveats": "Original not read; launch/spin results unknown to me."
+  },
+  {
+    "item": "1. shaft bending stiffness (flex) / 4. consistency",
+    "citation": "Stanbridge K, Jones R, Mitchell S (2004). The effect of shaft flexibility on junior golfers' performance. Journal of Sports Sciences 22:457-464. doi:10.1080/02640410410001675306",
+    "url": "https://doi.org/10.1080/02640410410001675306",
+    "method": "Golfers at a driving range, three 7-irons of different shaft flex; distance, dispersion, impact position measured.",
+    "sample": "30 male junior golfers aged 7-10",
+    "result": "No particular shaft flex suitable for the age group; Betzler et al. 2012 report no significant group differences in distance. Experience, strength and arm span were the significant factors for selecting flex.",
+    "significant": "No group effect of flex on distance (dispersion result not stated numerically in what I read).",
+    "readFrom": "Abstract (Europe PMC) and Betzler et al. 2012 summary.",
+    "caveats": "Children 7-10 years; not representative of adult fitting."
+  },
+  {
+    "item": "2. shaft torque (torsional stiffness) / 4. consistency",
+    "citation": "MacKenzie SJ, Henrikson EM, MacDonald HL, Hillier TW (2018). The influence of golf shaft torque on clubhead kinematics and ball flight. Journal of Sports Sciences 36(24):2849-2855. doi:10.1080/02640414.2018.1479133",
+    "url": "http://people.stfx.ca/smackenz/Publications/MacKenzie%202018%20The%20influence%20of%20golf%20shaft%20torque%20on%20clubhead%20kinematics%20and%20ball%20flight.pdf",
+    "method": "Golfers, within-subject, Ping G 10.5 driver. Two shafts matched except torque: measured torque 2.8 deg (LT, rated 2.0) vs 8.8 deg (HT, rated 8.0); both 261 cpm, 68.1/68.3 g, butt deflection 8.7 cm both, tip deflection 12.9 vs 12.1 cm; club mass 323 g, D3. 14 swings per shaft, optical motion capture + FlightScope radar. This is the only controlled study isolating torque that I found.",
+    "sample": "40 right-handed golfers, handicap 10.7 +/- 4.5",
+    "result": "HT vs LT: delivered face angle 1.0 deg more open (optical; radar 0.9 deg), p<0.001, d=0.24-0.32; delivered loft +0.5 deg (p=0.028, d=0.11); bend loft 4.6 vs 4.0 deg; launch direction 0.6 deg further right (p=0.001); 195 deg/s more rightward side spin (p=0.001); ball finished 4.5 m further right (p=0.002). Clubhead speed 44.9 vs 45.1 m/s (n.s., p=0.09). Path, impact spot, lead and toe-down deflection: no difference. 13/40 individually significantly more open with HT; 6 more open with LT (n.s.). Within-participant SD of every variable (e.g. impact spot 11.2 vs 10.6 mm) did NOT differ between shafts. Effects not mediated by swing speed. Authors: a typical fitting range spans only 3-4 deg torque; torque is a minor fitting variable.",
+    "significant": "Face angle, loft, start line, side spin, lateral finish: yes (small effect sizes). Clubhead speed: no. Shot-to-shot consistency: no difference.",
+    "readFrom": "Full text (author-hosted PDF).",
+    "caveats": "Extreme torque values (industry limits); right-handed only; indoor with modelled ball flight. HT shaft had slightly stiffer tip. Shaft twist inferred, not measured."
+  },
+  {
+    "item": "2. shaft torque (torsional stiffness)",
+    "citation": "Kojima A, Horii H (1995). Effect of torsional properties of CFRP golf club shafts on the speed and the directional stability of the ball. Science and Golf / World Scientific Congress of Golf proceedings; and Kojima, Horii, Mori, Ohno (1997) Japanese journal follow-up",
+    "url": "https://www.jstage.jst.go.jp/article/sposun1991/7/1/7_1_29/_article/-char/ja",
+    "method": "Swing robot, CFRP shafts of differing torque.",
+    "sample": "Robot (number of shots unknown to me)",
+    "result": "Reported qualitatively (via search summary): low-torque shafts gave higher initial ball speed and more stable launch direction than high-torque shafts. No numbers obtained.",
+    "significant": "Unknown",
+    "readFrom": "Search-result summary of the J-STAGE record only; full text not read.",
+    "caveats": "Treat as direction-only, unverified. Robot grip does not reproduce human grip compensation."
+  },
+  {
+    "item": "3. kick point / bend profile",
+    "citation": "Joyce C, Burnett A, Herbert S (2012). The effects of the deflection point and shaft mass on swing and launch parameters in the golf swing. 30th ISBS Conference, Melbourne (ISBS Proceedings Archive)",
+    "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/5194/4769",
+    "method": "Golfers, blinded, same 200 g driver head; Graphite Design YS-5 (56 g) vs YS-7 (78 g) 'stiff' shafts. 6 shots per club, 3 analysed. PureLaunch real-time launch monitor; 11-marker motion capture for dynamic deflection point (DDP).",
+    "sample": "12 elite male golfers, handicap 1.2 +/- 1.8",
+    "result": "56 g vs 78 g: DDP at maximum bend 58.7% vs 62.1% of length from tip (p=0.019); DDP at impact 51.1% vs 54.3% (n.s., p=0.19). Clubhead speed 48 vs 48 m/s; ball speed 67 vs 67 m/s; launch 11 vs 8 deg; attack angle -2 vs -3 deg; spin 3578 vs 4166 rpm; predicted carry 215 vs 212 m (n.s.).",
+    "significant": "Launch, spin, attack angle: yes (p<=0.008). Speeds and carry: no.",
+    "readFrom": "Full text (ISBS proceedings PDF).",
+    "caveats": "Kick point is CONFOUNDED with a 22 g mass difference. Launch monitor of limited accuracy, 3 shots per club, n=12. The same 12-golfer cohort (identical handicap stats) appears to underlie Joyce et al. 2014, so 2012 and 2014 are probably not independent."
+  },
+  {
+    "item": "3. kick point / bend profile",
+    "citation": "Joyce C, Burnett A, Reyes A, Herbert S (2014). A dynamic evaluation of how kick point location influences swing parameters and related launch conditions. Proc IMechE Part P: J Sports Engineering and Technology 228(2):111-119. doi:10.1177/1754337113515469",
+    "url": "https://ro.ecu.edu.au/ecuworkspost2013/423",
+    "method": "Golfers, two drivers with 'stiff' shafts differing in kick point; stiffness profiles measured; real-time launch monitor; motion analysis to confirm dynamic kick point.",
+    "sample": "12 elite male golfers, handicap 1.2 +/- 1.8",
+    "result": "High kick point driver: steeper (more negative) angle of attack, lower launch angle, higher spin, each p<0.01. Numbers not in the abstract (the 2012 ISBS paper, likely the same data, gives launch 11 vs 8 deg and spin 3578 vs 4166 rpm).",
+    "significant": "Yes (p<0.01) for attack angle, launch, spin.",
+    "readFrom": "Abstract (Crossref / ECU repository). Open PDF link returned 403 to automated fetch.",
+    "caveats": "Probably the same dataset and shafts as the 2012 ISBS paper, so the kick point vs mass confound likely applies."
+  },
+  {
+    "item": "3. kick point / bend profile",
+    "citation": "Joyce C, Burnett A, Cochrane J, Reyes A (2016). A preliminary investigation of trunk and wrist kinematics when using drivers with different shaft properties. Sports Biomechanics 15(1):61-75. doi:10.1080/14763141.2015.1123764",
+    "url": "https://doi.org/10.1080/14763141.2015.1123764",
+    "method": "Golfers, 3D trunk and wrist kinematics, two drivers (low vs high kick point), launch monitor.",
+    "sample": "20 high-level amateur male golfers, handicap 1.9 +/- 1.9",
+    "result": "Launch angle 2 deg lower for the high kick point driver. Low kick point driver: faster trunk axial rotation velocity and earlier wrist release (p<=0.003).",
+    "significant": "Kinematic differences p<=0.003; significance of launch difference not stated in abstract.",
+    "readFrom": "Abstract (Europe PMC).",
+    "caveats": "'Different shaft properties' - whether mass also differed is not stated in the abstract; same research group."
+  },
+  {
+    "item": "3. kick point / bend profile (manufacturer launch labels)",
+    "citation": "McCormack K (True Spec Golf) in GOLF.com, 'Shaft flex letters are essentially irrelevant, according to an expert' (press, secondary)",
+    "url": "https://golf.com/gear/shaft-flex-letters-are-essentially-irrelevant-according-to-an-expert/",
+    "method": "Fitter opinion, no data.",
+    "sample": "None",
+    "result": "No industry standard for flex; a shaft labelled low-launch/low-spin by one maker may be mid-launch/mid-spin relative to another brand. No measured values.",
+    "significant": "Not applicable",
+    "readFrom": "Full article.",
+    "caveats": "Secondary/press. I found no independent measurement showing that 'low/mid/high launch' labels map to consistent launch differences across brands; TaylorMade's custom shaft chart states its launch/spin labels come from internal testing without published data."
+  },
+  {
+    "item": "1/2/3 conversion helper (face/loft -> ball)",
+    "citation": "Wood P, Henrikson E, Broadie C (2018). The influence of face angle and club path on the resultant launch angle of a golf ball. Proceedings 2(6):249 (ISEA 2018). doi:10.3390/proceedings2060249",
+    "url": "https://www.mdpi.com/2504-3900/2/6/249",
+    "method": "157 golfers (handicap 10.1 +/- 10.0) with Vicon + Foresight GC2; plus PING robot 7-iron at 0-8 deg open face.",
+    "sample": "731 driver shots, 745 7-iron shots, 99 wedge shots; robot 15 shots",
+    "result": "Vertical launch ratio toward dynamic loft: driver 83% +/- 8%, 7-iron 81% +/- 5%, wedge 72% +/- 6%. Horizontal launch ratio toward face angle: driver 76% +/- 8%, 7-iron 69% +/- 3%, wedge 61% +/- 7% (robot 7-iron 63% +/- 4%).",
+    "significant": "Descriptive ratios with 95% CI.",
+    "readFrom": "Full text (MDPI open access).",
+    "caveats": "Not a shaft study; used only to convert delivered loft/face changes into launch angle/start direction changes."
+  },
+  {
+    "item": "4. dispersion / consistency",
+    "citation": "MyGolfSpy Labs, 'Shaft Flex Shocker! Stiff or Regular: are you playing the wrong flex?' (press test, secondary)",
+    "url": "https://mygolfspy.com/labs/mygolfspy-labs-wrong-shaft-flex/",
+    "method": "Golfers with one Callaway RAZR Fit 10.5 head and R/S/X shafts on FlightScope X2.",
+    "sample": "3 golfers",
+    "result": "No consistent trend across golfers; softer flex did not produce more ball speed. Dispersion numbers not obtained.",
+    "significant": "Not tested",
+    "readFrom": "Search-result snippets only; site returned 403 to automated fetch.",
+    "caveats": "n=3, press test, secondary evidence only."
+  },
+  {
+    "item": "5. tip diameter",
+    "citation": "No controlled study found",
+    "url": "",
+    "method": "Searched peer-reviewed literature, manufacturer pages (True Temper/Grafalloy, TaylorMade custom chart), fitter blogs and forums.",
+    "sample": "None",
+    "result": "Only opinion: .335 tips may play marginally softer than .350 because of smaller tip section, effect described as 'minuscule'; Tour Spec Golf says .350 mainly adds durability with no evidence of distance difference. Tip diameter is mainly a hosel-fit constraint (.335 can be shimmed into .350, not the reverse).",
+    "significant": "No evidence",
+    "readFrom": "Search-result snippets (hirekogolf.com, thesandtrap.com forum, blog.tourspecgolf.com).",
+    "caveats": "Any tip-diameter effect would act through tip stiffness, which is already covered by flex/bend profile."
+  },
+  {
+    "item": "not applicable (clarification)",
+    "citation": "USGA/R&A (2021, posted 2026). R22-04 Effects of club flexibility at different swing speeds",
+    "url": "https://www.usga.org/content/dam/usga/pdf/2026/R22-04-Effects-of-club-flexibility-at-different-swing-speeds.pdf",
+    "method": "Driver heads at different face flexibility measured by characteristic time (CT).",
+    "sample": "Unknown",
+    "result": "Report is about CLUBFACE flexibility (CT, linked to COR), not shaft bending stiffness.",
+    "significant": "Not read",
+    "readFrom": "Search-result summary; the PDF returned 403.",
+    "caveats": "Do not use as shaft-flex evidence."
+  }
+]

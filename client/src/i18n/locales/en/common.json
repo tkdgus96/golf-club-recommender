@@ -119,5 +119,61 @@
     "zh": "中文",
     "es": "Español",
     "ja": "日本語"
+  },
+  "coach": {
+    "title": "Coach Workspace",
+    "subtitle": "Multi-player fitting dashboard with notes and before/after bag comparisons.",
+    "players": "Players",
+    "fields": {
+      "playerName": "Player Name",
+      "email": "Email",
+      "handicap": "Handicap",
+      "beforeBag": "Before Bag",
+      "afterBag": "After Bag",
+      "notes": "Notes"
+    },
+    "actions": {
+      "addPlayer": "Add Player",
+      "removePlayer": "Remove Player",
+      "selectOption": "Select",
+      "exportPdf": "Export Branded PDF"
+    },
+    "empty": {
+      "noEmail": "No email",
+      "selectPlayer": "Select a player",
+      "manageHint": "Add or select a player to manage fitting notes and outcomes."
+    },
+    "comparison": {
+      "title": "Before vs After",
+      "before": "Before",
+      "after": "After",
+      "priceDelta": "Price Delta",
+      "confidenceDelta": "Confidence Delta"
+    }
+  },
+  "privacy": {
+    "title": "Data & Privacy",
+    "subtitle": "Control your local data, exports, and deletion rights.",
+    "policyTitle": "Privacy Policy (MVP)",
+    "body": {
+      "p1": "This app stores fitting profiles, reports, experiment analytics, and compare history on your device storage to personalize recommendations and improve product quality.",
+      "p2": "Data categories: profile inputs, recommendation outputs, comparison metrics, optional shared reports, and anonymous product events.",
+      "p3": "You can export or delete this data at any time from this page. Deletion removes all local records immediately."
+    },
+    "actions": {
+      "export": "Export My Data",
+      "delete": "Delete My Data"
+    },
+    "messages": {
+      "exported": "Data export downloaded.",
+      "deleted": "All local product data deleted. Refresh to start clean."
+    }
+  },
+  "errorBoundary": {
+    "title": "Something went wrong",
+    "description": "The app hit an unexpected error. A local diagnostics event was captured to support debugging.",
+    "eventId": "Event ID: {{id}}",
+    "reload": "Reload App",
+    "home": "Go Home"
   }
 }

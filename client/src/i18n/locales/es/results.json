@@ -1,57 +1,166 @@
 {
-  "title": "Tu Set Recomendado",
-  "subtitle": "Según tus respuestas, estas son nuestras mejores selecciones para cada tipo de palo",
-  "totalCost": "Costo Total del Set",
-  "matchScore": "Puntuación de Coincidencia",
-  "whyRecommended": "Por Qué Lo Recomendamos",
-  "noRecommendation": "No hay recomendación disponible para esta categoría",
+  "title": "Tu set recomendado",
+  "subtitle": "Según tus respuestas, estas son nuestras mejores opciones para cada tipo de palo",
+  "totalCost": "Costo total del set",
+  "matchScore": "Compatibilidad",
+  "whyRecommended": "Por qué lo recomendamos",
+  "noRecommendation": "No hay recomendaciones para esta categoría",
   "reasons": {
     "skillMatch": "Adecuado para jugadores de nivel {{skillLevel}}",
-    "closeSkillMatch": "Coincidencia cercana de nivel de habilidad",
+    "closeSkillMatch": "Muy cercano a tu nivel de juego",
     "withinBudget": "Dentro de tu presupuesto",
-    "underBudget": "Por debajo del presupuesto - gran valor",
-    "slightlyOverBudget": "Ligeramente por encima del presupuesto",
-    "greatSwingSpeedMatch": "Gran coincidencia para tu velocidad de swing",
+    "underBudget": "Por debajo de tu presupuesto: muy buena compra",
+    "slightlyOverBudget": "Algo por encima de tu presupuesto",
+    "greatSwingSpeedMatch": "Ideal para tu velocidad de swing",
     "compatibleSwingSpeed": "Compatible con tu velocidad de swing",
     "excellentDistance": "Excelente distancia ({{rating}}/10)",
     "excellentAccuracy": "Excelente precisión ({{rating}}/10)",
-    "veryForgiving": "Muy tolerante ({{rating}}/10)"
+    "veryForgiving": "Muy tolerante ({{rating}}/10)",
+    "sameAsCurrentClub": "Este modelo es muy parecido al que usas actualmente",
+    "similarToCurrentClub": "Este modelo es similar a tu palo actual",
+    "baselineCarryGain": "Ganancia prevista de unas {{yards}} yd de vuelo respecto a tu referencia",
+    "baselineDispersionTighten": "Tu dispersión izquierda/derecha se reduciría unas {{yards}} yd"
   },
   "clubCategories": {
     "driver": "Driver",
-    "fairwayWood": "Madera de Calle",
+    "fairwayWood": "Madera de calle",
     "hybrid": "Híbrido",
-    "ironSet": "Juego de Hierros",
+    "ironSet": "Juego de hierros",
     "wedge": "Wedge",
     "putter": "Putter"
   },
   "confidence": {
-    "title": "Recommendation Confidence",
-    "breakdown": "Model {{model}}% • Data {{data}}% • Signal {{signal}}%",
+    "title": "Confianza de la recomendación",
+    "breakdown": "Modelo {{model}}% • Datos {{data}}% • Señal {{signal}}%",
     "levels": {
-      "high": "High",
-      "medium": "Medium",
-      "low": "Low"
+      "high": "Alta",
+      "medium": "Media",
+      "low": "Baja"
     }
   },
   "source": {
-    "title": "Data Source",
-    "updated": "Updated: {{date}}",
-    "dataConfidence": "Data confidence: {{value}}%",
-    "link": "View Source"
+    "title": "Fuente de datos",
+    "updated": "Actualizado: {{date}}",
+    "dataConfidence": "Confianza de los datos: {{value}}%",
+    "link": "Ver fuente"
   },
   "actions": {
-    "saveBag": "Save Bag",
-    "downloadReport": "Download Fitter Report",
-    "copyLink": "Copy Share Link",
-    "saved": "Bag saved to My Fits.",
-    "downloaded": "Fitter report downloaded.",
-    "linkCopied": "Share link copied."
+    "saveBag": "Guardar bolsa",
+    "downloadReport": "Descargar informe de fitting",
+    "copyLink": "Copiar enlace para compartir",
+    "saved": "Bolsa guardada en Mis fittings.",
+    "downloaded": "Informe de fitting descargado.",
+    "linkCopied": "Enlace para compartir copiado."
   },
   "optimization": {
-    "title": "Optimized Setup",
-    "adjustments": "Loft {{loft}}°, Lie {{lie}}°, Length {{length}}in",
-    "shaft": "Shaft: {{flex}}, {{weight}}, {{torque}}, {{launch}} launch",
-    "ball": "Ball: {{profile}} / {{compression}} compression / {{spin}} spin"
+    "title": "Configuración optimizada",
+    "adjustments": "Loft {{loft}}°, lie {{lie}}°, longitud {{length}}in",
+    "shaft": "Varilla: {{flex}}, {{weight}}, {{torque}}, lanzamiento {{launch}}",
+    "ball": "Bola: {{profile}} / compresión {{compression}} / efecto {{spin}}"
+  },
+  "quickFit": {
+    "title": "Recomendaciones del fitting rápido",
+    "subtitle": "Controles sencillos, resultados respaldados por el modelo y dos configuraciones claras para elegir.",
+    "empty": "Aún no hay datos de recomendación. Haz un fitting rápido para generar tu configuración.",
+    "quickFitCta": "Fitting rápido (60 s)",
+    "quickAgain": "Repetir fitting rápido",
+    "controls": {
+      "intent": "Prioridad",
+      "intentMix": "{{accuracy}}% precisión / {{distance}}% distancia",
+      "accuracyFirst": "Primero la precisión",
+      "distanceFirst": "Primero la distancia",
+      "scenariosTitle": "Condiciones predefinidas"
+    },
+    "scenarios": {
+      "calm": "Sin viento",
+      "crosswind": "Viento cruzado",
+      "soft": "Fairway blando",
+      "firm": "Fairway firme"
+    },
+    "plans": {
+      "safe": {
+        "title": "Configuración segura",
+        "summary": "Perfil que prioriza la precisión, con fallos laterales más contenidos.",
+        "tradeoff": "Cede algo de distancia máxima para reducir la variación izquierda/derecha.",
+        "avoid": "Evítala si tu única prioridad es el máximo vuelo."
+      },
+      "aggressive": {
+        "title": "Configuración agresiva",
+        "summary": "Perfil que prioriza la distancia y busca el máximo vuelo.",
+        "tradeoff": "Puede ampliar tus fallos si el contacto es irregular.",
+        "avoid": "Evítala si tu fallo actual ya tiene mucha dispersión lateral."
+      }
+    },
+    "badges": {
+      "recommended": "Recomendada",
+      "locked": "Fijada"
+    },
+    "metrics": {
+      "carry": "Vuelo",
+      "dispersion": "Dispersión",
+      "strokes": "Golpes ganados",
+      "confidence": "Confianza"
+    },
+    "why": {
+      "intentSplit": "La ponderación de {{accuracy}}% precisión / {{distance}}% distancia encaja con este perfil.",
+      "carry": "Con {{scenario}}, se prevé un vuelo de {{carry}} {{unit}}.",
+      "horizontalMiss": "Fallo lateral {{trend}} ({{dispersion}} {{unit}}) con un {{confidence}}% de confianza."
+    },
+    "labels": {
+      "tighter": "más contenido",
+      "wider": "más amplio"
+    },
+    "actions": {
+      "useSetup": "Usar esta configuración",
+      "lockSetup": "Fijar esta configuración",
+      "unlockSetup": "Liberar configuración",
+      "compareCurrent": "Comparar con la actual",
+      "saveToMyFits": "Guardar en Mis fittings"
+    },
+    "actionMessages": {
+      "activeSetup": "{{plan}} es ahora tu configuración activa.",
+      "locked": "{{plan}}: fijada durante esta sesión.",
+      "unlocked": "{{plan}}: liberada.",
+      "saved": "Guardado en Mis fittings."
+    },
+    "compare": {
+      "title": "Actual vs {{plan}}",
+      "current": "Actual",
+      "selected": "Seleccionada",
+      "delta": "Diferencia",
+      "deltaValue": "{{carry}} {{unit}} de vuelo, {{dispersion}} {{unit}} de dispersión",
+      "notAvailable": "No disponible"
+    },
+    "notes": {
+      "tradeoff": "A cambio",
+      "avoidIf": "Evítala si",
+      "shaftTarget": "Varilla recomendada",
+      "topClubs": "Mejores palos"
+    },
+    "bundleUnavailable": "El precio del conjunto no está disponible en este momento."
+  },
+  "copilot": {
+    "title": "Pregunta a Fit AI",
+    "subtitle": "Respuestas adaptadas a tu caso sobre presupuesto, dispersión, pros y contras y confianza.",
+    "placeholder": "Pregunta sobre presupuesto, dispersión, confianza o pros y contras...",
+    "send": "Enviar",
+    "thinking": "Analizando tu configuración...",
+    "error": "Fit AI no está disponible temporalmente. Inténtalo de nuevo.",
+    "missingContext": "Carga primero tus recomendaciones para usar Fit AI.",
+    "empty": "Haz una pregunta y recibe una respuesta específica para tu configuración.",
+    "mode": {
+      "llm": "IA en vivo",
+      "fallback": "IA guiada"
+    },
+    "chips": {
+      "why": "¿Por qué esta configuración?",
+      "budget": "Revisar presupuesto",
+      "dispersion": "¿Cómo cambia mi fallo a izquierda y derecha?",
+      "compare": "Comparar con la otra configuración"
+    },
+    "history": {
+      "assistant": "Fit AI",
+      "you": "Tú"
+    }
   }
 }

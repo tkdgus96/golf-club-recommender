@@ -1,6 +1,6 @@
 {
   "title": "골프 클럽 카탈로그",
-  "subtitle": "최고의 브랜드의 다양한 골프 클럽 컬렉션을 둘러보세요",
+  "subtitle": "주요 브랜드의 골프 클럽을 한곳에서 살펴보세요",
   "filters": {
     "title": "필터",
     "type": "클럽 종류",
@@ -10,21 +10,21 @@
     "search": "클럽 검색...",
     "all": "전체",
     "clearAll": "필터 초기화",
-    "minPrice": "최저가",
-    "maxPrice": "최고가"
+    "minPrice": "최저 가격",
+    "maxPrice": "최고 가격"
   },
   "results": {
-    "showing": "{{count}}개의 클럽 표시 중",
-    "noResults": "필터에 맞는 클럽이 없습니다",
-    "noResultsHint": "필터나 검색어를 조정해 보세요"
+    "showing": "클럽 {{count}}개",
+    "noResults": "조건에 맞는 클럽이 없습니다",
+    "noResultsHint": "필터나 검색어를 바꿔 보세요"
   },
   "pagination": {
-    "page": "{{total}} 페이지 중 {{current}} 페이지",
+    "page": "{{current}} / {{total}} 페이지",
     "prev": "이전",
     "next": "다음"
   },
   "card": {
-    "from": "가격",
+    "from": "최저",
     "viewDetails": "상세 보기"
   }
 }

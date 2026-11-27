@@ -1,50 +1,71 @@
 {
-  "title": "Encuentra Tus Palos Perfectos",
+  "title": "Encuentra tus palos ideales",
   "progress": "Paso {{current}} de {{total}}",
   "step1": {
-    "title": "¿Cuál es tu nivel de habilidad?",
+    "title": "¿Cuál es tu nivel de juego?",
     "beginner": {
       "label": "Principiante",
-      "description": "Nuevo en el golf o menos de un año jugando"
+      "description": "Nuevo en el golf o con menos de un año jugando"
     },
     "intermediate": {
       "label": "Intermedio",
-      "description": "Cómodo con lo básico, puntuación 90-110"
+      "description": "Dominas lo básico, haces entre 90 y 110 golpes"
     },
     "advanced": {
       "label": "Avanzado",
-      "description": "Jugador consistente, puntuación 75-90"
+      "description": "Jugador regular, haces entre 75 y 90 golpes"
     },
     "professional": {
       "label": "Profesional",
-      "description": "Golfista scratch o jugador competitivo"
+      "description": "Golfista scratch o de competición"
     }
   },
   "step2": {
     "title": "¿Cuál es tu velocidad de swing?",
     "slow": {
-      "label": "Lento",
+      "label": "Lenta",
       "description": "Menos de {{speed}}"
     },
     "moderate": {
-      "label": "Moderado",
+      "label": "Media",
       "description": "{{speedLow}} - {{speedHigh}}"
     },
     "fast": {
-      "label": "Rápido",
+      "label": "Rápida",
       "description": "{{speedLow}} - {{speedHigh}}"
     },
     "very_fast": {
-      "label": "Muy Rápido",
+      "label": "Muy rápida",
       "description": "Más de {{speed}}"
     }
   },
   "step3": {
-    "title": "¿Cuál es tu rango de presupuesto?",
-    "perClub": "Por palo, no el set completo",
+    "title": "¿Cuál es tu presupuesto?",
+    "perClub": "Por palo, no por el set completo",
     "min": "Mínimo",
     "max": "Máximo",
-    "range": "${{min}} - ${{max}}"
+    "range": "${{min}} - ${{max}}",
+    "presets": {
+      "entry": "Iniciación económica",
+      "mid": "Gama media",
+      "premium": "Premium",
+      "noLimit": "Sin límite"
+    },
+    "purchaseLinks": {
+      "title": "Comprar ahora: {{tier}}",
+      "subtitle": "Enlaces directos a tiendas para este nivel de presupuesto.",
+      "disclaimer": "Los precios y el stock cambian con frecuencia según la tienda.",
+      "labels": {
+        "callawayPreowned": "Callaway Pre-Owned",
+        "secondSwing": "2nd Swing (Usados)",
+        "pgaTourSuperstore": "PGA TOUR Superstore",
+        "golfGalaxy": "Golf Galaxy",
+        "fairwayJockey": "Fairway Jockey",
+        "taylorMade": "TaylorMade",
+        "titleist": "Titleist",
+        "pxg": "PXG"
+      }
+    }
   },
   "step4": {
     "title": "¿Con qué frecuencia juegas?",
@@ -53,90 +74,107 @@
       "description": "Algunas veces al año"
     },
     "monthly": {
-      "label": "Mensualmente",
+      "label": "Cada mes",
       "description": "1-3 veces al mes"
     },
     "weekly": {
-      "label": "Semanalmente",
+      "label": "Cada semana",
       "description": "Una o dos veces por semana"
     },
     "daily": {
-      "label": "Diariamente",
+      "label": "A diario",
       "description": "Casi todos los días"
     }
   },
   "step5": {
-    "title": "Cuéntanos sobre tu perfil físico",
-    "height": "Tu Estatura",
+    "title": "Cuéntanos sobre tu físico",
+    "height": "Tu estatura",
     "heightOptions": {
       "short": "Menos de {{height}}",
       "medium": "{{heightLow}} - {{heightHigh}}",
       "tall": "{{heightLow}} - {{heightHigh}}",
       "very_tall": "Más de {{height}}"
     },
-    "strength": "Tu Nivel de Fuerza",
+    "strength": "Tu nivel de fuerza",
     "strengthOptions": {
-      "light": "Ligero",
-      "average": "Promedio",
+      "light": "Poca",
+      "average": "Media",
       "strong": "Fuerte",
-      "very_strong": "Muy Fuerte"
+      "very_strong": "Muy fuerte"
     }
   },
   "step6": {
     "title": "¿Qué quieres mejorar?",
-    "subtitle": "Selecciona todo lo que aplique",
+    "subtitle": "Selecciona todas las que correspondan",
     "goals": {
-      "distance": "Más Distancia",
-      "accuracy": "Mejor Precisión",
-      "consistency": "Más Consistencia",
-      "forgiveness": "Mayor Tolerancia",
-      "control": "Mejor Control",
-      "feel": "Mejor Sensación"
+      "distance": "Más distancia",
+      "accuracy": "Más precisión",
+      "consistency": "Más regularidad",
+      "forgiveness": "Más tolerancia",
+      "control": "Más control",
+      "feel": "Mejor sensación"
     }
   },
-  "submitting": "Buscando tus palos perfectos...",
+  "stepCurrentClub": {
+    "title": "¿Qué palo usas actualmente?",
+    "subtitle": "Ingresa tu modelo actual para que podamos compararlo.",
+    "label": "Palo actual",
+    "placeholder": "Ej.: Titleist T200 hierro 7 o driver Qi10 Max",
+    "hint": "Así evitamos recomendarte exactamente el mismo modelo."
+  },
+  "stepBaseline": {
+    "title": "¿Cuáles son tu vuelo y tu dispersión actuales?",
+    "subtitle": "Ingresa tus cifras habituales en golpes recientes.",
+    "carryLabel": "Distancia de vuelo habitual",
+    "carryHint": "Vuelo medio con el palo que quieres ajustar ({{unit}})",
+    "dispersionLabel": "Dispersión izquierda/derecha habitual",
+    "dispersionHint": "Margen lateral medio de tus golpes ({{unit}})",
+    "assist": "Estos valores calibran directamente la puntuación de tus recomendaciones."
+  },
+  "submitting": "Buscando tus palos ideales...",
   "variant": {
-    "guided": "Guided mode: complete the full fitting sequence for higher-confidence recommendations.",
-    "express": "Express mode: we prefilled a fast-start full bag flow for quicker results."
+    "guided": "Modo guiado: completa todos los pasos del fitting para obtener recomendaciones más fiables.",
+    "express": "Modo exprés: ya rellenamos un fitting de bolsa completa para darte resultados más rápido."
   },
   "step0": {
-    "title": "What are you looking for?",
+    "title": "¿Qué estás buscando?",
     "full_set": {
-      "label": "Full Bag Fitting",
-      "description": "Build a complete set from scratch"
+      "label": "Fitting de bolsa completa",
+      "description": "Arma un set completo desde cero"
     },
     "driver": {
-      "label": "Driver Problem Solver",
-      "description": "Fix your slice, hook, or distance off the tee"
+      "label": "Soluciones para el driver",
+      "description": "Corrige tu slice, tu hook o gana distancia desde el tee"
     },
     "iron": {
-      "label": "Iron Consistency",
-      "description": "Improve approach shots and contact"
+      "label": "Regularidad con los hierros",
+      "description": "Mejora los golpes de approach y el contacto"
     },
     "wedge": {
-      "label": "Short Game",
-      "description": "Better control around the greens"
+      "label": "Juego corto",
+      "description": "Más control alrededor del green"
     }
   },
   "goalMode": {
-    "title": "What should this fitting optimize for?",
-    "distance": "Max Distance",
-    "fairwayHit": "Fairway Hit %",
-    "dispersion": "Tighter Dispersion",
-    "scoringGain": "Lower Expected Score"
+    "title": "¿Qué debe priorizar este fitting?",
+    "distance": "Distancia máxima",
+    "fairwayHit": "% de fairways acertados",
+    "dispersion": "Menos dispersión",
+    "scoringGain": "Bajar la puntuación"
   },
   "step1_problem": {
-    "title": "What's your biggest struggle?"
+    "title": "¿Cuál es tu mayor problema?"
   },
   "problems": {
-    "slice": "I Slice the ball (Curve Right)",
-    "hook": "I Hook the ball (Curve Left)",
-    "distance": "I need more Distance",
-    "launch": "I hit it too Low/High",
-    "consistency": "Inconsistent Contact",
-    "direction": "Trouble holding lines",
-    "chunk": "Fat/Chunked shots",
-    "thin": "Thin/Bladed shots",
-    "spin": "Need more Spin"
-  }
+    "slice": "Hago slice (la bola se va a la derecha)",
+    "hook": "Hago hook (la bola se va a la izquierda)",
+    "distance": "Necesito más distancia",
+    "launch": "Pego demasiado bajo o demasiado alto",
+    "consistency": "Contacto irregular",
+    "direction": "Me cuesta mantener la línea",
+    "chunk": "Golpes pesados (chuletas)",
+    "thin": "Golpes filados (topados)",
+    "spin": "Necesito más efecto"
+  },
+  "quickModeNote": "Modo fitting rápido: usamos los valores de tu perfil guardado para terminar en menos de 60 segundos."
 }

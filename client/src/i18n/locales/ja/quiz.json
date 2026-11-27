@@ -1,19 +1,19 @@
 {
-  "title": "あなたに最適なクラブを見つけよう",
+  "title": "あなたにぴったりのクラブを見つけよう",
   "progress": "ステップ {{current}} / {{total}}",
   "step1": {
-    "title": "あなたのスキルレベルは？",
+    "title": "あなたのレベルは？",
     "beginner": {
       "label": "初心者",
       "description": "ゴルフを始めて1年未満"
     },
     "intermediate": {
       "label": "中級者",
-      "description": "基本に慣れている、スコア90-110"
+      "description": "基本は身についている、スコア90〜110"
     },
     "advanced": {
       "label": "上級者",
-      "description": "安定したプレー、スコア75-90"
+      "description": "プレーが安定している、スコア75〜90"
     },
     "professional": {
       "label": "プロ",
@@ -21,7 +21,7 @@
     }
   },
   "step2": {
-    "title": "あなたのスイングスピードは？",
+    "title": "ヘッドスピードはどのくらいですか？",
     "slow": {
       "label": "遅い",
       "description": "{{speed}} 未満"
@@ -40,11 +40,32 @@
     }
   },
   "step3": {
-    "title": "予算範囲は？",
-    "perClub": "セットではなく、1本あたりの価格",
+    "title": "ご予算は？",
+    "perClub": "セット合計ではなく、1本あたりの金額です",
     "min": "最低",
     "max": "最高",
-    "range": "${{min}} - ${{max}}"
+    "range": "${{min}} - ${{max}}",
+    "presets": {
+      "entry": "入門向けコスパ重視",
+      "mid": "ミドルレンジ",
+      "premium": "プレミアム",
+      "noLimit": "上限なし"
+    },
+    "purchaseLinks": {
+      "title": "{{tier}}を今すぐ購入",
+      "subtitle": "この予算帯に合う販売店のページへ直接移動します。",
+      "disclaimer": "価格と在庫は販売店ごとに頻繁に変わります。",
+      "labels": {
+        "callawayPreowned": "Callaway Pre-Owned",
+        "secondSwing": "2nd Swing 中古クラブ",
+        "pgaTourSuperstore": "PGA TOUR Superstore",
+        "golfGalaxy": "Golf Galaxy",
+        "fairwayJockey": "Fairway Jockey",
+        "taylorMade": "TaylorMade",
+        "titleist": "Titleist",
+        "pxg": "PXG"
+      }
+    }
   },
   "step4": {
     "title": "どのくらいの頻度でプレーしますか？",
@@ -53,12 +74,12 @@
       "description": "年に数回"
     },
     "monthly": {
-      "label": "月に数回",
-      "description": "月に1-3回"
+      "label": "毎月",
+      "description": "月に1〜3回"
     },
     "weekly": {
       "label": "毎週",
-      "description": "週に1-2回"
+      "description": "週に1〜2回"
     },
     "daily": {
       "label": "毎日",
@@ -66,7 +87,7 @@
     }
   },
   "step5": {
-    "title": "あなたの体格を教えてください",
+    "title": "体格について教えてください",
     "height": "身長",
     "heightOptions": {
       "short": "{{height}} 以下",
@@ -74,12 +95,12 @@
       "tall": "{{heightLow}} - {{heightHigh}}",
       "very_tall": "{{height}} 以上"
     },
-    "strength": "筋力レベル",
+    "strength": "筋力",
     "strengthOptions": {
-      "light": "軽い",
+      "light": "弱め",
       "average": "普通",
-      "strong": "強い",
-      "very_strong": "非常に強い"
+      "strong": "強め",
+      "very_strong": "とても強い"
     }
   },
   "step6": {
@@ -87,56 +108,73 @@
     "subtitle": "該当するものをすべて選んでください",
     "goals": {
       "distance": "飛距離アップ",
-      "accuracy": "正確性の向上",
-      "consistency": "安定性の向上",
-      "forgiveness": "寛容性の向上",
-      "control": "コントロール向上",
-      "feel": "打感の向上"
+      "accuracy": "方向性アップ",
+      "consistency": "安定性アップ",
+      "forgiveness": "寛容性アップ",
+      "control": "コントロール性アップ",
+      "feel": "打感アップ"
     }
   },
-  "submitting": "最適なクラブを探しています...",
+  "stepCurrentClub": {
+    "title": "今お使いのクラブは？",
+    "subtitle": "比較の基準にするため、現在のモデルを入力してください。",
+    "label": "現在のクラブ",
+    "placeholder": "例: Titleist T200 7番アイアン / Qi10 Max ドライバー",
+    "hint": "今と同じモデルを提案しないために使います。"
+  },
+  "stepBaseline": {
+    "title": "現在のキャリーと左右ブレはどのくらいですか？",
+    "subtitle": "最近のショットの普段の数値を入力してください。",
+    "carryLabel": "普段のキャリー",
+    "carryHint": "対象クラブの平均キャリー ({{unit}})",
+    "dispersionLabel": "普段の左右ブレ",
+    "dispersionHint": "左右のミス幅の平均 ({{unit}})",
+    "assist": "この数値はおすすめスコアの計算に直接反映されます。"
+  },
+  "submitting": "ぴったりのクラブを探しています...",
   "variant": {
-    "guided": "Guided mode: complete the full fitting sequence for higher-confidence recommendations.",
-    "express": "Express mode: we prefilled a fast-start full bag flow for quicker results."
+    "guided": "ガイドモード: すべてのステップに答えて、より信頼度の高い提案を受け取れます。",
+    "express": "クイックモード: すぐに結果が出るよう、フルセット診断の初期値を入力済みです。"
   },
   "step0": {
-    "title": "What are you looking for?",
+    "title": "何をお探しですか？",
     "full_set": {
-      "label": "Full Bag Fitting",
-      "description": "Build a complete set from scratch"
+      "label": "フルセットのフィッティング",
+      "description": "ゼロからフルセットを組みます"
     },
     "driver": {
-      "label": "Driver Problem Solver",
-      "description": "Fix your slice, hook, or distance off the tee"
+      "label": "ドライバーの悩み解決",
+      "description": "スライス、フック、ティーショットの飛距離不足を改善します"
     },
     "iron": {
-      "label": "Iron Consistency",
-      "description": "Improve approach shots and contact"
+      "label": "アイアンの安定性",
+      "description": "アプローチショットとミート率を改善します"
     },
     "wedge": {
-      "label": "Short Game",
-      "description": "Better control around the greens"
+      "label": "ショートゲーム",
+      "description": "グリーン周りのコントロールを高めます"
     }
   },
   "goalMode": {
-    "title": "What should this fitting optimize for?",
-    "distance": "Max Distance",
-    "fairwayHit": "Fairway Hit %",
-    "dispersion": "Tighter Dispersion",
-    "scoringGain": "Lower Expected Score"
+    "title": "今回のフィッティングで何を重視しますか？",
+    "distance": "最大飛距離",
+    "fairwayHit": "フェアウェイキープ率",
+    "dispersion": "左右ブレを抑える",
+    "scoringGain": "スコアを縮める"
   },
   "step1_problem": {
-    "title": "What's your biggest struggle?"
+    "title": "いちばんの悩みは何ですか？"
   },
   "problems": {
-    "slice": "I Slice the ball (Curve Right)",
-    "hook": "I Hook the ball (Curve Left)",
-    "distance": "I need more Distance",
-    "launch": "I hit it too Low/High",
-    "consistency": "Inconsistent Contact",
-    "direction": "Trouble holding lines",
-    "chunk": "Fat/Chunked shots",
-    "thin": "Thin/Bladed shots",
-    "spin": "Need more Spin"
-  }
+    "slice": "スライスする（右に曲がる）",
+    "hook": "フックする（左に曲がる）",
+    "distance": "飛距離が足りない",
+    "launch": "弾道が低すぎる／高すぎる",
+    "consistency": "打点が安定しない",
+    "direction": "方向が安定しない",
+    "chunk": "ダフリが出る",
+    "thin": "トップが出る",
+    "spin": "スピンが足りない"
+  },
+  "quickModeNote": "クイック診断モード: 保存済みプロフィールの既定値を使い、60秒以内に診断します。"
 }

@@ -1,0 +1,5 @@
+Files in this folder come from Poly Haven (https://polyhaven.com) and are
+released under CC0 1.0 (public domain).
+
+sky_1k.hdr, sky_4k.jpg  HDRI "Kloofendal 48d Partly Cloudy (Pure Sky)"
+turf_*.jpg              Texture "Sparse Grass"

@@ -1,48 +1,106 @@
 {
   "title": "볼 비행 시뮬레이터",
-  "subtitle": "3D 볼 비행 시뮬레이터로 샷 궤적을 시각화하세요",
+  "subtitle": "3D 볼 비행 시뮬레이터로 샷 궤적을 확인해 보세요",
   "inputs": {
-    "title": "샷 파라미터",
+    "title": "샷 조건",
     "ballSpeed": "볼 스피드",
-    "clubSpeed": "클럽 스피드",
-    "launchAngle": "런치 앵글",
-    "clubFaceAngle": "클럽 페이스 앵글",
-    "clubPathAngle": "클럽 패스 앵글",
+    "clubSpeed": "헤드 스피드",
+    "launchAngle": "발사각",
+    "clubFaceAngle": "페이스 앵글",
+    "clubPathAngle": "클럽 패스",
     "backspin": "백스핀",
     "closed": "닫힘",
     "open": "열림",
-    "inToOut": "인-투-아웃",
-    "outToIn": "아웃-투-인"
+    "inToOut": "인투아웃",
+    "outToIn": "아웃투인",
+    "smashFactor": "스매시 팩터"
   },
   "buttons": {
-    "simulate": "샷 시뮬레이션",
-    "reset": "초기화"
+    "simulate": "시뮬레이션 실행",
+    "reset": "초기화",
+    "replay": "다시 보기"
   },
   "results": {
     "title": "샷 결과",
-    "empty": "파라미터를 조정하고 시뮬레이션 버튼을 클릭하세요",
+    "empty": "샷 조건을 조정하고 시뮬레이션 실행을 누르세요",
     "carry": "캐리 거리",
-    "total": "총 거리",
+    "total": "총 비거리",
     "maxHeight": "최고 높이",
-    "landingAngle": "랜딩 앵글",
-    "offline": "오프라인",
-    "flightTime": "비행 시간",
+    "landingAngle": "낙하각",
+    "offline": "좌우 편차",
+    "flightTime": "체공 시간",
     "left": "왼쪽",
     "right": "오른쪽",
-    "straight": "직선"
+    "straight": "중앙",
+    "statusShot": "최근 샷",
+    "statusPreview": "예상",
+    "apex": "최고점",
+    "carryShort": "캐리",
+    "spinAxis": "스핀축",
+    "totalSpin": "총 스핀량",
+    "sideSpin": "사이드 스핀",
+    "roll": "런",
+    "landingSpeed": "낙하 속도"
   },
   "units": {
     "mph": "mph",
     "kph": "km/h",
     "ms": "m/s",
-    "yards": "야드",
+    "yards": "yd",
     "meters": "m",
     "seconds": "초"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe",
-    "fallback": "3D preview switched to compatibility mode due to a WebGL issue."
+    "ultra": "렌더링: 최고 품질",
+    "balanced": "렌더링: 균형",
+    "safe": "렌더링: 안전 모드",
+    "fallback": "WebGL 문제로 3D 미리보기를 호환 모드로 전환했습니다.",
+    "loadingScene": "3D 장면을 불러오는 중..."
+  },
+  "fallback": {
+    "title": "3D 시뮬레이터를 사용할 수 없습니다",
+    "message": "이 기기에서 WebGL을 초기화할 수 없습니다."
+  },
+  "camera": {
+    "label": "카메라 시점",
+    "tee": "티 뒤",
+    "side": "측면",
+    "top": "위",
+    "overview": "전체"
+  },
+  "conditions": {
+    "title": "환경 조건",
+    "calm": "무풍",
+    "windSpeed": "풍속",
+    "windDirection": "풍향",
+    "windHelp": "원의 위쪽이 목표 방향입니다. 화살표는 바람이 부는 방향입니다.",
+    "altitude": "고도",
+    "temperature": "기온",
+    "firmness": "페어웨이 단단함",
+    "firmnessOptions": {
+      "soft": "무름",
+      "normal": "보통",
+      "firm": "단단함"
+    },
+    "wind": {
+      "head": "맞바람",
+      "headLeft": "왼쪽 앞바람",
+      "left": "왼쪽 옆바람",
+      "tailLeft": "왼쪽 뒷바람",
+      "tail": "뒷바람",
+      "tailRight": "오른쪽 뒷바람",
+      "right": "오른쪽 옆바람",
+      "headRight": "오른쪽 앞바람"
+    }
+  },
+  "dispersion": {
+    "show": "좌우 편차 분포 보기",
+    "level": "골퍼 수준",
+    "levels": {
+      "tour": "투어 프로",
+      "low": "로우 핸디캡",
+      "mid": "미드 핸디캡",
+      "high": "하이 핸디캡"
+    }
   }
 }

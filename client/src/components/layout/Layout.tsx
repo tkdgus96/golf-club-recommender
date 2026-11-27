@@ -13,10 +13,10 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer className="footer">
-        <p>{t("footer.copyright")}</p>
-        <p>
+        <div className="footer-inner">
+          <p>{t("footer.copyright")}</p>
           <Link to="/privacy">{t("footer.privacy", { defaultValue: "Data & Privacy" })}</Link>
-        </p>
+        </div>
       </footer>
     </div>
   );

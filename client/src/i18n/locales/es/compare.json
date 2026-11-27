@@ -1,58 +1,58 @@
 {
-  "title": "Herramienta de Comparación de Varillas",
-  "subtitle": "Compara las características de las varillas y predice cómo afectará el cambio a tu golpe",
-  "currentShaft": "Varilla Actual",
-  "targetShaft": "Varilla Objetivo",
-  "yourShotData": "Tus Datos de Golpe",
+  "title": "Comparador de varillas",
+  "subtitle": "Compara las características de las varillas y predice cómo cambiará tu golpe al cambiar de varilla",
+  "currentShaft": "Varilla actual",
+  "targetShaft": "Varilla objetivo",
+  "yourShotData": "Tus datos de golpe",
   "selectShaft": "Seleccionar varilla...",
   "searchShafts": "Buscar varillas...",
-  "clear": "Limpiar",
-  "moreResults": "+{{count}} más resultados",
+  "clear": "Borrar",
+  "moreResults": "+{{count}} resultados más",
   "applications": {
     "driver": "Driver",
-    "fairway_wood": "Madera de Calle",
+    "fairway_wood": "Madera de calle",
     "hybrid": "Híbrido",
     "iron": "Hierro",
     "wedge": "Wedge",
     "putter": "Putter"
   },
   "modes": {
-    "shotData": "Datos de Golpe",
-    "clubData": "Datos del Palo",
-    "shotDescription": "Ingresa datos del monitor de lanzamiento (velocidad, ángulo, spin)",
-    "clubDescription": "Ingresa datos de swing (velocidad del palo, ángulo de cara, trayectoria)"
+    "shotData": "Datos de golpe",
+    "clubData": "Datos del palo",
+    "shotDescription": "Ingresa los datos de tu monitor de lanzamiento (velocidad de bola, ángulo de lanzamiento, efecto)",
+    "clubDescription": "Ingresa los datos de tu swing (velocidad del palo, ángulo de la cara, trayectoria)"
   },
   "inputs": {
-    "ballSpeed": "Velocidad de Bola",
-    "launchAngle": "Ángulo de Lanzamiento",
-    "spinRate": "Tasa de Spin",
-    "carry": "Distancia de Carry",
-    "clubSpeed": "Velocidad del Palo",
-    "clubFaceAngle": "Ángulo de Cara",
-    "clubPathAngle": "Trayectoria del Palo",
-    "attackAngle": "Ángulo de Ataque",
-    "backspin": "Backspin",
-    "closed": "Cerrado",
-    "open": "Abierto",
-    "inToOut": "Dentro-Fuera",
-    "outToIn": "Fuera-Dentro",
-    "down": "Abajo",
-    "up": "Arriba"
+    "ballSpeed": "Velocidad de bola",
+    "launchAngle": "Ángulo de lanzamiento",
+    "spinRate": "Efecto",
+    "carry": "Distancia de vuelo",
+    "clubSpeed": "Velocidad del palo",
+    "clubFaceAngle": "Ángulo de la cara",
+    "clubPathAngle": "Trayectoria del palo",
+    "attackAngle": "Ángulo de ataque",
+    "backspin": "Efecto de retroceso",
+    "closed": "Cerrada",
+    "open": "Abierta",
+    "inToOut": "De dentro a fuera",
+    "outToIn": "De fuera a dentro",
+    "down": "Descendente",
+    "up": "Ascendente"
   },
   "buttons": {
-    "compare": "Comparar Varillas",
-    "reset": "Reiniciar"
+    "compare": "Comparar varillas",
+    "reset": "Restablecer"
   },
-  "predictedChanges": "Cambios Predichos",
+  "predictedChanges": "Cambios previstos",
   "metrics": {
-    "ballSpeed": "Velocidad de Bola",
-    "launchAngle": "Ángulo de Lanzamiento",
-    "spinRate": "Tasa de Spin",
-    "carry": "Distancia de Carry",
-    "clubFaceAngle": "Ángulo de Cara",
-    "clubPathAngle": "Ángulo de Trayectoria",
-    "faceToPath": "Cara a Trayectoria",
-    "offline": "Dispersión Izquierda/Derecha"
+    "ballSpeed": "Velocidad de bola",
+    "launchAngle": "Ángulo de lanzamiento",
+    "spinRate": "Efecto",
+    "carry": "Distancia de vuelo",
+    "clubFaceAngle": "Ángulo de la cara",
+    "clubPathAngle": "Trayectoria del palo",
+    "faceToPath": "Cara respecto a trayectoria",
+    "offline": "Dispersión izquierda/derecha"
   },
   "offline": {
     "left": "I",
@@ -60,24 +60,24 @@
     "center": "Centro"
   },
   "dispersion": {
-    "title": "Descomposición de Dispersión",
-    "startLine": "Impacto de Línea de Salida",
-    "curvature": "Impacto de Curvatura",
-    "band": "Banda de Dispersión 90%"
+    "title": "Desglose de la dispersión",
+    "startLine": "Efecto de la línea de salida",
+    "curvature": "Efecto de la curvatura",
+    "band": "Rango de dispersión del 90%"
   },
   "uncertainty": {
-    "carryRange": "Rango de Carry Predicho",
-    "offlineWindow": "Ventana Lateral Predicha",
-    "modelConfidence": "Confianza del Modelo"
+    "carryRange": "Rango de vuelo previsto",
+    "offlineWindow": "Desviación lateral prevista",
+    "modelConfidence": "Fiabilidad de la fuente"
   },
   "units": {
     "mph": "mph",
     "ms": "m/s",
     "rpm": "rpm",
-    "yards": "yds",
+    "yards": "yd",
     "meters": "m"
   },
-  "overallRating": "Calificación General",
+  "overallRating": "Valoración general",
   "ratings": {
     "distance": "Distancia",
     "accuracy": "Precisión",
@@ -86,63 +86,141 @@
     "same": "Igual"
   },
   "recommendations": {
-    "better": "Buena Opción",
-    "neutral": "Cambio Neutral",
-    "worse": "No Recomendado"
+    "better": "Buena opción",
+    "neutral": "Sin cambios notables",
+    "worse": "No recomendada"
   },
   "reasons": {
-    "moreDistance": "Esta varilla debería proporcionar más distancia",
-    "moreAccuracy": "Esta varilla debería mejorar la precisión y consistencia",
-    "betterOverall": "Esta varilla ofrece mejoras tanto en distancia como en precisión",
+    "moreDistance": "Esta varilla debería darte más distancia",
+    "moreAccuracy": "De media, los golpes deberían caer más cerca de la línea de objetivo",
+    "betterOverall": "Deberían mejorar tanto la dirección como la distancia",
     "lessDistance": "Podrías perder distancia con esta varilla",
-    "lessAccuracy": "Esta varilla puede reducir la precisión y consistencia",
-    "worseOverall": "Esta varilla puede no adaptarse bien a tu swing",
-    "neutral": "Las diferencias son mínimas - cualquier varilla debería funcionar bien",
-    "betterExpectedStrokes": "This setup projects lower expected strokes for the same target window",
-    "worseExpectedStrokes": "This setup projects higher expected strokes with wider miss cost"
+    "lessAccuracy": "De media, los golpes podrían caer más lejos de la línea de objetivo",
+    "worseOverall": "Podrían empeorar tanto la dirección como la distancia",
+    "neutral": "Las diferencias son mínimas: cualquiera de las dos varillas te irá bien",
+    "betterExpectedStrokes": "Esta configuración prevé menos golpes esperados para el mismo margen de objetivo",
+    "worseExpectedStrokes": "Esta configuración prevé más golpes esperados y fallos más costosos",
+    "tradeOff": "Una parte puede mejorar y otra empeorar. Prueba ambas antes de decidir.",
+    "withinNoise": "El cambio esperado está dentro de la variación normal entre golpes."
   },
-  "trajectoryComparison": "Comparación de Trayectoria",
+  "trajectoryComparison": "Comparación de trayectorias",
   "legend": {
     "current": "Actual",
     "target": "Objetivo"
   },
   "emptyState": {
-    "title": "Compara el Rendimiento de Varillas",
-    "description": "Selecciona varillas e ingresa tus datos de golpe para ver los cambios predichos",
+    "title": "Compara el rendimiento de las varillas",
+    "description": "Selecciona las varillas e ingresa tus datos de golpe para ver los cambios previstos",
     "step1": "Selecciona tu varilla actual",
     "step2": "Selecciona la varilla que quieres probar",
-    "step3": "Ingresa tus datos de golpe típicos",
-    "step4": "Haz clic en 'Comparar Varillas' para ver los cambios predichos"
+    "step3": "Ingresa tus datos de golpe habituales",
+    "step4": "Pulsa «Comparar varillas» para ver los cambios previstos"
   },
   "fallback": {
-    "title": "3D preview unavailable",
-    "description": "Your browser/device blocked WebGL. The data and recommendation panel still use full calculations."
+    "title": "Vista previa 3D no disponible",
+    "description": "Tu navegador o dispositivo bloqueó WebGL. Los datos y las recomendaciones se siguen calculando con el modelo completo."
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe"
+    "ultra": "Calidad gráfica: ultra",
+    "balanced": "Calidad gráfica: equilibrada",
+    "safe": "Calidad gráfica: modo seguro",
+    "loadingComparison": "Cargando comparación 3D..."
   },
-  "shaftApplication": "Shaft Category",
+  "shaftApplication": "Categoría de varilla",
   "strokes": {
-    "current": "Expected Strokes (Current)",
-    "predicted": "Expected Strokes (Target)",
-    "delta": "Expected Strokes Gain"
+    "current": "Golpes esperados (actual)",
+    "predicted": "Golpes esperados (objetivo)",
+    "delta": "Mejora en golpes esperados"
   },
   "probability": {
-    "title": "Probability Bands",
-    "carry": "Carry (P10/P50/P90)",
-    "offline": "Offline (P10/P50/P90)"
+    "title": "Rangos de probabilidad",
+    "carry": "Vuelo (P10/P50/P90)",
+    "offline": "Desviación lateral (P10/P50/P90)"
   },
   "calibration": {
-    "title": "Personal Calibration",
-    "subtitle": "Tune this model to your launch monitor tendencies.",
-    "ballSpeedBias": "Ball Speed Bias",
-    "launchAngleBias": "Launch Angle Bias",
-    "spinRateBias": "Spin Rate Bias",
-    "faceAngleBias": "Face Angle Bias",
-    "pathAngleBias": "Path Angle Bias",
-    "dispersionBias": "Dispersion Bias",
-    "reset": "Reset Calibration"
+    "title": "Calibración personal",
+    "subtitle": "Ajusta el modelo a las tendencias de tu monitor de lanzamiento.",
+    "ballSpeedBias": "Ajuste de velocidad de bola",
+    "launchAngleBias": "Ajuste de ángulo de lanzamiento",
+    "spinRateBias": "Ajuste de efecto",
+    "faceAngleBias": "Ajuste de ángulo de la cara",
+    "pathAngleBias": "Ajuste de trayectoria del palo",
+    "dispersionBias": "Ajuste de dispersión",
+    "reset": "Restablecer calibración"
+  },
+  "summary": {
+    "carry": "Cambio en el vuelo",
+    "to": "a",
+    "similar": "Casi igual",
+    "withinNoise": "Dentro del margen de medición",
+    "spinVaries": "Sube para unos golfistas y baja para otros",
+    "carryHelp": "En las pruebas publicadas, la diferencia de vuelo entre varillas fue de 0 a 10 yd y a menudo no se distinguía de la variación entre golpes.",
+    "direction": "Dirección lateral",
+    "right": "Derecha",
+    "left": "Izquierda",
+    "noShift": "Sin cambio",
+    "helpsLeftMiss": "Ayuda si sueles fallar a la izquierda",
+    "helpsRightMiss": "Ayuda si sueles fallar a la derecha",
+    "closer": "Más cerca de la línea de objetivo",
+    "farther": "Más lejos de la línea de objetivo",
+    "directionHelpKnown": "Cambio en dónde cae la bola de media. Es el efecto más claro de cambiar de varilla y viene sobre todo del torque. En un estudio con 40 golfistas, una varilla con 6° más de torque dejó la cara 1° más abierta y la bola unas 5 yd más a la derecha.",
+    "directionHelpUnknown": "Cambio en dónde cae la bola de media. No conocemos tu efecto habitual, así que no lo valoramos como mejor o peor. Introduce el ángulo de cara y la trayectoria en la pestaña de datos del palo para obtener una valoración.",
+    "spreadTitle": "Dispersión entre golpes",
+    "spreadText": "Suponemos que tus golpes se abren unos ±{{current}} {{unit}} (1 desviación estándar), el valor que Broadie 2008 midió para golfistas que pegan a esta distancia. En estudios controlados, cambiar la rigidez o el torque no cambió esta dispersión, así que el efecto de la varilla se fija en cero."
+  },
+  "basis": {
+    "title": "Por qué se muestran rangos",
+    "text": "En estudios controlados que cambiaron la rigidez, el torque o el peso de la varilla (12-40 golfistas), los cambios medios fueron pequeños y a menudo iban en sentidos opuestos según el golfista. Cada rango combina las diferencias entre golfistas medidas en esos estudios con la incertidumbre de las propias especificaciones, y muestra dónde caerían 8 de cada 10 golfistas.",
+    "reasons": {
+      "differentMakers": "Las dos varillas son de fabricantes distintos y la flexión no sigue un estándar común: una R de un fabricante puede ser más rígida que una S de otro.",
+      "lowDataConfidence": "Una de las varillas tiene especificaciones incompletas o sin confirmar.",
+      "largeSpecGap": "La diferencia entre las varillas supera lo probado en los estudios (4 pasos de flexión, 6° de torque, 37 g), así que los efectos se extienden al mismo ritmo.",
+      "calibrated": "Se aplica tu calibración personal.",
+      "missingSpecs": "Faltan etiquetas de vuelo o efecto, o son de marcas distintas, así que la diferencia de etiqueta se trata como incierta en un paso.",
+      "stockUnverified": "No está confirmado si la varilla de serie es igual a la de venta con el mismo nombre.",
+      "stockVersion": "La varilla de serie es una versión exclusiva. Puede diferir de la varilla de venta con el mismo nombre, normalmente con más torque.",
+      "torqueEstimated": "Una varilla no publica su torque, así que se estima con la media de 883 varillas del mismo peso.",
+      "driverStudiesApplied": "Todos los estudios de rigidez y torque usaron drivers. Sus resultados se aplican sin cambios a este palo.",
+      "stockFlexSofter": "Las varillas de serie del mercado japonés midieron de media un paso más blandas que las aftermarket con la misma etiqueta (17 pares en las mismas cabezas). Se aplica esa diferencia.",
+      "stockFlexFirmer": "Las varillas de serie PING Tour midieron un paso más rígidas que las aftermarket con la misma etiqueta. Se aplica esa diferencia.",
+      "stockFlexUnmeasured": "No hay mediciones de rigidez de varillas de serie del mercado estadounidense, así que la diferencia entre etiqueta y rigidez real se trata como incierta en un paso."
+    }
+  },
+  "details": {
+    "title": "Detalles del modelo",
+    "help": "Valores únicos calculados por el modelo. Úsalos para ver la dirección del cambio, no la cantidad exacta."
+  },
+  "stock": {
+    "sourceStock": "Varilla de serie de mi driver",
+    "sourceList": "Elegir de la lista de varillas",
+    "help": "Elige el driver que tienes y compararemos con la varilla con la que venía.",
+    "market": "Mercado",
+    "markets": {
+      "KR": "Corea",
+      "JP": "Japón",
+      "US": "EE. UU."
+    },
+    "loading": "Cargando varillas de serie...",
+    "loadFailed": "No se pudieron cargar las varillas de serie. Elige de la lista de varillas.",
+    "brand": "Marca",
+    "model": "Modelo",
+    "head": "Cabeza",
+    "allHeads": "Todas las cabezas",
+    "shaft": "Varilla de serie",
+    "flex": "Flexión",
+    "choose": "Elegir",
+    "koreaCoverage": "Hay datos de especificación coreana para {{brands}}. Para otras marcas, elige la especificación de Japón o EE. UU.",
+    "weight": "Peso",
+    "torque": "Torque",
+    "launchSpin": "Vuelo / efecto",
+    "kickPoint": "Punto de flexión",
+    "notPublished": "No publicado",
+    "source": "Fuente de la especificación",
+    "types": {
+      "proprietary": "Varilla propia de la marca",
+      "made_for": "Versión exclusiva para esta marca, con construcción distinta a la varilla de venta del mismo nombre.",
+      "real_deal": "Igual que la varilla de venta",
+      "unknown": "No está confirmado si es igual a la varilla de venta del mismo nombre."
+    }
   }
 }

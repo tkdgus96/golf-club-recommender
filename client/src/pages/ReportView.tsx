@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { getSharedReport } from "../utils/reporting";
+import "../styles/non-home.css";
 
 export default function ReportView() {
   const { t } = useTranslation("common");

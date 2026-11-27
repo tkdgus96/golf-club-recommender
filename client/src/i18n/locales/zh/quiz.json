@@ -1,19 +1,19 @@
 {
-  "title": "找到最适合您的球杆",
+  "title": "找到最适合你的球杆",
   "progress": "第 {{current}} 步，共 {{total}} 步",
   "step1": {
-    "title": "您的技术水平如何？",
+    "title": "你的水平如何？",
     "beginner": {
-      "label": "初学者",
-      "description": "刚接触高尔夫或打球不到一年"
+      "label": "初学",
+      "description": "刚接触高尔夫，或打球不到一年"
     },
     "intermediate": {
       "label": "中级",
-      "description": "掌握基础技术，成绩在90-110之间"
+      "description": "基本功熟练，成绩 90-110 杆"
     },
     "advanced": {
       "label": "高级",
-      "description": "稳定发挥，成绩在75-90之间"
+      "description": "发挥稳定，成绩 75-90 杆"
     },
     "professional": {
       "label": "职业",
@@ -21,7 +21,7 @@
     }
   },
   "step2": {
-    "title": "您的挥杆速度如何？",
+    "title": "你的挥杆速度如何？",
     "slow": {
       "label": "慢",
       "description": "低于 {{speed}}"
@@ -36,29 +36,50 @@
     },
     "very_fast": {
       "label": "非常快",
-      "description": "超过 {{speed}}"
+      "description": "高于 {{speed}}"
     }
   },
   "step3": {
-    "title": "您的预算范围是多少？",
-    "perClub": "每支球杆的价格，非整套",
+    "title": "你的预算是多少？",
+    "perClub": "单支球杆价格，不是整套",
     "min": "最低",
     "max": "最高",
-    "range": "${{min}} - ${{max}}"
+    "range": "${{min}} - ${{max}}",
+    "presets": {
+      "entry": "入门高性价比",
+      "mid": "中端",
+      "premium": "高端",
+      "noLimit": "不限预算"
+    },
+    "purchaseLinks": {
+      "title": "立即购买{{tier}}",
+      "subtitle": "该预算档位的零售商直达链接。",
+      "disclaimer": "各零售商的价格和库存经常变动。",
+      "labels": {
+        "callawayPreowned": "Callaway Pre-Owned",
+        "secondSwing": "2nd Swing 二手球杆",
+        "pgaTourSuperstore": "PGA TOUR Superstore",
+        "golfGalaxy": "Golf Galaxy",
+        "fairwayJockey": "Fairway Jockey",
+        "taylorMade": "TaylorMade",
+        "titleist": "Titleist",
+        "pxg": "PXG"
+      }
+    }
   },
   "step4": {
-    "title": "您多久打一次球？",
+    "title": "你多久打一次球？",
     "occasional": {
       "label": "偶尔",
       "description": "一年几次"
     },
     "monthly": {
       "label": "每月",
-      "description": "每月1-3次"
+      "description": "每月 1-3 次"
     },
     "weekly": {
       "label": "每周",
-      "description": "每周1-2次"
+      "description": "每周 1-2 次"
     },
     "daily": {
       "label": "每天",
@@ -66,7 +87,7 @@
     }
   },
   "step5": {
-    "title": "请告诉我们您的身体情况",
+    "title": "说说你的身体条件",
     "height": "身高",
     "heightOptions": {
       "short": "{{height}} 以下",
@@ -74,7 +95,7 @@
       "tall": "{{heightLow}} - {{heightHigh}}",
       "very_tall": "{{height}} 以上"
     },
-    "strength": "力量水平",
+    "strength": "力量",
     "strengthOptions": {
       "light": "较弱",
       "average": "一般",
@@ -83,60 +104,77 @@
     }
   },
   "step6": {
-    "title": "您想改善什么？",
-    "subtitle": "请选择所有适用项",
+    "title": "你想提升哪方面？",
+    "subtitle": "可多选",
     "goals": {
-      "distance": "更远的距离",
-      "accuracy": "更高的精准度",
-      "consistency": "更好的一致性",
-      "forgiveness": "更高的容错性",
-      "control": "更好的控制力",
-      "feel": "更好的手感"
+      "distance": "打得更远",
+      "accuracy": "更精准",
+      "consistency": "更稳定",
+      "forgiveness": "容错性更高",
+      "control": "控制更好",
+      "feel": "手感更好"
     }
   },
-  "submitting": "正在为您寻找最佳球杆...",
+  "stepCurrentClub": {
+    "title": "你现在用的是什么球杆？",
+    "subtitle": "输入你现在的型号，方便我们做对比。",
+    "label": "当前球杆",
+    "placeholder": "例如：Titleist T200 7号铁 或 Qi10 Max 一号木",
+    "hint": "用于避免给你推荐完全相同的型号。"
+  },
+  "stepBaseline": {
+    "title": "你现在的落点距离和左右偏差是多少？",
+    "subtitle": "填写你近期击球的平时数据。",
+    "carryLabel": "平时落点距离",
+    "carryHint": "目标球杆的平均落点距离 ({{unit}})",
+    "dispersionLabel": "平时左右偏差",
+    "dispersionHint": "左右偏差范围的平均值 ({{unit}})",
+    "assist": "这些数值会直接用于校准推荐评分。"
+  },
+  "submitting": "正在为你寻找最合适的球杆...",
   "variant": {
-    "guided": "Guided mode: complete the full fitting sequence for higher-confidence recommendations.",
-    "express": "Express mode: we prefilled a fast-start full bag flow for quicker results."
+    "guided": "引导模式：完成全部定制步骤，获得置信度更高的推荐。",
+    "express": "快速模式：已为你预填整套球杆定制的默认选项，更快得到结果。"
   },
   "step0": {
-    "title": "What are you looking for?",
+    "title": "你想解决什么？",
     "full_set": {
-      "label": "Full Bag Fitting",
-      "description": "Build a complete set from scratch"
+      "label": "整套球杆定制",
+      "description": "从零开始搭配一整套球杆"
     },
     "driver": {
-      "label": "Driver Problem Solver",
-      "description": "Fix your slice, hook, or distance off the tee"
+      "label": "一号木问题诊断",
+      "description": "解决右曲、左曲或开球距离不足"
     },
     "iron": {
-      "label": "Iron Consistency",
-      "description": "Improve approach shots and contact"
+      "label": "铁杆稳定性",
+      "description": "改善攻果岭和触球质量"
     },
     "wedge": {
-      "label": "Short Game",
-      "description": "Better control around the greens"
+      "label": "短杆",
+      "description": "提升果岭周边的控制"
     }
   },
   "goalMode": {
-    "title": "What should this fitting optimize for?",
-    "distance": "Max Distance",
-    "fairwayHit": "Fairway Hit %",
-    "dispersion": "Tighter Dispersion",
-    "scoringGain": "Lower Expected Score"
+    "title": "这次定制最看重什么？",
+    "distance": "最大距离",
+    "fairwayHit": "上球道率",
+    "dispersion": "缩小左右偏差",
+    "scoringGain": "降低杆数"
   },
   "step1_problem": {
-    "title": "What's your biggest struggle?"
+    "title": "你最大的困扰是什么？"
   },
   "problems": {
-    "slice": "I Slice the ball (Curve Right)",
-    "hook": "I Hook the ball (Curve Left)",
-    "distance": "I need more Distance",
-    "launch": "I hit it too Low/High",
-    "consistency": "Inconsistent Contact",
-    "direction": "Trouble holding lines",
-    "chunk": "Fat/Chunked shots",
-    "thin": "Thin/Bladed shots",
-    "spin": "Need more Spin"
-  }
+    "slice": "右曲球（球向右弯）",
+    "hook": "左曲球（球向左弯）",
+    "distance": "距离不够",
+    "launch": "弹道太低或太高",
+    "consistency": "触球不稳定",
+    "direction": "方向不稳定",
+    "chunk": "打厚（先打到地）",
+    "thin": "打薄（剃头球）",
+    "spin": "倒旋不足"
+  },
+  "quickModeNote": "快速定制模式：使用已保存档案的默认值，60 秒内完成定制。"
 }

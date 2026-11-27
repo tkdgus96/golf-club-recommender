@@ -65,6 +65,43 @@ export class Shaft {
   @Column({ type: "decimal", precision: 3, scale: 2, nullable: true })
   dataConfidence!: number | null;
 
+  // --- Stock (OEM-supplied) shafts -------------------------------------------
+  // Research data: server/src/seed/research/stock-shafts.json
+
+  @Column({ type: "boolean", default: false })
+  isStock!: boolean;
+
+  @Column({ type: "varchar", length: 60, nullable: true })
+  stockOem!: string | null;
+
+  @Column({ type: "varchar", length: 120, nullable: true })
+  stockFamily!: string | null;
+
+  @Column({ type: "int", nullable: true })
+  stockYear!: number | null;
+
+  /** "KR", "JP", "KR+JP" or "US" */
+  @Column({ type: "varchar", length: 10, nullable: true })
+  stockMarket!: string | null;
+
+  @Column({ type: "simple-json", nullable: true })
+  stockHeads!: string[] | null;
+
+  /** proprietary | made_for | real_deal | unknown */
+  @Column({ type: "varchar", length: 20, nullable: true })
+  stockType!: string | null;
+
+  /** oem_own_shaft | verified_statement | weak */
+  @Column({ type: "varchar", length: 30, nullable: true })
+  stockTypeEvidence!: string | null;
+
+  /** Flex as the OEM prints it ("SR", "S (M-43)", "6.0"); `flex` is normalised */
+  @Column({ type: "varchar", length: 40, nullable: true })
+  flexLabel!: string | null;
+
+  @Column({ type: "varchar", length: 40, nullable: true })
+  kickPoint!: string | null;
+
   @CreateDateColumn()
   createdAt!: Date;
 

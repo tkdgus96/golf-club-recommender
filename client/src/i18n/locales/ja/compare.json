@@ -1,13 +1,13 @@
 {
-  "title": "シャフト比較ツール",
-  "subtitle": "シャフト特性を比較し、シャフト変更がショットに与える影響を予測します",
+  "title": "シャフト比較",
+  "subtitle": "シャフトの特性を比べて、替えたときにショットがどう変わるかを予測します",
   "currentShaft": "現在のシャフト",
   "targetShaft": "比較シャフト",
   "yourShotData": "あなたのショットデータ",
   "selectShaft": "シャフトを選択...",
   "searchShafts": "シャフトを検索...",
   "clear": "クリア",
-  "moreResults": "+{{count}}件の結果",
+  "moreResults": "ほか{{count}}件",
   "applications": {
     "driver": "ドライバー",
     "fairway_wood": "フェアウェイウッド",
@@ -19,25 +19,25 @@
   "modes": {
     "shotData": "ショットデータ",
     "clubData": "クラブデータ",
-    "shotDescription": "弾道測定器のデータを入力（ボールスピード、打ち出し角、スピン）",
-    "clubDescription": "スイングデータを入力（ヘッドスピード、フェース角、スイング軌道）"
+    "shotDescription": "弾道測定器のデータを入力します（ボールスピード、打ち出し角、スピン量）",
+    "clubDescription": "スイングデータを入力します（ヘッドスピード、フェース角、クラブパス）"
   },
   "inputs": {
     "ballSpeed": "ボールスピード",
     "launchAngle": "打ち出し角",
     "spinRate": "スピン量",
-    "carry": "キャリー距離",
+    "carry": "キャリー",
     "clubSpeed": "ヘッドスピード",
     "clubFaceAngle": "フェース角",
-    "clubPathAngle": "スイング軌道",
+    "clubPathAngle": "クラブパス",
     "attackAngle": "入射角",
     "backspin": "バックスピン",
     "closed": "クローズ",
     "open": "オープン",
-    "inToOut": "イン-トゥ-アウト",
-    "outToIn": "アウト-トゥ-イン",
-    "down": "ダウン",
-    "up": "アップ"
+    "inToOut": "インサイドアウト",
+    "outToIn": "アウトサイドイン",
+    "down": "ダウンブロー",
+    "up": "アッパーブロー"
   },
   "buttons": {
     "compare": "シャフトを比較",
@@ -48,10 +48,10 @@
     "ballSpeed": "ボールスピード",
     "launchAngle": "打ち出し角",
     "spinRate": "スピン量",
-    "carry": "キャリー距離",
+    "carry": "キャリー",
     "clubFaceAngle": "フェース角",
-    "clubPathAngle": "クラブパス角",
-    "faceToPath": "フェース to パス",
+    "clubPathAngle": "クラブパス",
+    "faceToPath": "フェース・トゥ・パス",
     "offline": "左右ブレ"
   },
   "offline": {
@@ -60,46 +60,48 @@
     "center": "センター"
   },
   "dispersion": {
-    "title": "左右ブレ分解",
+    "title": "左右ブレの要因",
     "startLine": "打ち出し方向の影響",
     "curvature": "曲がりの影響",
     "band": "90% ブレ幅"
   },
   "uncertainty": {
-    "carryRange": "予測キャリー範囲",
-    "offlineWindow": "予測左右範囲",
-    "modelConfidence": "モデル信頼度"
+    "carryRange": "キャリーの予測範囲",
+    "offlineWindow": "左右ブレの予測範囲",
+    "modelConfidence": "スペック出典の信頼度"
   },
   "units": {
     "mph": "mph",
     "ms": "m/s",
     "rpm": "rpm",
-    "yards": "ヤード",
+    "yards": "yd",
     "meters": "m"
   },
   "overallRating": "総合評価",
   "ratings": {
     "distance": "飛距離",
-    "accuracy": "正確性",
+    "accuracy": "方向性",
     "better": "向上",
     "worse": "低下",
     "same": "同等"
   },
   "recommendations": {
-    "better": "おすすめ",
-    "neutral": "中立的な変化",
-    "worse": "非推奨"
+    "better": "相性良好",
+    "neutral": "ほぼ変化なし",
+    "worse": "おすすめしません"
   },
   "reasons": {
-    "moreDistance": "このシャフトはより飛距離が出る可能性があります",
-    "moreAccuracy": "このシャフトは正確性と安定性を向上させる可能性があります",
-    "betterOverall": "このシャフトは飛距離と正確性の両方で改善が期待できます",
+    "moreDistance": "このシャフトに替えると飛距離アップが見込めます",
+    "moreAccuracy": "平均的にターゲットラインの近くに落ちる見込みです",
+    "betterOverall": "方向と飛距離の両方が良くなる見込みです",
     "lessDistance": "このシャフトでは飛距離が落ちる可能性があります",
-    "lessAccuracy": "このシャフトは正確性と安定性が低下する可能性があります",
-    "worseOverall": "このシャフトはあなたのスイングに合わない可能性があります",
-    "neutral": "差は最小限です - どちらのシャフトでも問題ありません",
-    "betterExpectedStrokes": "This setup projects lower expected strokes for the same target window",
-    "worseExpectedStrokes": "This setup projects higher expected strokes with wider miss cost"
+    "lessAccuracy": "平均的にターゲットラインから外れる可能性があります",
+    "worseOverall": "方向と飛距離の両方が悪くなる可能性があります",
+    "neutral": "差はごくわずかです。どちらのシャフトでも問題ありません",
+    "betterExpectedStrokes": "同じ狙い幅に対して、期待打数が少なくなる見込みです",
+    "worseExpectedStrokes": "ミスの幅が広がり、期待打数が増える見込みです",
+    "tradeOff": "一方は良くなり、もう一方は悪くなる可能性があります。実際に打って決めることをおすすめします。",
+    "withinNoise": "予測される変化は、ショットごとのばらつきの範囲内です。"
   },
   "trajectoryComparison": "弾道比較",
   "legend": {
@@ -108,41 +110,117 @@
   },
   "emptyState": {
     "title": "シャフト性能を比較",
-    "description": "シャフトを選択し、ショットデータを入力して予測される変化を確認してください",
+    "description": "シャフトを選んでショットデータを入力すると、予測される変化を表示します",
     "step1": "現在のシャフトを選択",
     "step2": "試してみたいシャフトを選択",
-    "step3": "通常のショットデータを入力",
-    "step4": "「シャフトを比較」をクリックして予測される変化を確認"
+    "step3": "普段のショットデータを入力",
+    "step4": "「シャフトを比較」を押して予測される変化を確認"
   },
   "fallback": {
-    "title": "3D preview unavailable",
-    "description": "Your browser/device blocked WebGL. The data and recommendation panel still use full calculations."
+    "title": "3Dプレビューを利用できません",
+    "description": "ブラウザまたは端末でWebGLがブロックされています。数値とおすすめ結果は通常どおり計算されます。"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe"
+    "ultra": "描画品質: 最高",
+    "balanced": "描画品質: バランス",
+    "safe": "描画品質: セーフモード",
+    "loadingComparison": "3D比較を読み込み中..."
   },
-  "shaftApplication": "Shaft Category",
+  "shaftApplication": "シャフトカテゴリー",
   "strokes": {
-    "current": "Expected Strokes (Current)",
-    "predicted": "Expected Strokes (Target)",
-    "delta": "Expected Strokes Gain"
+    "current": "期待打数（現在）",
+    "predicted": "期待打数（比較）",
+    "delta": "期待打数の改善"
   },
   "probability": {
-    "title": "Probability Bands",
-    "carry": "Carry (P10/P50/P90)",
-    "offline": "Offline (P10/P50/P90)"
+    "title": "確率レンジ",
+    "carry": "キャリー (P10/P50/P90)",
+    "offline": "左右ブレ (P10/P50/P90)"
   },
   "calibration": {
-    "title": "Personal Calibration",
-    "subtitle": "Tune this model to your launch monitor tendencies.",
-    "ballSpeedBias": "Ball Speed Bias",
-    "launchAngleBias": "Launch Angle Bias",
-    "spinRateBias": "Spin Rate Bias",
-    "faceAngleBias": "Face Angle Bias",
-    "pathAngleBias": "Path Angle Bias",
-    "dispersionBias": "Dispersion Bias",
-    "reset": "Reset Calibration"
+    "title": "個別補正",
+    "subtitle": "お使いの弾道測定器の傾向に合わせてモデルを調整します。",
+    "ballSpeedBias": "ボールスピード補正",
+    "launchAngleBias": "打ち出し角補正",
+    "spinRateBias": "スピン量補正",
+    "faceAngleBias": "フェース角補正",
+    "pathAngleBias": "クラブパス補正",
+    "dispersionBias": "左右ブレ補正",
+    "reset": "補正をリセット"
+  },
+  "summary": {
+    "carry": "キャリーの変化",
+    "to": "から",
+    "similar": "ほぼ同じ",
+    "withinNoise": "測定誤差の範囲内",
+    "spinVaries": "ゴルファーによって増える場合も減る場合もあります",
+    "carryHelp": "公開されたシャフト比較テストでは、キャリーの差は0〜10ydで、ショットごとのばらつきと区別しにくい場合が多くありました。",
+    "direction": "左右の方向",
+    "right": "右",
+    "left": "左",
+    "noShift": "変化なし",
+    "helpsLeftMiss": "左へのミスが多い方に有利",
+    "helpsRightMiss": "右へのミスが多い方に有利",
+    "closer": "ターゲットラインに近づく",
+    "farther": "ターゲットラインから離れる",
+    "directionHelpKnown": "平均的な落下方向の変化です。シャフト交換で最もはっきり変わる値で、主にトルクの差から生じます。40人の実験では、トルクが6°大きいシャフトでフェースが約1°開き、ボールが約5yd右に落ちました。",
+    "directionHelpUnknown": "平均的な落下方向の変化です。普段の球筋がわからないため、良し悪しは判定していません。クラブデータのタブでフェース角とクラブパスを入力すると判定します。",
+    "spreadTitle": "ショットの散らばり幅",
+    "spreadText": "現在のショットは左右に約±{{current}}{{unit}}（標準偏差）散らばると想定しています。Broadie 2008の実測で同じ飛距離のゴルファーの値です。統制実験では硬さやトルクを変えてもこの幅は変わらなかったため、シャフトによる変化は0としています。"
+  },
+  "basis": {
+    "title": "範囲で表示している理由",
+    "text": "シャフトの硬さ、トルク、重量を変えた統制実験（ゴルファー12〜40人）では、平均の変化は小さく、ゴルファーによって逆に動くことも多くありました。各範囲は、その実験で測ったゴルファー間の差とスペック自体の不確かさを合わせ、10人中8人が入る幅で計算しています。",
+    "reasons": {
+      "differentMakers": "2本のシャフトはメーカーが異なります。フレックス表記はメーカーごとに基準が違い、あるメーカーのRが別メーカーのSより硬いこともあります。",
+      "lowDataConfidence": "どちらかのシャフトはスペックが欠けているか、未確認です。",
+      "largeSpecGap": "2本の差が研究で試した範囲（フレックス4段階、トルク6°、重量37g）を超えるため、その外側は同じ割合で延長して計算しました。",
+      "calibrated": "入力した個人補正値が反映されています。",
+      "missingSpecs": "弾道・スピン表記がないか、ブランドが異なり表記をそのまま比べられないため、表記の差を1段階分の幅で見込みました。",
+      "stockUnverified": "純正シャフトが同じ名前の市販シャフトと同じ製品かどうかは確認できていません。",
+      "stockVersion": "純正シャフトはブランド専用品です。同じ名前の市販シャフトと異なる場合があり、通常はトルクが大きめです。",
+      "torqueEstimated": "トルク非公開のシャフトは、同じ重量帯のシャフト883本の平均で推定しました。",
+      "driverStudiesApplied": "シャフトの硬さ・トルクの研究はすべてドライバーで行われています。このクラブにはドライバーの結果をそのまま適用しました。",
+      "stockFlexSofter": "日本市場の純正シャフトは、同じフレックス表記の市販シャフトより平均1段階柔らかく測定されました（同じヘッドで17組）。この差を反映しました。",
+      "stockFlexFirmer": "PING Tour系の純正シャフトは、同じ表記の市販シャフトより約1段階硬く測定されました。この差を反映しました。",
+      "stockFlexUnmeasured": "米国市場の純正シャフトは硬さの測定データがないため、表記と実際の硬さの差を1段階分の幅で見込みました。"
+    }
+  },
+  "details": {
+    "title": "モデルの詳細数値",
+    "help": "モデルが計算した単一の値です。正確な量ではなく、変化の方向を見る目的で使ってください。"
+  },
+  "stock": {
+    "sourceStock": "自分のドライバーの純正シャフト",
+    "sourceList": "シャフト一覧から選ぶ",
+    "help": "お持ちのドライバーを選ぶと、出荷時のシャフトで比較します。",
+    "market": "販売地域",
+    "markets": {
+      "KR": "韓国",
+      "JP": "日本",
+      "US": "米国"
+    },
+    "loading": "純正シャフトを読み込んでいます。",
+    "loadFailed": "純正シャフトを読み込めませんでした。シャフト一覧から選んでください。",
+    "brand": "ブランド",
+    "model": "モデル",
+    "head": "ヘッド",
+    "allHeads": "すべてのヘッド",
+    "shaft": "純正シャフト",
+    "flex": "フレックス",
+    "choose": "選択",
+    "koreaCoverage": "韓国仕様のデータがあるブランドは {{brands}} です。その他のブランドは日本または米国仕様から選んでください。",
+    "weight": "重量",
+    "torque": "トルク",
+    "launchSpin": "弾道 / スピン",
+    "kickPoint": "調子",
+    "notPublished": "非公開",
+    "source": "スペックの出典",
+    "types": {
+      "proprietary": "ブランド独自のシャフト",
+      "made_for": "このブランド専用品です。同じ名前の市販シャフトとは構造が異なります。",
+      "real_deal": "市販シャフトと同じ製品",
+      "unknown": "同じ名前の市販シャフトと同じ製品かどうかは確認できていません。"
+    }
   }
 }

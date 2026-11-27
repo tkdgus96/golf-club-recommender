@@ -44,7 +44,11 @@
     "compatibleSwingSpeed": "Compatible with your swing speed",
     "excellentDistance": "Excellent distance ({{rating}}/10)",
     "excellentAccuracy": "Excellent accuracy ({{rating}}/10)",
-    "veryForgiving": "Very forgiving ({{rating}}/10)"
+    "veryForgiving": "Very forgiving ({{rating}}/10)",
+    "sameAsCurrentClub": "This is very close to your current club model",
+    "similarToCurrentClub": "This model is similar to your current club",
+    "baselineCarryGain": "Projected carry gain of about {{yards}} yd from your baseline",
+    "baselineDispersionTighten": "Projected left/right dispersion tightens by about {{yards}} yd"
   },
   "clubCategories": {
     "driver": "Driver",
@@ -53,5 +57,110 @@
     "ironSet": "Iron Set",
     "wedge": "Wedge",
     "putter": "Putter"
+  },
+  "quickFit": {
+    "title": "Quick Fit Recommendations",
+    "subtitle": "Simple controls, model-backed outcomes, and two clear setup choices.",
+    "empty": "No recommendation data is available yet. Start a quick fit to generate your setup.",
+    "quickFitCta": "Quick Fit (60s)",
+    "quickAgain": "Quick Fit Again",
+    "controls": {
+      "intent": "Intent",
+      "intentMix": "{{accuracy}}% Accuracy / {{distance}}% Distance",
+      "accuracyFirst": "Accuracy-first",
+      "distanceFirst": "Distance-first",
+      "scenariosTitle": "Scenario presets"
+    },
+    "scenarios": {
+      "calm": "Calm",
+      "crosswind": "Crosswind",
+      "soft": "Soft Fairway",
+      "firm": "Firm Fairway"
+    },
+    "plans": {
+      "safe": {
+        "title": "Safe Setup",
+        "summary": "Accuracy-forward profile with tighter left-right misses.",
+        "tradeoff": "Gives up some peak distance to reduce left/right volatility.",
+        "avoid": "Avoid if max carry is your only priority."
+      },
+      "aggressive": {
+        "title": "Aggressive Setup",
+        "summary": "Distance-forward profile that chases peak carry windows.",
+        "tradeoff": "May widen misses if strike quality is inconsistent.",
+        "avoid": "Avoid if your current miss already has large lateral spread."
+      }
+    },
+    "badges": {
+      "recommended": "Recommended",
+      "locked": "Locked"
+    },
+    "metrics": {
+      "carry": "Carry",
+      "dispersion": "Dispersion",
+      "strokes": "Strokes Gained",
+      "confidence": "Confidence"
+    },
+    "why": {
+      "intentSplit": "{{accuracy}}% accuracy / {{distance}}% distance weighting fit this profile.",
+      "carry": "{{scenario}} conditions project {{carry}} {{unit}} carry.",
+      "horizontalMiss": "{{trend}} horizontal miss pattern ({{dispersion}} {{unit}}) at {{confidence}}% confidence."
+    },
+    "labels": {
+      "tighter": "Tighter",
+      "wider": "Wider"
+    },
+    "actions": {
+      "useSetup": "Use this setup",
+      "lockSetup": "Lock this setup",
+      "unlockSetup": "Unlock setup",
+      "compareCurrent": "Compare with my current",
+      "saveToMyFits": "Save to My Fits"
+    },
+    "actionMessages": {
+      "activeSetup": "{{plan}} is now your active setup.",
+      "locked": "{{plan}} locked for this session.",
+      "unlocked": "{{plan}} unlocked.",
+      "saved": "Saved to My Fits."
+    },
+    "compare": {
+      "title": "Current vs {{plan}}",
+      "current": "Current",
+      "selected": "Selected",
+      "delta": "Delta",
+      "deltaValue": "{{carry}} {{unit}} carry, {{dispersion}} {{unit}} dispersion",
+      "notAvailable": "Not available"
+    },
+    "notes": {
+      "tradeoff": "Tradeoff",
+      "avoidIf": "Avoid if",
+      "shaftTarget": "Shaft target",
+      "topClubs": "Top clubs"
+    },
+    "bundleUnavailable": "Bundle pricing is unavailable right now."
+  },
+  "copilot": {
+    "title": "Ask Fit AI",
+    "subtitle": "Context-aware answers for budget, dispersion, tradeoffs, and confidence.",
+    "placeholder": "Ask about budget, dispersion, confidence, or tradeoffs...",
+    "send": "Send",
+    "thinking": "Analyzing your setup...",
+    "error": "Fit AI is temporarily unavailable. Please try again.",
+    "missingContext": "Load recommendation data first to use Fit AI.",
+    "empty": "Ask a question to get a setup-specific answer.",
+    "mode": {
+      "llm": "Live AI",
+      "fallback": "Guided AI"
+    },
+    "chips": {
+      "why": "Why this setup?",
+      "budget": "Budget check",
+      "dispersion": "How does this change left-right miss?",
+      "compare": "Compare with alternate setup"
+    },
+    "history": {
+      "assistant": "Fit AI",
+      "you": "You"
+    }
   }
 }

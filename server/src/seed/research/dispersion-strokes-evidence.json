@@ -1,0 +1,132 @@
+[
+  {
+    "topic": "dispersion",
+    "source": "Broadie M. (2008), 'Assessing Golfer Performance Using Golfmetrics', Science and Golf V (WSCG 2008), Table 1 and Figure 1",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/2851/broadie_wscg_v_200802.pdf",
+    "population": "Golfmetrics database: ~40,000 shots, ~500 rounds, >130 golfers, 6 courses, 2005-2007. Groups by 18-hole score: Pro 64-79 (PGA Tour, from ShotLink), Am1 70-83, Am2 84-97, Am3 97/98-120",
+    "metric": "Long tee shots: sigma(alpha) = standard deviation of the angle (deg) between the start-to-end line of the shot and the start-to-target line (final resting position, so includes curve and roll); d0.75 = 75th percentile long tee shot distance (yd)",
+    "values": {"Pro": {"d75_yd": 297, "sd_direction_deg": 4.0}, "Am1": {"d75_yd": 248, "sd_direction_deg": 5.4}, "Am2": {"d75_yd": 237, "sd_direction_deg": 6.4}, "Am3": {"d75_yd": 216, "sd_direction_deg": 8.1}, "paper_example": "+4 deg error = 14 yd right at 200 yd, 21 yd right at 300 yd"},
+    "evidenceType": "measured data (published table)",
+    "readFrom": "PDF text extracted locally with pdftotext (Table 1, Figure 1 caption, Performance measures section)",
+    "caveats": "Groups defined by round score, not handicap index. Per-group shot counts not given. Pro data mostly from one tournament (Barclays 2006, Westchester). SD of angle measured to final position relative to the start-target line, not launch direction."
+  },
+  {
+    "topic": "dispersion vs distance",
+    "source": "Broadie (2008) Golfmetrics, Figure 2 benchmark line",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/2851/broadie_wscg_v_200802.pdf",
+    "population": "Individual golfers in the Golfmetrics database (each point one golfer), d0.75 range roughly 160-340 yd",
+    "metric": "Regression across golfers of sigma(alpha) (deg) on d0.75 (yd)",
+    "values": {"formula": "sigma_alpha_deg = -0.0315 * d75_yd + 13.223", "text": "longer hitters tend to be straighter than shorter hitters (across golfers); PGA Tour players about twice as straight as Am3"},
+    "evidenceType": "published regression on measured data",
+    "readFrom": "PDF text extracted locally (Figure 2 label and Results section)",
+    "caveats": "Across-golfer relation, author notes it does not necessarily hold for an individual golfer. R^2 and n not printed in the text. Speed is not measured; distance stands in for speed."
+  },
+  {
+    "topic": "dispersion",
+    "source": "Broadie M., Ko S. (2009), 'A simulation model to analyze the impact of distance and direction on golf scores', Proc. 2009 Winter Simulation Conference, Table 2 and Table 3",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/4703/wsc_golf_broadie_ko.pdf",
+    "population": "Golfmetrics: >55,000 shots, >160 (mostly amateur) golfers, 2005-2009. 80-golfer = rounds scoring 78-82; 100-golfer = rounds scoring 96-107",
+    "metric": "Long tee shots (par 4/5): sigma_alpha (SD of direction error, deg), 75th percentile distance, % fairway, % penalty, % recovery next shot",
+    "values": {"100-golfer": {"d75_yd": 225.0, "sd_direction_deg": 7.9, "sd_stderr": 0.6, "fairway_pct": 43.9, "penalty_pct": 7.8, "recovery_pct": 22.5, "shot_value_vs_scratch": -0.43}, "80-golfer": {"d75_yd": 250.1, "sd_direction_deg": 5.5, "sd_stderr": 0.2, "fairway_pct": 53.7, "penalty_pct": 1.8, "recovery_pct": 11.6, "shot_value_vs_scratch": -0.09}, "simulation": "100-golfer: +20 yd driver = -1.2 strokes/round; -2 deg sigma = -2.6 strokes/round, fairways 43%->53%, recovery 20%->15%, OB 4.4%->2%. 80-golfer: +20 yd = -0.5; -1 deg = about -1.1 strokes, +8% fairways"},
+    "evidenceType": "measured data (Table 2 data columns) and model output (Table 3)",
+    "readFrom": "PDF downloaded from business.columbia.edu and converted with pdftotext",
+    "caveats": "Score groups, not handicap. Model assumes zero-mean normal angle error. Course features of the simulated 'typical course' not reproduced here."
+  },
+  {
+    "topic": "dispersion",
+    "source": "R&A Rules Ltd (2009), 'Analysis of Amateur Driving Data 1996-2008' (copy attached to a 2024 golf spray analysis filed with the Town of The Blue Mountains, Ontario)",
+    "url": "https://www.thebluemountains.ca/sites/default/files/2024-01/Scoped%20Golf%20Spray%20Analysis.pdf",
+    "population": "UK club golfers at 6 venues, ~2,100 laser-measured drives per year; lateral position recorded numerically 2006-2008. Handicap groups <6, 6-12, 13-20, 21+",
+    "metric": "Distance (yd) of final position perpendicular to tee-to-fairway-centre line, and angle (deg) from tee; percentiles",
+    "values": {"yards": "about 50% of drives within 20 yd of centre; about 90% within 40 yd; 'mostly independent of distance category'", "example_course_A_2006": "25th-75th pct: 14.5 yd left to 15.2 yd right; 10th-90th: 26.6 L to 27.3 R; 5% beyond 33.6 L, 5% beyond 38.2 R", "degrees": "50% within 5 deg, 80% within 10 deg, 90% within 14 deg", "by_distance": "90% of the longest quartile of drives within +/-8 deg; shortest quartile within +/-14 deg", "distance_quartiles_2008_yd": [185.0, 210.3, 232.3], "fairways_hit": "average fell from 49% to 44% (1996-2008)", "launch_study": "62 golfers, 269 range shots (Trackman): mean CHS 94.4 mph, ball speed 136.8 mph, launch 10.75 deg, 3433 rpm, median carry 188 yd; 50% of carry dispersion between 20 yd left and 40 yd right"},
+    "evidenceType": "measured data (percentiles; no SD reported)",
+    "readFrom": "PDF text extracted locally with pdftotext (Abstract, Driving Accuracy II section, Launch Conditions section)",
+    "caveats": "Third-party hosted copy of the R&A report. Values are percentiles, not SD, and pooled across handicaps (by-handicap dispersion only shown on a plot). Lateral position is final rest. Normal-implied SD from these percentiles (my calculation): 50%-within-20yd -> SD ~29.7 yd; 90%-within-40yd -> ~24.3 yd; degrees -> 7.4-8.5 deg (tails heavier than normal)."
+  },
+  {
+    "topic": "dispersion / trouble rate",
+    "source": "Arccos Driving Distance Report 2026 edition",
+    "url": "https://uploads.mygolfspy.com/uploads/2026/05/ArccosDrivingDistanceReport_2026Edition.pdf",
+    "population": "Random sample of 37,000+ Arccos golfers with >=100 driver tee shots each; almost 10,000,000 driver tee shots on par 4/5, calendar 2025",
+    "metric": "Fairway hit %, penalty % and recovery % of driver tee shots by handicap band",
+    "values": {"men_fairway_pct": {"0-4.9": 50.0, "30+": 40.0}, "women": "0-4.9 only 2 points above 25-29.9; no significant correlation between handicap and accuracy", "wayward_penalty_or_recovery_pct": {"0-4.9": 12, "30+": 45}, "distance_gap_0-4.9_vs_30+_men": "63.0 yd (34.8%)", "10_handicap_avg_distance": "220.5 yd at sea level"},
+    "evidenceType": "measured data (fairway %, trouble %)",
+    "readFrom": "PDF text extracted locally; intermediate bands are in chart images not readable as text",
+    "caveats": "No offline yards or SD published. Fairway % depends on fairway width which is not reported. Intermediate handicap values only in images."
+  },
+  {
+    "topic": "dispersion (left/right split)",
+    "source": "MyGolfSpy articles using Shot Scope data (e.g. 'What Does An Average Drive Look Like In 2026?', 'Left Versus Right Miss Off The Tee')",
+    "url": "https://mygolfspy.com/news-opinion/what-does-an-average-drive-look-like-in-2026/",
+    "population": "Shot Scope users (sample size not seen)",
+    "metric": "% fairway, % miss left, % miss right by handicap",
+    "values": {"scratch": {"fairway_pct": "~48-49", "left_pct": 25, "right_pct": 25}, "5hcp": {"left_pct": 23, "right_pct": 24}, "10hcp": {"left_pct": 24, "right_pct": 25}, "25hcp": {"fairway_pct": "~47", "left_pct": 19, "right_pct": 28}},
+    "evidenceType": "measured data, read from search-result snippets only",
+    "readFrom": "Search engine summaries; mygolfspy.com returned HTTP 403 to direct fetch; web.archive.org not reachable from the fetch tool",
+    "caveats": "Not verified on the page itself. Rates only, no yards. Do not embed without opening the page in a browser."
+  },
+  {
+    "topic": "fairway width (to convert hit rates)",
+    "source": "Secondary reports citing architect Jeff Brauer; Data Golf 'Who benefits from wide fairways'",
+    "url": "https://datagolf.com/who-benefits-from-wide-fairways",
+    "population": "PGA Tour",
+    "metric": "fairway width; missed-fairway and rough penalties",
+    "values": {"tour_fairway_width_yd": "30-32 typical, majors 26-28 (secondary, Brauer)", "datagolf_missed_fairway_penalty_strokes": "0.31 to 0.42 across driving-accuracy bins", "datagolf_rough_penalty_strokes": "0.24 to 0.30", "datagolf": "80% of PGA Tour holes have fairway hit rate 50-80%"},
+    "evidenceType": "width: estimate/secondary; penalties: published analysis of measured data",
+    "readFrom": "Data Golf page via fetch; width figure from search summary only",
+    "caveats": "No source found that states a conversion from fairways-hit % to lateral SD. Amateur course fairway widths not found."
+  },
+  {
+    "topic": "expected strokes baseline",
+    "source": "Broadie M. (2012), 'Assessing Golfer Performance on the PGA TOUR', Interfaces 42(2):146-165, Appendix B Table B.1",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/4996/assessing_golfer_performance.full.pdf",
+    "population": "PGA TOUR ShotLink, over 8 million shots, 2003-2010",
+    "metric": "Average strokes to complete the hole by distance to hole (yd) and lie",
+    "values": {
+      "columns": ["distance_yd", "tee", "fairway", "rough", "sand", "recovery"],
+      "rows": [
+        [10, null, 2.18, 2.34, 2.43, 3.45], [20, null, 2.40, 2.59, 2.53, 3.51], [30, null, 2.52, 2.70, 2.66, 3.57], [40, null, 2.60, 2.78, 2.82, 3.71], [50, null, 2.66, 2.87, 2.92, 3.79], [60, null, 2.70, 2.91, 3.15, 3.83], [70, null, 2.72, 2.93, 3.21, 3.84], [80, null, 2.75, 2.96, 3.24, 3.84], [90, null, 2.77, 2.99, 3.24, 3.82],
+        [100, 2.92, 2.80, 3.02, 3.23, 3.80], [120, 2.99, 2.85, 3.08, 3.21, 3.78], [140, 2.97, 2.91, 3.15, 3.22, 3.80], [160, 2.99, 2.98, 3.23, 3.28, 3.81], [180, 3.05, 3.08, 3.31, 3.40, 3.82], [200, 3.12, 3.19, 3.42, 3.55, 3.87],
+        [220, 3.17, 3.32, 3.53, 3.70, 3.92], [240, 3.25, 3.45, 3.64, 3.84, 3.97], [260, 3.45, 3.58, 3.74, 3.93, 4.03], [280, 3.65, 3.69, 3.83, 4.00, 4.10], [300, 3.71, 3.78, 3.90, 4.04, 4.20], [320, 3.79, 3.84, 3.95, 4.12, 4.31], [340, 3.86, 3.88, 4.02, 4.26, 4.44], [360, 3.92, 3.95, 4.11, 4.41, 4.56],
+        [380, 3.96, 4.03, 4.21, 4.55, 4.66], [400, 3.99, 4.11, 4.30, 4.69, 4.75], [420, 4.02, 4.19, 4.40, 4.83, 4.84], [440, 4.08, 4.27, 4.49, 4.97, 4.94], [460, 4.17, 4.34, 4.58, 5.11, 5.03], [480, 4.28, 4.42, 4.68, 5.25, 5.13], [500, 4.41, 4.50, 4.77, 5.40, 5.22], [520, 4.54, 4.58, 4.87, 5.54, 5.32], [540, 4.65, 4.66, 4.96, 5.68, 5.41], [560, 4.74, 4.74, 5.06, 5.82, 5.51], [580, 4.79, 4.82, 5.15, 5.96, 5.60], [600, 4.82, 4.89, 5.25, 6.10, 5.70]
+      ],
+      "text_notes": "Rough penalty at 120 yd = 3.08 - 2.85 = 0.23. In 150-300 yd, recovery averages 0.6 more than fairway and 0.4 more than rough. Tee linear fit (PGA, 2003-2010): J = 2.38 + 0.0041 d. Cochran & Stobbs 1964: 2.35 + 0.0044 d. Broadie (2008) 90-golfer tee: J = 2.79 + 0.0066 d."
+    },
+    "evidenceType": "published table (fitted piecewise polynomials on measured data)",
+    "readFrom": "Freely viewable PDF on Columbia Business School site; text extracted locally with pdftotext. Linear-fit decimals reconstructed from OCR text '2038+000041d' etc. and checked against table (400 yd tee: 2.38+1.64=4.02 vs table 3.99)",
+    "caveats": "PGA Tour only. Tee column below 300 yd mixes par 3s. Recovery is an inferred category (blocked shots, chip-outs). Penalty-area/OB outcomes are not a column; must be handled by rules (stroke and distance, or drop + 1)."
+  },
+  {
+    "topic": "expected strokes baseline (amateur)",
+    "source": "Broadie (2008) Golfmetrics; Broadie & Ko (2009)",
+    "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/2851/broadie_wscg_v_200802.pdf",
+    "population": "Amateur groups by score",
+    "metric": "Fractional par for scratch golfer examples; per-shot values vs scratch",
+    "values": {"scratch_fractional_par_examples": {"140yd_par3": 3.2, "200yd_par3": 3.5, "14ft_putt": 1.8}, "90-golfer_tee_fit": "2.79 + 0.0066 d (cited in Broadie 2012)", "long_tee_shot_value_vs_scratch": {"80-golfer": -0.09, "100-golfer": -0.43}, "OB_from_tee_shot_value": -2},
+    "evidenceType": "published examples / regression",
+    "readFrom": "PDF text extracted locally",
+    "caveats": "No full amateur distance-by-lie table is freely published in these papers. Every Shot Counts (2014) book tables not freely viewable. Shot Scope (benchmarks 0/5/10/15/20/25 hcp) and Arccos (scratch baseline) do not publish their tables."
+  },
+  {
+    "topic": "value of distance (tour)",
+    "source": "Data Golf, 'How much is 10 yards worth?'",
+    "url": "https://datagolf.com/how-much-is-10-yards-worth",
+    "population": "PGA Tour 2018-2021, 5-yd bins",
+    "metric": "Expected strokes to hole out from fairway",
+    "values": {"fairway_210yd": 3.156, "fairway_200yd": 3.109, "220_vs_230yd": "about 0.06 strokes", "120_vs_130yd": "about 0.03 strokes", "slopes": "fairway and rough slopes roughly the same"},
+    "evidenceType": "published analysis of measured data",
+    "readFrom": "Data Golf page via fetch",
+    "caveats": "Values only at a few points in text; curves in images."
+  },
+  {
+    "topic": "speed and dispersion",
+    "source": "No source found that reports driver lateral SD as a function of ball speed or club speed",
+    "url": "",
+    "population": "",
+    "metric": "",
+    "values": {"related": "Broadie 2008: angle SD falls as d75 rises (13.223-0.0315*d75). R&A 2009: yard dispersion roughly independent of distance, angle dispersion lower for longer drives (90% within 8 deg for longest quartile vs 14 deg shortest). Sensors 2022 test-retest study and Bishop et al. 2024 (Trackman reliability, J Sports Sci) found via search but not opened (PMC served a browser check)."},
+    "evidenceType": "gap",
+    "readFrom": "search results",
+    "caveats": "Across golfers, faster/longer = straighter in degrees. Nothing supports 'spread grows with speed' as in the current app constant."
+  }
+]

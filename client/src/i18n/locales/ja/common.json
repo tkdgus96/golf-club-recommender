@@ -2,19 +2,19 @@
   "nav": {
     "logo": "ゴルフクラブファインダー",
     "home": "ホーム",
-    "quiz": "おすすめを見る",
+    "quiz": "クラブ診断",
     "catalog": "クラブ一覧",
     "shafts": "シャフトフィッティング",
     "simulator": "シミュレーター",
     "compare": "比較",
-    "results": "View Results",
-    "myFits": "My Fits",
-    "coach": "Coach"
+    "results": "結果を見る",
+    "myFits": "マイフィッティング",
+    "coach": "コーチ"
   },
   "footer": {
     "copyright": "ゴルフクラブファインダー。最適なクラブ選びをサポートします。",
-    "disclaimer": "価格と在庫は変動する場合があります。正規販売店にてご確認ください。",
-    "privacy": "Data & Privacy"
+    "disclaimer": "価格と在庫は変わる場合があります。正規販売店でご確認ください。",
+    "privacy": "データとプライバシー"
   },
   "buttons": {
     "back": "戻る",
@@ -26,7 +26,7 @@
     "startQuiz": "診断を始める",
     "browseAll": "すべてのクラブを見る",
     "backToResults": "結果に戻る",
-    "retakeQuiz": "もう一度診断する"
+    "retakeQuiz": "もう一度診断"
   },
   "clubTypes": {
     "driver": "ドライバー",
@@ -58,16 +58,16 @@
   "ratings": {
     "forgiveness": "寛容性",
     "distance": "飛距離",
-    "accuracy": "正確性"
+    "accuracy": "方向性"
   },
   "labels": {
     "price": "価格",
     "brand": "ブランド",
-    "type": "タイプ",
+    "type": "種類",
     "loft": "ロフト",
-    "shaftFlex": "シャフト硬度",
-    "skillLevel": "スキルレベル",
-    "swingSpeed": "スイングスピード",
+    "shaftFlex": "シャフトフレックス",
+    "skillLevel": "レベル",
+    "swingSpeed": "ヘッドスピード",
     "all": "すべて",
     "noResults": "結果が見つかりません",
     "loading": "読み込み中..."
@@ -78,7 +78,7 @@
     "generic": "問題が発生しました"
   },
   "units": {
-    "imperial": "ヤード/ポンド",
+    "imperial": "ヤード法",
     "metric": "メートル法"
   },
   "language": {
@@ -89,35 +89,91 @@
     "ja": "日本語"
   },
   "trust": {
-    "confidence": "Confidence {{value}}%",
-    "source": "Source",
-    "updated": "Updated {{date}}",
-    "verify": "Verify"
+    "confidence": "信頼度 {{value}}%",
+    "source": "出典",
+    "updated": "{{date}} 更新",
+    "verify": "出典を確認"
   },
   "myFits": {
-    "title": "My Fits",
-    "subtitle": "Saved bags, compare history, and your best fit performance.",
-    "bestBag": "Last Best Fit",
-    "openBag": "Open Bag",
-    "savedBags": "Saved Bags",
-    "noSavedBags": "No saved bags yet. Save one from your Results page.",
-    "remove": "Remove",
-    "compareHistory": "Compare History",
-    "noCompareHistory": "No comparison history yet.",
-    "clearHistory": "Clear History"
+    "title": "マイフィッティング",
+    "subtitle": "保存したセッティング、比較履歴、ベストなフィッティング結果を確認できます。",
+    "bestBag": "直近のベストフィット",
+    "openBag": "セッティングを開く",
+    "savedBags": "保存したセッティング",
+    "noSavedBags": "保存したセッティングはまだありません。結果ページから保存できます。",
+    "remove": "削除",
+    "compareHistory": "比較履歴",
+    "noCompareHistory": "比較履歴はまだありません。",
+    "clearHistory": "履歴を消去"
   },
   "report": {
-    "notFound": "Shared report not found",
-    "notFoundHint": "This report link may have expired or was created on another device."
+    "notFound": "共有レポートが見つかりません",
+    "notFoundHint": "リンクの有効期限が切れたか、別の端末で作成されたレポートの可能性があります。"
   },
   "commerce": {
-    "title": "Retail Offers",
-    "bundleTitle": "Bundle Pricing",
-    "bestBundle": "Best total: {{retailer}} (${{total}})",
-    "buy": "Buy",
-    "inStock": "In Stock",
-    "limited": "Limited",
-    "out": "Out",
-    "partial": "Partial Stock"
+    "title": "販売店の価格",
+    "bundleTitle": "セット購入価格",
+    "bestBundle": "最安合計: {{retailer}} (${{total}})",
+    "buy": "購入",
+    "inStock": "在庫あり",
+    "limited": "残りわずか",
+    "out": "在庫切れ",
+    "partial": "一部在庫あり"
+  },
+  "coach": {
+    "title": "コーチワークスペース",
+    "subtitle": "複数プレーヤーのフィッティングメモと、フィッティング前後のセッティング比較を管理できます。",
+    "players": "プレーヤー",
+    "fields": {
+      "playerName": "プレーヤー名",
+      "email": "メール",
+      "handicap": "ハンディキャップ",
+      "beforeBag": "フィッティング前",
+      "afterBag": "フィッティング後",
+      "notes": "メモ"
+    },
+    "actions": {
+      "addPlayer": "プレーヤーを追加",
+      "removePlayer": "プレーヤーを削除",
+      "selectOption": "選択",
+      "exportPdf": "ロゴ入りPDFを出力"
+    },
+    "empty": {
+      "noEmail": "メールなし",
+      "selectPlayer": "プレーヤーを選択",
+      "manageHint": "プレーヤーを追加または選択すると、フィッティングメモと結果を管理できます。"
+    },
+    "comparison": {
+      "title": "ビフォー / アフター",
+      "before": "フィッティング前",
+      "after": "フィッティング後",
+      "priceDelta": "価格差",
+      "confidenceDelta": "信頼度の差"
+    }
+  },
+  "privacy": {
+    "title": "データとプライバシー",
+    "subtitle": "端末に保存されたデータのエクスポートと削除ができます。",
+    "policyTitle": "プライバシーポリシー（MVP）",
+    "body": {
+      "p1": "このアプリは、おすすめの精度と品質を高めるために、フィッティングプロフィール、レポート、実験の分析データ、比較履歴を端末に保存します。",
+      "p2": "保存するデータ: プロフィールの入力内容、おすすめ結果、比較指標、共有レポート（任意）、匿名の利用イベント。",
+      "p3": "このページからいつでもデータをエクスポートまたは削除できます。削除すると、端末内の記録はすぐに消去されます。"
+    },
+    "actions": {
+      "export": "データをエクスポート",
+      "delete": "データを削除"
+    },
+    "messages": {
+      "exported": "データをダウンロードしました。",
+      "deleted": "端末内のデータをすべて削除しました。再読み込みすると初期状態から始まります。"
+    }
+  },
+  "errorBoundary": {
+    "title": "問題が発生しました",
+    "description": "予期しないエラーが発生しました。原因調査のため、診断情報を端末に記録しました。",
+    "eventId": "イベント ID: {{id}}",
+    "reload": "再読み込み",
+    "home": "ホームへ"
   }
 }

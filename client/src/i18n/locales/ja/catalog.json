@@ -1,11 +1,11 @@
 {
   "title": "ゴルフクラブカタログ",
-  "subtitle": "トップブランドのゴルフクラブコレクションをご覧ください",
+  "subtitle": "人気ブランドのゴルフクラブをまとめてチェックできます",
   "filters": {
     "title": "フィルター",
-    "type": "クラブタイプ",
+    "type": "クラブの種類",
     "brand": "ブランド",
-    "skillLevel": "スキルレベル",
+    "skillLevel": "レベル",
     "priceRange": "価格帯",
     "search": "クラブを検索...",
     "all": "すべて",
@@ -14,17 +14,17 @@
     "maxPrice": "最高価格"
   },
   "results": {
-    "showing": "{{count}} 件のクラブを表示",
-    "noResults": "フィルターに一致するクラブがありません",
-    "noResultsHint": "フィルターや検索条件を調整してみてください"
+    "showing": "{{count}}件のクラブ",
+    "noResults": "条件に合うクラブがありません",
+    "noResultsHint": "フィルターや検索ワードを変えてみてください"
   },
   "pagination": {
-    "page": "{{total}} ページ中 {{current}} ページ",
+    "page": "{{current}} / {{total}} ページ",
     "prev": "前へ",
     "next": "次へ"
   },
   "card": {
-    "from": "価格",
+    "from": "最安",
     "viewDetails": "詳細を見る"
   }
 }

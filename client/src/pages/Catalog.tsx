@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import type { GolfClub, ClubFilters } from "../types";
 import { getClubs, getBrands } from "../services/api";
 import DataTrustBadge from "../components/common/DataTrustBadge";
+import ClubImage from "../components/common/ClubImage";
+import "../styles/non-home.css";
 
 export default function Catalog() {
   const { t } = useTranslation("catalog");
@@ -166,22 +168,12 @@ export default function Catalog() {
                     key={club.id}
                     className="club-card"
                   >
-                    <div className="club-card-image">
-                      {club.imageUrl ? (
-                        <img 
-                          src={club.imageUrl} 
-                          alt={club.name} 
-                          className="club-image"
-                          onError={(e) => {
-                            (e.target as HTMLImageElement).src = `https://placehold.co/400x400?text=${encodeURIComponent(club.name)}`;
-                          }}
-                        />
-                      ) : (
-                        <div className="image-placeholder">
-                          {club.brand[0]}{club.name[0]}
-                        </div>
-                      )}
-                    </div>
+                    <ClubImage
+                      src={club.imageUrl}
+                      brand={club.brand}
+                      name={club.name}
+                      typeLabel={tc(`clubTypes.${club.clubType}`)}
+                    />
                     <div className="club-card-header">
                       <span className="club-type-badge">
                         {tc(`clubTypes.${club.clubType}`)}

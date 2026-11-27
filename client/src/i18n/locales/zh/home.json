@@ -1,52 +1,84 @@
 {
   "hero": {
-    "title": "找到最适合您的高尔夫球杆",
-    "subtitle": "根据您的技术水平、挥杆特点和偏好，获得个性化球杆推荐",
+    "title": "找到最适合你的高尔夫球杆",
+    "subtitle": "根据你的水平、挥杆和偏好，为你推荐合适的球杆",
     "cta": "获取推荐",
-    "resumeCta": "Resume Quiz",
-    "lastSession": "Last completed fitting: {{date}}"
+    "resumeCta": "继续答题",
+    "lastSession": "上次完成定制：{{date}}",
+    "quickFitCta": "快速定制（60秒）",
+    "eyebrow": "用你自己的挥杆数据做球杆定制"
   },
   "features": {
-    "title": "为什么选择高尔夫球杆推荐？",
+    "title": "为什么用高尔夫球杆推荐？",
     "personalized": {
       "title": "个性化推荐",
-      "description": "我们的算法分析您的技术水平、挥杆速度和目标，为您找到最佳球杆。"
+      "description": "算法会分析你的水平、挥杆速度和目标，为你找出最合适的球杆。"
     },
     "comprehensive": {
-      "title": "全面的数据库",
-      "description": "浏览来自TaylorMade、Callaway、Titleist、Ping等顶级品牌的60多支球杆。"
+      "title": "丰富的球杆数据",
+      "description": "收录 TaylorMade、Callaway、Titleist、Ping 等一线品牌的 60 多支球杆。"
     },
     "expert": {
       "title": "专家级分析",
-      "description": "每条推荐都附有详细的理由，解释为什么该球杆适合您。"
+      "description": "每条推荐都附有详细理由，说明这支球杆为什么适合你。"
     }
   },
   "howItWorks": {
-    "title": "使用方法",
+    "title": "使用流程",
     "step1": {
       "number": "1",
-      "title": "参加测试",
-      "description": "回答关于您的球技、偏好和预算的几个问题。"
+      "title": "回答问题",
+      "description": "回答几个关于打球情况、偏好和预算的问题。"
     },
     "step2": {
       "number": "2",
-      "title": "获得匹配",
-      "description": "我们的算法根据您的档案对每支球杆进行评分。"
+      "title": "智能匹配",
+      "description": "算法按你的档案给每支球杆打分，找出最匹配的选择。"
     },
     "step3": {
       "number": "3",
-      "title": "审查与选择",
-      "description": "查看包含评分、推荐理由和总费用的个性化套装。"
+      "title": "查看并选择",
+      "description": "查看为你推荐的套杆，包括评分、理由和总价明细。"
     }
   },
   "heroVariants": {
     "guided": {
-      "title": "Build A Precision Bag Setup",
-      "subtitle": "Take the full guided flow for confidence-scored club and shaft recommendations."
+      "title": "精准搭配你的球杆配置",
+      "subtitle": "完成完整的引导流程，获得带置信度评分的球杆和杆身推荐。"
     },
     "express": {
-      "title": "Express Fitting In Minutes",
-      "subtitle": "Start in fast mode with fewer decisions, then refine with simulator and comparison tools."
+      "title": "几分钟完成快速定制",
+      "subtitle": "先用问题更少的快速模式开始，再用模拟器和对比工具细调。"
+    }
+  },
+  "retention": {
+    "resumeTitle": "继续定制",
+    "resumeDescription": "你的答题进度已保存。完成后即可获得本赛季的推荐。",
+    "refitTitle": "该重新定制了",
+    "refitDescription": "距离上次定制已过去 {{days}} 天。",
+    "dispersionTitle": "重新检查左右偏差",
+    "dispersionDescription": "你上次对比杆身是在 {{days}} 天前。"
+  },
+  "tools": {
+    "fitting": {
+      "name": "球杆定制",
+      "description": "回答几个问题，获得适合你挥杆的整套球杆推荐。"
+    },
+    "catalog": {
+      "name": "球杆目录",
+      "description": "按类型、品牌、水平和价格筛选所有球杆。"
+    },
+    "shafts": {
+      "name": "杆身定制",
+      "description": "找到适合你节奏的硬度、重量和弹道特性。"
+    },
+    "simulator": {
+      "name": "弹道模拟器",
+      "description": "输入出球条件，以 3D 查看落点距离、最高点和弯曲。"
+    },
+    "compare": {
+      "name": "杆身对比",
+      "description": "并排比较两支杆身，查看击球的变化。"
     }
   }
 }

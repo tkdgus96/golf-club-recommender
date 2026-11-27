@@ -34,6 +34,40 @@ interface ExpandedShaftImage {
   img: string;
 }
 
+interface StockShaftResearchRow {
+  id: string;
+  oem: string;
+  family: string;
+  year: number | null;
+  market: string;
+  heads: string[];
+  shaftBrand: string | null;
+  shaftModel: string | null;
+  flexLabel: string | null;
+  flex: string | null;
+  weightG: number | null;
+  torqueDeg: number | null;
+  tip: string | null;
+  butt: string | null;
+  launch: string | null;
+  spin: string | null;
+  kickPoint: string | null;
+  stockType: string;
+  stockTypeEvidence: string;
+  sourceUrl: string | null;
+  confidence: "high" | "medium" | "low" | null;
+  torqueFromRetailTable?: boolean;
+}
+
+const STOCK_CONFIDENCE = { high: 0.9, medium: 0.7, low: 0.5 } as const;
+
+function stockShaftId(rowId: string): string {
+  if (rowId.length <= 100) return rowId;
+  let hash = 0;
+  for (const char of rowId) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return `${rowId.slice(0, 91)}-${hash.toString(36)}`;
+}
+
 function normalizeShaftTitle(value: string): string {
   return value.toLowerCase().replace(/[^a-z0-9]/g, "");
 }
@@ -119,6 +153,52 @@ async function seed() {
       await shaftRepo.save(shaft);
     }
     console.log(`Seeded ${merged.size} shafts`);
+
+    // Stock driver shafts. Rows without weight or flex cannot be compared and
+    // are left out; unknown torque, launch and spin are stored as empty strings
+    // and treated as unknown by the comparison model.
+    const stockPath = path.join(__dirname, "../seed/research/stock-shafts.json");
+    const stockRows = JSON.parse(fs.readFileSync(stockPath, "utf-8")) as StockShaftResearchRow[];
+    let stockCount = 0;
+    for (const row of stockRows) {
+      if (row.weightG == null || !row.flex || !row.shaftModel) continue;
+      const confidence = STOCK_CONFIDENCE[row.confidence ?? "low"] ?? 0.5;
+      const shaft = shaftRepo.create({
+        id: stockShaftId(row.id),
+        vendor: row.shaftBrand || row.oem,
+        title: `${row.shaftModel} ${row.flexLabel ?? row.flex}`.trim(),
+        category: 2,
+        applications: ["driver"],
+        x: 0,
+        y: 0,
+        weight: row.weightG,
+        flex: row.flex,
+        tip: row.tip ?? "",
+        butt: row.butt ?? "",
+        torque: row.torqueDeg != null ? String(row.torqueDeg) : "",
+        launch: row.launch ?? "",
+        spin: row.spin ?? "",
+        type: "Stock",
+        imageUrl: null,
+        sourceName: `${row.oem} ${row.family} stock spec`,
+        sourceUrl: row.sourceUrl,
+        // Torque borrowed from the retail maker's table assumes stock = retail
+        dataConfidence: row.torqueFromRetailTable ? Math.max(0.4, confidence - 0.15) : confidence,
+        isStock: true,
+        stockOem: row.oem,
+        stockFamily: row.family,
+        stockYear: row.year,
+        stockMarket: row.market,
+        stockHeads: row.heads,
+        stockType: row.stockType,
+        stockTypeEvidence: row.stockTypeEvidence,
+        flexLabel: row.flexLabel,
+        kickPoint: row.kickPoint,
+      });
+      await shaftRepo.save(shaft);
+      stockCount += 1;
+    }
+    console.log(`Seeded ${stockCount} stock driver shafts`);
 
     await AppDataSource.destroy();
     console.log("Seeding complete");

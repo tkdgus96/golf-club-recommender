@@ -1,6 +1,5 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
-import LanguageDetector from "i18next-browser-languagedetector";
 
 import enCommon from "./locales/en/common.json";
 import enHome from "./locales/en/home.json";
@@ -13,128 +12,150 @@ import enShafts from "./locales/en/shafts.json";
 import enSimulator from "./locales/en/simulator.json";
 import enCompare from "./locales/en/compare.json";
 
-import koCommon from "./locales/ko/common.json";
-import koHome from "./locales/ko/home.json";
-import koQuiz from "./locales/ko/quiz.json";
-import koCatalog from "./locales/ko/catalog.json";
-import koClubDetail from "./locales/ko/clubDetail.json";
-import koResults from "./locales/ko/results.json";
-import koUnits from "./locales/ko/units.json";
-import koShafts from "./locales/ko/shafts.json";
-import koSimulator from "./locales/ko/simulator.json";
-import koCompare from "./locales/ko/compare.json";
+const SUPPORTED_LANGUAGES = ["en", "ko", "zh", "ja", "es"] as const;
+const NAMESPACES = [
+  "common",
+  "home",
+  "quiz",
+  "catalog",
+  "clubDetail",
+  "results",
+  "units",
+  "shafts",
+  "simulator",
+  "compare",
+] as const;
 
-import zhCommon from "./locales/zh/common.json";
-import zhHome from "./locales/zh/home.json";
-import zhQuiz from "./locales/zh/quiz.json";
-import zhCatalog from "./locales/zh/catalog.json";
-import zhClubDetail from "./locales/zh/clubDetail.json";
-import zhResults from "./locales/zh/results.json";
-import zhUnits from "./locales/zh/units.json";
-import zhShafts from "./locales/zh/shafts.json";
-import zhSimulator from "./locales/zh/simulator.json";
-import zhCompare from "./locales/zh/compare.json";
+const LANGUAGE_STORAGE_KEY = "i18nextLng";
+const localeLoaders = import.meta.glob<{ default: Record<string, string> }>(
+  "./locales/{ko,zh,ja,es}/*.json"
+);
+const loadedLanguages = new Set<string>(["en"]);
+const languageLoadPromises = new Map<string, Promise<void>>();
 
-import esCommon from "./locales/es/common.json";
-import esHome from "./locales/es/home.json";
-import esQuiz from "./locales/es/quiz.json";
-import esCatalog from "./locales/es/catalog.json";
-import esClubDetail from "./locales/es/clubDetail.json";
-import esResults from "./locales/es/results.json";
-import esUnits from "./locales/es/units.json";
-import esShafts from "./locales/es/shafts.json";
-import esSimulator from "./locales/es/simulator.json";
-import esCompare from "./locales/es/compare.json";
+type SupportedLanguage = (typeof SUPPORTED_LANGUAGES)[number];
+type Namespace = (typeof NAMESPACES)[number];
 
-import jaCommon from "./locales/ja/common.json";
-import jaHome from "./locales/ja/home.json";
-import jaQuiz from "./locales/ja/quiz.json";
-import jaCatalog from "./locales/ja/catalog.json";
-import jaClubDetail from "./locales/ja/clubDetail.json";
-import jaResults from "./locales/ja/results.json";
-import jaUnits from "./locales/ja/units.json";
-import jaShafts from "./locales/ja/shafts.json";
-import jaSimulator from "./locales/ja/simulator.json";
-import jaCompare from "./locales/ja/compare.json";
-
-const resources = {
-  en: {
-    common: enCommon,
-    home: enHome,
-    quiz: enQuiz,
-    catalog: enCatalog,
-    clubDetail: enClubDetail,
-    results: enResults,
-    units: enUnits,
-    shafts: enShafts,
-    simulator: enSimulator,
-    compare: enCompare,
-  },
-  ko: {
-    common: koCommon,
-    home: koHome,
-    quiz: koQuiz,
-    catalog: koCatalog,
-    clubDetail: koClubDetail,
-    results: koResults,
-    units: koUnits,
-    shafts: koShafts,
-    simulator: koSimulator,
-    compare: koCompare,
-  },
-  zh: {
-    common: zhCommon,
-    home: zhHome,
-    quiz: zhQuiz,
-    catalog: zhCatalog,
-    clubDetail: zhClubDetail,
-    results: zhResults,
-    units: zhUnits,
-    shafts: zhShafts,
-    simulator: zhSimulator,
-    compare: zhCompare,
-  },
-  es: {
-    common: esCommon,
-    home: esHome,
-    quiz: esQuiz,
-    catalog: esCatalog,
-    clubDetail: esClubDetail,
-    results: esResults,
-    units: esUnits,
-    shafts: esShafts,
-    simulator: esSimulator,
-    compare: esCompare,
-  },
-  ja: {
-    common: jaCommon,
-    home: jaHome,
-    quiz: jaQuiz,
-    catalog: jaCatalog,
-    clubDetail: jaClubDetail,
-    results: jaResults,
-    units: jaUnits,
-    shafts: jaShafts,
-    simulator: jaSimulator,
-    compare: jaCompare,
-  },
+const EN_RESOURCES = {
+  common: enCommon,
+  home: enHome,
+  quiz: enQuiz,
+  catalog: enCatalog,
+  clubDetail: enClubDetail,
+  results: enResults,
+  units: enUnits,
+  shafts: enShafts,
+  simulator: enSimulator,
+  compare: enCompare,
 };
 
-i18n
-  .use(LanguageDetector)
-  .use(initReactI18next)
-  .init({
-    resources,
-    fallbackLng: "en",
-    defaultNS: "common",
-    ns: ["common", "home", "quiz", "catalog", "clubDetail", "results", "units", "shafts", "simulator", "compare"],
-    interpolation: {
-      escapeValue: false,
-    },
-    detection: {
-      order: ["localStorage", "navigator"],
-      caches: ["localStorage"],
-    },
-  });
+function normalizeLanguage(language?: string | null): SupportedLanguage {
+  if (!language) {
+    return "en";
+  }
+  const twoLetterCode = language.toLowerCase().slice(0, 2);
+  return (SUPPORTED_LANGUAGES as readonly string[]).includes(twoLetterCode)
+    ? (twoLetterCode as SupportedLanguage)
+    : "en";
+}
+
+function detectInitialLanguage(): SupportedLanguage {
+  if (typeof window === "undefined") {
+    return "en";
+  }
+  const storedLanguage = window.localStorage.getItem(LANGUAGE_STORAGE_KEY);
+  if (storedLanguage) {
+    return normalizeLanguage(storedLanguage);
+  }
+  return normalizeLanguage(window.navigator.language);
+}
+
+async function loadNamespace(language: SupportedLanguage, namespace: Namespace): Promise<void> {
+  const loaderKey = `./locales/${language}/${namespace}.json`;
+  const loader = localeLoaders[loaderKey];
+  if (!loader) {
+    throw new Error(`Missing locale loader for ${loaderKey}`);
+  }
+
+  const module = await loader();
+  i18n.addResourceBundle(language, namespace, module.default, true, true);
+}
+
+async function ensureLanguageResources(language: SupportedLanguage): Promise<void> {
+  if (language === "en" || loadedLanguages.has(language)) {
+    return;
+  }
+
+  const existingLoad = languageLoadPromises.get(language);
+  if (existingLoad) {
+    return existingLoad;
+  }
+
+  const loadPromise = Promise.all(NAMESPACES.map((namespace) => loadNamespace(language, namespace)))
+    .then(() => {
+      loadedLanguages.add(language);
+    })
+    .finally(() => {
+      languageLoadPromises.delete(language);
+    });
+
+  languageLoadPromises.set(language, loadPromise);
+  return loadPromise;
+}
+
+let initializationPromise: Promise<typeof i18n> | null = null;
+
+export async function initializeI18n(): Promise<typeof i18n> {
+  if (i18n.isInitialized) {
+    return i18n;
+  }
+  if (initializationPromise) {
+    return initializationPromise;
+  }
+
+  initializationPromise = (async () => {
+    const initialLanguage = detectInitialLanguage();
+    await i18n.use(initReactI18next).init({
+      resources: {
+        en: EN_RESOURCES,
+      },
+      lng: "en",
+      fallbackLng: "en",
+      defaultNS: "common",
+      ns: [...NAMESPACES],
+      interpolation: {
+        escapeValue: false,
+      },
+      returnNull: false,
+    });
+
+    if (initialLanguage !== "en") {
+      await ensureLanguageResources(initialLanguage);
+      await i18n.changeLanguage(initialLanguage);
+    }
+
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem(LANGUAGE_STORAGE_KEY, normalizeLanguage(initialLanguage));
+    }
+
+    return i18n;
+  })();
+
+  return initializationPromise;
+}
+
+export async function changeAppLanguage(language: string): Promise<void> {
+  const normalizedLanguage = normalizeLanguage(language);
+  await ensureLanguageResources(normalizedLanguage);
+  await i18n.changeLanguage(normalizedLanguage);
+
+  if (typeof window !== "undefined") {
+    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, normalizedLanguage);
+  }
+}
+
+export function getCurrentLanguage(): SupportedLanguage {
+  return normalizeLanguage(i18n.resolvedLanguage ?? i18n.language);
+}
 
 export default i18n;

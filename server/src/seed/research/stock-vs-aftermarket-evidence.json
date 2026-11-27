@@ -1,0 +1,299 @@
+[
+  {
+    "topic": "1-flex-nonstandard",
+    "claim": "Flex letters have no industry standard. Seven R-flex shafts from six companies spanned 28 CPM at the butt (nearly four full flexes). Six R-flex models from one company spanned 19.5 CPM (nearly three flexes).",
+    "numbers": "28 CPM spread across 7 R shafts / 6 companies; 19.5 CPM across 6 R shafts from one company; 7 CPM at the 41in/36in positions = one full flex with a 454 g tip weight (10 CPM with a 205 g tip weight), 'based on averages from more than 2000 different shafts'",
+    "evidenceType": "measured data (reported by Tom Wishon)",
+    "sourceUrl": "https://golfwrx.com/6419/tom-wishon-talking-to-wrx-readers-10-myths-about-shafts-factual-info-about-shafts-to-help-you-all/",
+    "sampleOrMethod": "Frequency at 7 points along each shaft, 454 g tip weight, same method for all shafts. Read from a web.archive.org copy (live site returns 403).",
+    "caveats": "Old article (R-flex shafts of that era). Shaft names are in a chart image that was not readable. Says nothing about stock vs aftermarket specifically."
+  },
+  {
+    "topic": "1-flex-nonstandard",
+    "claim": "Across Wishon's bend-profile database, shafts labelled R cover a range of four full flexes, equal to a 50 mph spread in rated driver clubhead speed; the same is said of S. Most R shafts fall inside a 20 to 30 mph band.",
+    "numbers": "R-flex examples rated 55-65 mph (Miyazaki C.Kua 39 R), 65-75 (UST ProForce V2 HL-55 R), 75-85 (Aldila RIP'd NV65 R), 85-95 (Fujikura Blue 004 R), 95-105 (Rapport Blue Velvet R). Aldila R-flex models alone span 25 mph (NVS 65-R 70-80 mph vs RIP Gamma 60-3.6-R 85-95 mph).",
+    "evidenceType": "measured data (reported by Tom Wishon)",
+    "sourceUrl": "https://golfwrx.com/40557/taking-the-guesswork-out-of-selecting-shafts-part-1/",
+    "sampleOrMethod": "TWGT Bend Profile software database; multiple samples per model supplied by shaft companies; frequency at 41, 36, 31, 26, 21, 16, 11 in positions. Read from a web.archive.org copy.",
+    "caveats": "Swing-speed ratings are Wishon's own mapping. Wishon states OEM stock shafts are mostly missing: OEMs 'will simply not allow anyone to have their raw shafts', only some 'pulls' are included. So this database cannot answer stock vs aftermarket."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "Wishon's CPM-per-flex figures depend on where on the shaft and with what tip weight the reading is taken.",
+    "numbers": "Butt (41 in): 8-10 CPM = about one letter flex. Mid (26 in): 12-15 CPM = one flex. Tip (16 in): 30-40 CPM = a visible change in launch angle, trajectory and spin. The other Wishon article gives 7 CPM per flex at 41/36 in with a 454 g tip weight and 10 CPM with 205 g.",
+    "evidenceType": "expert opinion with stated basis (own database of 2000+ shafts)",
+    "sourceUrl": "https://golfwrx.com/40557/taking-the-guesswork-out-of-selecting-shafts-part-1/",
+    "sampleOrMethod": "Averages from Wishon's bend-profile measurements.",
+    "caveats": "The two Wishon articles give 7 and 8-10 CPM per flex for the butt reading; treat one flex as roughly 7-10 CPM under his method only. Wishon also says there is no standard for frequency measurement, so a 270 CPM figure from one source may equal 255 or 265 from another."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "GolfWorks publishes flex bands for woods by club length and frequency; the bands overlap between neighbouring flex letters.",
+    "numbers": "Reference points on the chart at 45.5 in: A about 219 CPM, R about 239, S about 254, X about 270 (read off the chart by eye, +/- 2 CPM). That is roughly 15-20 CPM between flex centres at a fixed length.",
+    "evidenceType": "measured data (clubmaker database chart)",
+    "sourceUrl": "https://golfworks.com/frequency-flex-range-charts",
+    "sampleOrMethod": "Ranges from 'well over 1100 shafts' from 27 manufacturers in the GolfWorks database, 'trimmed per instructions and tested with no grip'. Chart PDF: https://store-k9nvqai7wz.mybigcommerce.com/content/PDFs/Wood_Freq_Chart_GG.pdf",
+    "caveats": "Clamp length and head weight are not stated on the page. Values were read from a graphic. The per-flex step (15-20 CPM) is about double Wishon's 7-10, which shows the step size depends on the method."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "Japanese club designer Yuji Miyagi states the design target that shaft makers use for S flex, and that a TaylorMade Japan stock shaft falls a full flex below it.",
+    "numbers": "60 g S is designed for about 260 CPM when built at 45.25 in with a 200-202 g head; 50 g S about 250 CPM. Stealth 2 stock 'Tensei TM50' S measures 230 CPM, 'this is R stiffness, not S'.",
+    "evidenceType": "expert opinion with numbers (measurement provenance of the 230 CPM not described)",
+    "sourceUrl": "https://www.golfdigest-minna.jp/_ct/17701137",
+    "sampleOrMethod": "Interview, Minna no Golf Digest, 2024-05-22. Conditions given for the design target: head 200-202 g, 45.25 in.",
+    "caveats": "Single example for the stock figure, Japan-market shaft. 20 CPM below the 50 g S target. Miyagi also says stock shafts are often 'name-lending' with different contents, but that Graphite Design does not do this and Bridgestone/Mizuno stock Tour AD are genuine."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "Japanese consumer guide: stock shafts are generally built softer than the flex label; a stock S can feel soft for golfers at 40 m/s or more; swapping stock S for custom S can end up stiffer than expected.",
+    "numbers": "About 230-250 CPM is commonly treated as R, about 260-270 CPM as S. Head-speed guide: R 35-40 m/s, SR 38-42, S 40-45, X 45+.",
+    "evidenceType": "expert opinion (unsigned editorial)",
+    "sourceUrl": "https://news.livedoor.com/article/detail/31044450/",
+    "sampleOrMethod": "Waggle ONLINE article, 2026-04-20. No measurements of named shafts.",
+    "caveats": "No data behind the 'stock is softer' statement. Says values vary with measurement method and shaft weight."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "US fitter statements on CPM and flex.",
+    "numbers": "'3-4 CPM, or roughly a half a flex' (TrueFit Clubs). Weight markings can be off by 'as much as 10 grams either way'. Stock stiff shafts 'can be as low as soft Regular to as high as X flex'.",
+    "evidenceType": "expert opinion (fitter, no data published)",
+    "sourceUrl": "https://www.truefitclubs.com/blog/shaft-profiles-save-strokes/",
+    "sampleOrMethod": "Shop says it measures 21 data points per shaft and tests over 2,500 shafts a year; no tables published. Stock-stiff range statement is from https://www.truefitclubs.com/blog/the-problem-with-testing-stock-driver-shafts/",
+    "caveats": "Commercial fitter. Implies 6-8 CPM per flex, close to Wishon. The stock-stiff statement says stock S is unpredictable in both directions, not uniformly soft."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "Butt frequency does not transfer between shaft families even within one maker.",
+    "numbers": "Nippon Modus 120 X about 303 CPM vs Modus 130 X about 336 CPM, both labelled X (Tim Briand, True Spec). Russ Ryden shows three 6-iron shafts all at 354 CPM with clearly different EI curves (7 in clamp, 261 g head).",
+    "evidenceType": "measured data (examples) plus expert opinion",
+    "sourceUrl": "https://golf.com/gear/what-does-cpm-golf-shaft-mean-gear-101/",
+    "sampleOrMethod": "Briand quote in GOLF.com. Ryden examples at https://www.golfshaftreviews.info/understand-golf-shaft-stiffness-ratings/ (database of about 6000 shafts measured on one EI instrument).",
+    "caveats": "Iron-shaft examples. Briand: CPM 'will put you in the right area of the stadium, but not the right seat'. Ryden: flex labels describe stiffness within one model and weight only."
+  },
+  {
+    "topic": "4-conversion-rule",
+    "claim": "No published rule with a stated basis was found for converting a stock flex letter to an aftermarket flex letter. 'Half a flex softer' appears only as forum recollection.",
+    "numbers": "Forum poster estimate: non-VeloCore Ventus 'about half a flex' softer than VeloCore at the same letter. Another poster: non-VeloCore S 'feels like a ladies flex compared to the velo 8x'. Another: 'the stock option is lighter flex (at same marked rating) and more tip soft' (Atmos Red stock vs aftermarket).",
+    "evidenceType": "anecdote",
+    "sourceUrl": "https://forums.golfwrx.com/topic/1936503-how-different-is-a-fuji-velocore-shaft-vs-same-shaft-model-in-non-velocore/",
+    "sampleOrMethod": "GolfWRX forum posts (archive copy) and a reader comment under https://golfwrx.com/525902/testing-fujikura-atmos-tour-spec-red-vs-atmos-red-driver-shafts/. The 'half a flex' wording came from a search-result summary of the same forum, not from a page read in full.",
+    "caveats": "No instrument readings behind any of these. Do not present as a measured offset."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-construction",
+    "claim": "Russ Ryden (Golf Shaft Reviews): the difference between OEM 'made for' shafts and premium shafts is in materials, and shows up in torque and hoop deformation, not in linear (bending) stiffness.",
+    "numbers": "No numbers in the public text. Quote: 'It is not difficult to produce bargain shafts with the same linear stiffness properties of some of the premium shafts. It is impossible to reproduce the matrix of stiffness, weight, torque and hoop strength.' He adds that in his experience torque and hoop deformation 'affect dispersion'. Non-Pro Tensei CK lacks the boron tip of the CK Pro.",
+    "evidenceType": "expert opinion (the supporting EI, torque and hoop measurements are behind a paid membership)",
+    "sourceUrl": "https://www.golfshaftreviews.info/mitsubishi-tensei-ck-driver-shaft-review/",
+    "sampleOrMethod": "Ryden measures EI inch by inch, torque and hoop deformation on his own instruments.",
+    "caveats": "The measured tables are paywalled, so the size of the torque gap could not be read. This is the single best independent source and it says stock vs premium is mainly a torque/hoop difference, which a model using only weight, flex letter, catalogue torque and launch labels can only capture through torque."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-measured",
+    "claim": "Golf Shaft Reviews holds measured stock-shaft profiles (pulled from clubs) but they are not public.",
+    "numbers": "Posts exist for: Callaway HZRDUS T800 (stock) vs HZRDUS T1100 (aftermarket) 'I recently measured a pull out'; Ping Alta CB and Alta Quick ('The heavier Alta CB shafts are similar to the Tour 2.0. The lighter Alta CB and the Quick are different shaft profiles'); Ping Tour 2.0 ('made by UST Mamiya for Ping'); Mitsubishi Diamana T+ (stock in 2024 TaylorMade Qi10; aftermarket Diamana WB/GT/TB not offered by TaylorMade); 2026 TaylorMade no-upcharge Frost Denali and Kai'li Blue CB.",
+    "evidenceType": "measured data exists but paywalled; only the introductory statements were readable",
+    "sourceUrl": "https://www.golfshaftreviews.info/ping-alta-cb-alta-quick-driver-shaft-reviews/",
+    "sampleOrMethod": "Category index: https://www.golfshaftreviews.info/category/categories/oem-shafts/ . T800 post: https://www.golfshaftreviews.info/callaway-hzrdus-t800-driver-shaft-review/",
+    "caveats": "A paid membership would be needed to get EI, torque and stiffness-index numbers. No post was found for the TaylorMade non-VeloCore Ventus."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-construction",
+    "claim": "MyGolfSpy investigation: 'watered down' stock shafts share a name and look with the aftermarket shaft but use lower-modulus carbon, wider tolerances, and are often higher launching and higher spinning with slightly different weight and higher torque.",
+    "numbers": "Materials 40T aftermarket vs 24T or 30T stock. Example: Callaway-exclusive HZRDUS T800 weighs 56-58 g, 'mid-high torque', 'mid launch'; aftermarket HZRDUS T1100 is the lowest launch/spin in the line and 'isn't available below 65 grams'. Some made-for shafts are so inconsistent that 'rotating the shaft just a few degrees can change the playing stiffness by a full flex or more'.",
+    "evidenceType": "expert opinion (journalism citing unnamed shaft-industry insiders)",
+    "sourceUrl": "https://mygolfspy.com/news-opinion/made-for-shafts-a-closer-look/",
+    "sampleOrMethod": "Interviews; no instrument data. Read from a web.archive.org copy.",
+    "caveats": "2017 article. It lists five scenarios, including stock shafts that are the real aftermarket shaft, so 'stock' is not one category. No CPM or torque numbers."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-torque",
+    "claim": "John Oldenburg (then LA Golf chief product officer): torque is the costliest property to control and is what stock versions give up first.",
+    "numbers": "'The torque will normally go up one or two-plus degrees.' Each step up in carbon grade roughly doubles material cost.",
+    "evidenceType": "expert opinion (shaft designer)",
+    "sourceUrl": "https://golf.com/gear/golf-accessories/stock-aftermarket-golf-shafts-fully-equipped/",
+    "sampleOrMethod": "Interview by Jonathan Wall, GOLF.com, 2020-03-20.",
+    "caveats": "General statement, no named shaft pair. The author adds that unless the player is very good the difference is likely not significant, and a stock shaft 'could show more twisting, plus higher launch and spin'. Torque has no common measuring standard between makers."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-construction",
+    "claim": "Ping (John Oldenburg, Erik Henrikson, 2026): most stock shafts are limited to standard and mid-modulus carbon for margin reasons; Ping says its Alta CB uses significant high-modulus material. In Ping's single-variable tests, higher torque at identical lateral stiffness felt softer to players and tended to leave the face slightly more open.",
+    "numbers": "Accepted fitting generalisations hold 'about 65-75 percent of the time'. In one stiffness study 'half the players' moved their hands forward with the softer shaft and cancelled the expected higher launch. Head changes move launch 1.5-2 degrees or 500-600 rpm; the shaft is for 'fine adjustments'.",
+    "evidenceType": "manufacturer statement",
+    "sourceUrl": "https://mygolfspy.com/news-opinion/inside-pings-shaft-lab-why-stock-shafts-dont-have-to-be-an-afterthought/",
+    "sampleOrMethod": "MyGolfSpy feature on Ping's in-house shaft lab; internal tests described, no data tables. Read from a web.archive.org copy.",
+    "caveats": "Ping has an interest in presenting its stock shafts well. The 'face more open with higher torque' finding contradicts the older MyGolfSpy statement that higher torque points the face further left."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-construction",
+    "claim": "Fujikura's own explainer: stock shafts are 'often made with lower-cost materials', 'mass-produced with looser tolerances', which 'can lead to slight inconsistencies in flex, weight, or torque between shafts'; aftermarket materials 'reduce torque, improve stability'.",
+    "numbers": "No spec numbers. Aftermarket price 'often $125-$350'.",
+    "evidenceType": "manufacturer statement",
+    "sourceUrl": "https://fujikuragolf.com/?p=90403",
+    "sampleOrMethod": "Marketing FAQ page.",
+    "caveats": "Fujikura sells the aftermarket product. No statement of how much softer or higher-torque its made-for Ventus is."
+  },
+  {
+    "topic": "1-pair-ventus",
+    "claim": "Fujikura Ventus made-for (no VeloCore) vs retail VeloCore: no public EI or CPM measurement of the TaylorMade version was found. Forum members who looked say the same.",
+    "numbers": "Retail Ventus Blue 6 S (VeloCore): 65 g, torque 3.1, tip/butt flex 93/85. VeloCore+ Blue 6 S: 65.5 g, torque 3.3, 95/86. Retail Blue 5 R2: 58 g, torque 4.0. Retailer listing for the SIM2 Max stock Ventus Blue 5 A flex: 58 g, torque 4.0, mid-high launch. Clubmaker on MyGolfSpy forum: non-VeloCore OEM Ventus sold to Callaway and Tour Edge 'range from 3.7 to 4.1 torque in the lighter weights and softer flexes to 3.2-3.6 in the 70 and 80 series', and cost about 40% of the VeloCore shafts. GolfWRX poster: 'per TM, the stock Ventus is a sub 4 degree torque shaft even in 5a'.",
+    "evidenceType": "manufacturer catalogue specs (retail side, taken from search-result summaries of fujikuragolf.com and tgw.com) plus anecdote (forum)",
+    "sourceUrl": "https://forum.mygolfspy.com/topic/60324-taylormade-ventus-shafts-vs-real-velocore-ventus-shafts/",
+    "sampleOrMethod": "Forum thread read from archive copy. Retail specs: https://fujikuragolf.com/woods/pimento/ and https://www.tgw.com/p/taylormade-mens-sim2-max-driver (seen via search summaries only, not opened directly).",
+    "caveats": "On catalogue numbers the stock and retail Ventus look almost the same (torque within a few tenths), yet users report a clearly softer, different profile. Catalogue torque therefore understates the difference. Forum claims on construction (40-ton fibre only in the bias layer, 'different EI profile') are unverified. A page at thegolfmine.com lists VeloCore vs non-VeloCore torque differing by exactly 0.1 degree with no source and implausible flex/weight rows; do not use it."
+  },
+  {
+    "topic": "1-pair-hzrdus",
+    "claim": "Project X says there is no difference between stock and aftermarket HZRDUS Smoke shafts. This contradicts the general 'stock is watered down' position.",
+    "numbers": "Quote reported by reviewer: 'Project X states that there are no differences - aesthetic or otherwise - between their aftermarket and stock shafts.' No Smoke Black carries the 'Handcrafted' graphic.",
+    "evidenceType": "manufacturer statement (reported second-hand by a reviewer)",
+    "sourceUrl": "https://pluggedingolf.com/project-x-hzrdus-smoke-black-shaft-review/",
+    "sampleOrMethod": "Plugged In Golf review. A search summary of a Golfers Authority review attributes the same statement to Project X for Smoke Black RDX (page not opened).",
+    "caveats": "No independent measurement found for Smoke RDX or Denali stock vs retail. Earlier HZRDUS T800 (Callaway) clearly was a different shaft from T1100. Project X 'Small Batch'/'Handcrafted' versions exist and forum users treat them as different, without data."
+  },
+  {
+    "topic": "1-pair-tensei-diamana",
+    "claim": "Mitsubishi Tensei AV / 1K and Diamana, made-for vs retail: no independent measured pair was found in public sources.",
+    "numbers": "Catalogue only: Tensei AV Series Blue 65 S 68 g, torque 3.9; Tensei AV Raw Blue 65 S 67 g, torque 3.9 (both retail lines). Japan-market stock 'Tensei TM50' S = 230 CPM per Miyagi. Stock Tensei 1K measured by a Japanese fitter matches normal S targets: 1K Black 65 S 67 g, torque 3.6, 265 CPM; 1K Blue (GT2) 59 g, 4.7, 250 CPM; 1K Blue RIP 55 S 58 g, 4.5, 256 CPM; 1K Red RIP 55 S 51 g, 5.1, 254 CPM; 1K White RIP 65 S 66 g, 3.6, 268 CPM.",
+    "evidenceType": "measured data (fitter, stock Titleist shafts) plus manufacturer catalogue specs (via search summaries of mitsubishigolf.com)",
+    "sourceUrl": "https://www.golfdigest-minna.jp/_ct/17847722",
+    "sampleOrMethod": "Tomohiro Yoshida, Golf Stage Seijo, sponsored articles 2025-11-25 (https://www.golfdigest-minna.jp/_ct/17804653) and 2026-06-23. Frequency rig, clamp and head weight not stated.",
+    "caveats": "The article says the Titleist stock Tensei 1K is the shaft in Mitsubishi's US Tensei 1K catalogue, so these are probably not 'made for' shafts. They show that a stock shaft that is the real product sits at the normal S target, while a house-brand stock shaft (TM50) sits a flex lower. Mixing these two cases under one 'stock' offset would be wrong."
+  },
+  {
+    "topic": "1-proprietary-stock",
+    "claim": "Ping stock shafts measured by a Japanese fitter read at or above the normal S target; Ping house shafts are not soft for their label.",
+    "numbers": "Ping Tour 2.0 Chrome 65 S: 60 g, torque 4.2, 263 CPM. Ping Tour 2.0 Black 65 S: 59 g, torque 3.8, 265 CPM. Bridgestone stock Ventus BS6II: 58 g, torque 4.8, 251 CPM. Miyagi: Tour 2.0 is 'very stiff even in S'.",
+    "evidenceType": "measured data (fitter)",
+    "sourceUrl": "https://www.golfdigest-minna.jp/_ct/17804653",
+    "sampleOrMethod": "Same fitter and presumably same rig as the Tensei 1K figures, so the numbers are comparable with each other. Conditions not stated.",
+    "caveats": "A MyGolfSpy forum post (seen only through a search summary, thread not retrievable) lists different figures with unknown method: Alta CB Black 55 SR 56 g / torque 5.8 / 232, R 57 g / 4.9 / 252, S 60 g / 4.7 / 275; Tour 2.0 Chrome 65 S 276; Tour 2.0 Black 65 S 287. The 10-20 CPM disagreement with the fitter's numbers for the same shafts shows cross-source CPM cannot be mixed."
+  },
+  {
+    "topic": "1-stock-vs-aftermarket-statements",
+    "claim": "Some OEMs state that their stock shafts are the real aftermarket product, so 'stock' does not always mean 'made for'.",
+    "numbers": "Titleist staff reply: all 915 shafts 'are premium aftermarket shafts that are the same that can be purchased through any authorized Mitsubishi, Aldila, Fujikura or GDI shaft vendor'. For the older 910, shafts were co-engineered and differed mainly in torque: 'progressive torque values that decrease as the flex gets firmer so our X flex shaft is very close to the X flex after market shaft'.",
+    "evidenceType": "manufacturer statement (forum staff replies; seen through search summaries, pages returned 403)",
+    "sourceUrl": "https://www.titleist.co.uk/teamtitleist/team-titleist/f/golf-clubs/28194/915-mitsubishi-shafts---the-real-deal",
+    "sampleOrMethod": "Team Titleist forum. 910 thread: https://www.titleist.co.uk/teamtitleist/team-titleist/f/golf-clubs/5409/910-driver-shafts-made-for-or-real",
+    "caveats": "Old models; not verified for current lines by direct page read. MyGolfSpy also notes Titleist uses 'featured' rather than 'stock' and that Cobra used the real Motore X. The 910 note implies softer flexes differ more from aftermarket than X flex does."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Plugged In Golf controlled test of two stock shafts vs their same-name aftermarket versions: aftermarket was faster and longer on average; spin and accuracy were inconclusive; all testers said stock felt softer with higher torque.",
+    "numbers": "Ball speed: aftermarket higher in 9 of 10 trials, average +2.66 mph. Club speed: +1.36 mph, 9 of 10. Carry: stock won 3 of 10 by 1.76 yd average, aftermarket won the rest by 9.63 yd average. Total: aftermarket won 8 of 10 by 10 yd average. Spin: stock lower in 4 trials (by 357 rpm), aftermarket lower in 6 (by 488 rpm), net 150 rpm less for aftermarket. Offline average: 5-5 split. Left-right dispersion 7.6 yd tighter and carry spread 6.9 yd tighter with aftermarket (7 of 10 trials).",
+    "evidenceType": "measured data (small controlled test)",
+    "sourceUrl": "https://pluggedingolf.com/are-aftermarket-shafts-better-than-stock-shafts-golf-myths-unplugged/",
+    "sampleOrMethod": "5 golfers, 7 shots per shaft, 4 shafts (A and B, stock and aftermarket), all 60 g stiff, 45 in, Trackman, at Club Champion. A trial = one golfer with one shaft pair (10 trials).",
+    "caveats": "Shaft names, heads, swing speeds and handicaps are not given. Only two shaft models. 7 shots per cell is small. Test ran at a fitter that sells aftermarket shafts. The author states results for other shafts 'could be very different'."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Today's Golfer: six retail Ventus / Ventus TR shafts vs the stock shaft in a Callaway Paradym gave tighter dispersion but no meaningful distance gain.",
+    "numbers": "Shot area 1,100 sq yd with stock Mitsubishi Kai'li White vs 779.6 sq yd average for the six Ventus shafts (29.1% tighter); Ventus Blue 26.9% tighter. 'Just a four-yard carry distance gap between all seven driver shaft models.'",
+    "evidenceType": "measured data (single tester)",
+    "sourceUrl": "https://www.todays-golfer.com/equipment/best/fujikura-driver-shaft/",
+    "sampleOrMethod": "One test professional (Neil Wain), 10 shots per shaft, Callaway Paradym 10.5 head. Launch monitor not named in the text read (a third-party summary says GCQuad indoors). Read from a web.archive.org copy.",
+    "caveats": "One player, 10 shots per shaft; shot-area from 10 shots is noisy. The stock shaft is a different model family, not a same-name pair. Article produced with Fujikura's cooperation. Fujikura itself is quoted as saying centre strikes gain little."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "TXG compared non-VeloCore and VeloCore Ventus Blue with one fast-swing tester; the result was read by forum members both as 'not night and day' and as clearly better for VeloCore.",
+    "numbers": "As summarised by a forum member from the video's data: yards offline 22 (non-VeloCore) vs 3 (VeloCore); total distance +8 yd for VeloCore. Tester swing speed described as 120+ mph.",
+    "evidenceType": "anecdote (single tester, video; numbers taken second-hand from a forum post)",
+    "sourceUrl": "https://forums.golfwrx.com/topic/1698420-ventus-blue-velocore-vs-ventus-blue-non-velocore/",
+    "sampleOrMethod": "TXG video, 2020; one tester; shot count not captured. Forum thread read from archive copy.",
+    "caveats": "The video itself was not checked. One 120 mph player says nothing about amateurs at 85-100 mph; a poster in the same thread guesses the difference is smaller at lower speeds."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Forum user reports on made-for vs VeloCore Ventus go in both directions.",
+    "numbers": "Poster at about 114 mph: spin about 3600 rpm (stock) vs about 2800 (VeloCore); ball speed max 158 mph vs mid-160s. Poster aged 71 at about 80 mph: about +6 yd with VeloCore. Poster with made-for 6X: 'did not gain any benefit dispersion wise' from the aftermarket Blue and sold it. Poster at 108 mph: non-VeloCore 6-S was 'the most controlled setup I tested'. Another cites a GolfTec video finding made-for Ventus 'very similar' to VeloCore while Tensei and HZRDUS pairs 'did have some differences'.",
+    "evidenceType": "anecdote",
+    "sourceUrl": "https://forums.golfwrx.com/topic/1783352-any-regular-joes-finding-much-difference-with-ventus-shafts/",
+    "sampleOrMethod": "Self-reported, uncontrolled. Also from https://forums.golfwrx.com/topic/1698420-ventus-blue-velocore-vs-ventus-blue-non-velocore/ (archive copies).",
+    "caveats": "No control of flex, weight, length or loft setting. The GolfTec video was not found or checked."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Single-tester magazine pieces report large gains from aftermarket shafts but give little method.",
+    "numbers": "National Club Golfer (PGA pro Jack Backhouse): Ventus Red +4 mph ball speed, about 400 rpm less spin, +14 yd carry vs an unnamed stock shaft; whole Ventus line +15-20 yd carry. GOLF.com (Kris McCormack): +13 yd carry, +16 yd total, 15 shots per shaft, Ping G440 LST 10.5.",
+    "evidenceType": "anecdote (single tester, shafts and conditions largely unstated)",
+    "sourceUrl": "https://www.nationalclubgolfer.com/equipment/accessories/how-good-are-the-fujikura-ventus-golf-shafts",
+    "sampleOrMethod": "NCG: stock shaft, head, monitor and shot count not stated. GOLF.com: https://golf.com/gear/switched-shafts-added-16-yards/ , shafts not named, author is a True Spec Golf executive.",
+    "caveats": "These compare a fitted shaft with an unfitted one, so weight, flex and profile all changed. They are not evidence for a general stock-to-aftermarket offset. Club Champion's '10-20 yards' claim is marketing with no data."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "GolfWRX test of a firmer 'Tour Spec' shaft against the softer, higher-launching consumer version of the same model found small and inconsistent differences for two amateurs.",
+    "numbers": "Player A (17 hcp): Atmos TS Red 6S vs Atmos Red 6S: club speed 91.6 vs 91.4 mph, ball speed 128.3 vs 127.1, spin 5339 vs 5194 rpm, launch 14.8 vs 16.0 deg, carry 186.6 vs 185.0 yd. Player B (9 hcp): 103.4 vs 104.3 mph, ball speed 150.2 vs 150.8, spin 2652 vs 2915 rpm, launch 12.1 vs 11.4 deg, carry 246.5 vs 242.7 yd.",
+    "evidenceType": "measured data (two testers)",
+    "sourceUrl": "https://golfwrx.com/525902/testing-fujikura-atmos-tour-spec-red-vs-atmos-red-driver-shafts/",
+    "sampleOrMethod": "2 golfers, equal number of shots per shaft with outliers removed, at Club Champion (Trackman implied). Read from a web.archive.org copy.",
+    "caveats": "Both shafts are retail products, so this is a proxy for 'stiffer tour version vs softer version', not a stock test. Launch moved in opposite directions for the two players and carry differed by 1.6 and 3.8 yd. Attack angle also changed for Player B."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Robot test: across many shafts in one head at a fixed speed, carry varied by about 8 yards.",
+    "numbers": "About 8 yd carry range across the shaft matrix; speeds 112-113 mph (X), 100 mph (S), 87-88 mph (R); 6 centre strikes per combination; Titleist 917 D2 10.5, Pro V1x.",
+    "evidenceType": "measured data (robot), full table only in an image",
+    "sourceUrl": "https://www.golf.com/equipment/2018/04/19/driver-shaft-study-randomly-choosing-shaft-costs-you-yards",
+    "sampleOrMethod": "True Spec Golf robot test reported by GOLF.com, 2018. Shaft list and count not in the text.",
+    "caveats": "Gives an upper bound for mechanical shaft effect on centre hits (best vs worst of all shafts), not a stock vs aftermarket figure. Run by a fitter."
+  },
+  {
+    "topic": "2-launch-monitor",
+    "claim": "Blind torque test: with weight and flex held equal, changing only torque changed results a lot for individual golfers but with 'no simple pattern' across golfers.",
+    "numbers": "Three UST Mamiya shafts (low, mid, high torque), same weight and flex, Callaway RAZR Fit 10.5 head, 10 shots per shaft, FlightScope X2. Per-tester numbers are in images that were not readable. A reader comment guesses the torques were 3.0, 4.0 and 5.0 degrees.",
+    "evidenceType": "measured data (small test; numeric results not captured)",
+    "sourceUrl": "https://mygolfspy.com/mygolfspy-labs-shaft-torque/",
+    "sampleOrMethod": "MyGolfSpy Labs, Matt Saternus. UST told the author its own tests on 'hundreds of golfers' also showed no simple pattern. Read from a web.archive.org copy.",
+    "caveats": "Number of testers and the actual torque values are not confirmed in the text read. Supports modelling torque as a dispersion/feel uncertainty, not as a fixed directional shift."
+  },
+  {
+    "topic": "2-effect-size",
+    "claim": "Wishon: shaft stiffness changes launch and spin only for golfers with a late release and higher speed.",
+    "numbers": "Meaningful spin effect 'only if' late release 'and you have a clubhead speed north of 100 mph'; at about 85 mph with late release 'only a small effect on backspin'; with an early release no effect at any speed. A weight or length change that suits the golfer can add 3-5 mph clubhead speed.",
+    "evidenceType": "expert opinion",
+    "sourceUrl": "https://golfwrx.com/6419/tom-wishon-talking-to-wrx-readers-10-myths-about-shafts-factual-info-about-shafts-to-help-you-all/",
+    "sampleOrMethod": "Wishon's fitting experience; no dataset shown for this point.",
+    "caveats": "Consistent with Ping's statement that the head makes the gross changes and that about half of players offset a softer shaft. Suggests scaling any stock-to-aftermarket launch/spin change down for swing speeds under about 95 mph."
+  },
+  {
+    "topic": "3-asia-vs-us",
+    "claim": "Japanese fitter Hayato Ogura: for global models the US-spec stock shaft is usually stiffer than the Japan-spec shaft with the same flex letter, and has less 'movement' (torque and behaviour).",
+    "numbers": "'On models with a large gap, Japan-spec S is about US-spec R.' No CPM, weight or torque figures.",
+    "evidenceType": "expert opinion (sponsored article)",
+    "sourceUrl": "https://www.golfdigest-minna.jp/_ct/17294770",
+    "sampleOrMethod": "Minna no Golf Digest, 2019-08-20, example TaylorMade M5. Page 2 adds that heads are usually identical and Japan stock shafts are designed for Japanese golfers.",
+    "caveats": "He says the gap 'varies by model'. One full flex is the stated maximum, not the typical value. No measurements."
+  },
+  {
+    "topic": "3-asia-vs-us",
+    "claim": "Ping's own catalogues show a different house stock shaft in Japan and the US, while the Tour shaft is the same in both.",
+    "numbers": "Japan G440 Max: ALTA J CB BLUE R 49 g torque 5.3 (tip kick), SR 53 g 5.2, S 58 g 5.0 (mid kick), length 46 in. Ping Tour 2.0 Chrome 65 R 55 g 4.4, S 60 g 4.2, X 65 g 3.8; Tour 2.0 Black 65 S 59 g 3.8, X 65 g 3.5, length 45.25 in. US G440 Max: ALTA CB Blue 50 Soft Regular 49.0 g, Regular 51.0 g, Stiff 55.0 g; Tour 2.0 Chrome 65 R 56.0 g, S 61.0 g, X 66.0 g; Tour 2.0 Black 65 S 60.0 g, X 66.0 g. US page gives no torque.",
+    "evidenceType": "manufacturer catalogue specs",
+    "sourceUrl": "https://clubping.jp/product/product2025_g440_d_max.html",
+    "sampleOrMethod": "Japan page above; US page https://ping.com/en-us/clubs/drivers/g440-max . The comparison between the two pages is this research's own reading, not a statement by Ping.",
+    "caveats": "For Ping the Japan S is not lighter than the US S (58 g vs 55 g); the Japan range has an SR step and R is 2 g lighter. So 'Asia spec is lighter' does not hold for every maker. No stiffness numbers for the Japan-only shaft; Miyagi gives the ALTA J CB weight bands as R about 40 g, SR low 50s, S high 50s for an earlier generation."
+  },
+  {
+    "topic": "3-asia-vs-us",
+    "claim": "TaylorMade Japan fits a Japan-only house shaft (Tensei / Diamana 'TM50') that is light, high-torque and soft for its letter; the US stock options are different shafts.",
+    "numbers": "Stealth 2 Tensei TM50 S: 230 CPM (Miyagi). Qi35 Diamana Blue TM50: about 50 / 49 g, torque 4.5 / 4.8 for SR / R (Japanese retailer listing via search summary). US Qi10 stock options: Fujikura Ventus TR Blue 5 and Mitsubishi Diamana T+ 60.",
+    "evidenceType": "expert opinion with number (CPM) plus retailer listing (seen via search summary)",
+    "sourceUrl": "https://www.golfdigest-minna.jp/_ct/17701137",
+    "sampleOrMethod": "No side-by-side measurement of the Japan and US stock shafts was found. TaylorMade's own spec pages could not be read.",
+    "caveats": "US stock weight, torque and CPM for the same model year were not found, so the size of the Japan-US gap for TaylorMade is not documented here. 230 CPM is about 20 CPM under Miyagi's 50 g S target, which under Wishon's or TrueFit's 7-10 CPM per flex would be two flexes, but those scales come from different rigs and cannot be combined reliably."
+  },
+  {
+    "topic": "3-asia-vs-us",
+    "claim": "Forum and editorial statements: Japan-spec stock plays softer and lighter; same-name aftermarket shafts are said to be the same across regions; Korea-specific data was not found.",
+    "numbers": "TourSpecGolf forum poster: Japan stock 'generally play softer', Asian-market stock 'typically lighter', same-named aftermarket shafts 'show the same CPM across regions'. Rombax Z 67 g X listed at torque 2.9 in the US and about 3.8-4.0 in Japan. Waggle ONLINE: an overseas brand's R is often equal to a domestic SR.",
+    "evidenceType": "anecdote (forum, via search summary) and expert opinion (unsigned editorial)",
+    "sourceUrl": "https://forum.tourspecgolf.com/topic/24483-flex-differences-between-japanese-and-american-shafts",
+    "sampleOrMethod": "Forum posts were seen only through search summaries. Waggle statement: https://news.livedoor.com/article/detail/31044450/",
+    "caveats": "The Rombax torque gap for the same shaft is more likely a difference in torque measuring standards between markets than a different shaft, which means Japan and US catalogue torque values are not directly comparable. No measured or catalogue comparison for Korea-spec shafts was found in English, Japanese or Korean searches."
+  }
+]

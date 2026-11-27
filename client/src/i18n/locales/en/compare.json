@@ -74,12 +74,13 @@
   "uncertainty": {
     "carryRange": "Predicted Carry Range",
     "offlineWindow": "Predicted Offline Window",
-    "modelConfidence": "Model Confidence"
+    "modelConfidence": "Spec source confidence"
   },
   "quality": {
     "ultra": "Renderer: Ultra",
     "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe"
+    "safe": "Renderer: Safe",
+    "loadingComparison": "Loading 3D comparison..."
   },
   "offline": {
     "left": "L",
@@ -108,14 +109,16 @@
   },
   "reasons": {
     "moreDistance": "This shaft should provide more distance",
-    "moreAccuracy": "This shaft should improve accuracy and consistency",
+    "moreAccuracy": "Shots should land closer to the target line on average",
     "betterExpectedStrokes": "This setup projects lower expected strokes for the same target window",
-    "betterOverall": "This shaft offers improvements in both distance and accuracy",
+    "betterOverall": "Both direction and distance should improve",
     "lessDistance": "You may lose distance with this shaft",
-    "lessAccuracy": "This shaft may reduce accuracy and consistency",
+    "lessAccuracy": "Shots may land further from the target line on average",
     "worseExpectedStrokes": "This setup projects higher expected strokes with wider miss cost",
-    "worseOverall": "This shaft may not suit your swing as well",
-    "neutral": "The differences are minimal - either shaft should work well"
+    "worseOverall": "Both direction and distance may get worse",
+    "neutral": "The differences are minimal - either shaft should work well",
+    "tradeOff": "One area should improve and another may get worse. Try both before deciding.",
+    "withinNoise": "The expected change is within normal shot-to-shot variation."
   },
   "calibration": {
     "title": "Personal Calibration",
@@ -144,5 +147,80 @@
     "step2": "Select the shaft you want to try",
     "step3": "Enter your typical shot data",
     "step4": "Click 'Compare Shafts' to see the predicted changes"
+  },
+  "summary": {
+    "carry": "Carry change",
+    "to": "to",
+    "similar": "About the same",
+    "withinNoise": "Within measurement noise",
+    "spinVaries": "Goes up for some golfers and down for others",
+    "carryHelp": "Published shaft tests found carry differences of 0 to 10 yd, often too small to tell apart from shot-to-shot variation.",
+    "direction": "Left-right direction",
+    "right": "Right",
+    "left": "Left",
+    "noShift": "No change",
+    "helpsLeftMiss": "Helps if you usually miss left",
+    "helpsRightMiss": "Helps if you usually miss right",
+    "closer": "Closer to target line",
+    "farther": "Further from target line",
+    "directionHelpKnown": "Change in where the ball lands on average. This is the clearest effect of a shaft change and comes mostly from torque. In a 40-golfer study, a shaft with 6° more torque left the face about 1° more open and the ball about 5 yd further right.",
+    "directionHelpUnknown": "Change in where the ball lands on average. We do not know your usual shot shape, so this is not judged as better or worse. Enter face angle and club path on the club data tab to get a verdict.",
+    "spreadTitle": "Shot-to-shot spread",
+    "spreadText": "Your shots are assumed to spread about ±{{current}} {{unit}} (1 SD), the value Broadie 2008 measured for golfers who hit this far. In controlled studies, changing stiffness or torque did not change this spread, so the shaft's effect on it is set to zero."
+  },
+  "basis": {
+    "title": "Why these are ranges",
+    "text": "In controlled studies that changed shaft stiffness, torque or weight (12-40 golfers), average changes were small and often went opposite ways for different golfers. Each range combines the between-golfer differences measured in those studies with the uncertainty in the specs themselves, and shows where 8 in 10 golfers would fall.",
+    "reasons": {
+      "differentMakers": "The two shafts come from different makers, and flex letters are not standardised between makers. An R from one can be stiffer than an S from another.",
+      "lowDataConfidence": "One of the shafts has incomplete or unconfirmed specs.",
+      "largeSpecGap": "The difference between the shafts goes beyond what the studies tested (4 flex steps, 6° torque, 37 g), so the effects are extended at the same rate.",
+      "calibrated": "Your personal calibration values are applied.",
+      "missingSpecs": "Launch or spin labels are missing or come from different brands, so the label difference is treated as uncertain by one step.",
+      "stockUnverified": "It is not confirmed whether the stock shaft is the same as the retail shaft with the same name.",
+      "stockVersion": "The stock shaft is a made-for version. It can differ from the retail shaft with the same name, usually with higher torque.",
+      "torqueEstimated": "Torque is not published for one shaft, so it is estimated from the average of 883 shafts in the same weight class.",
+      "driverStudiesApplied": "All shaft stiffness and torque studies used drivers. Their results are applied unchanged to this club.",
+      "stockFlexSofter": "Japanese-market stock shafts measured on average one flex step softer than aftermarket shafts with the same label (17 pairs in the same heads). This is applied.",
+      "stockFlexFirmer": "PING Tour stock shafts measured about one flex step firmer than aftermarket shafts with the same label. This is applied.",
+      "stockFlexUnmeasured": "No stiffness measurements exist for US-market stock shafts, so the gap between label and real stiffness is treated as uncertain by one step."
+    }
+  },
+  "details": {
+    "title": "Model details",
+    "help": "Single-number model outputs. Use them to see the direction of change, not the exact amount."
+  },
+  "stock": {
+    "sourceStock": "My driver's stock shaft",
+    "sourceList": "Pick from shaft list",
+    "help": "Choose the driver you own; we use the shaft it shipped with.",
+    "market": "Market",
+    "markets": {
+      "KR": "Korea",
+      "JP": "Japan",
+      "US": "USA"
+    },
+    "loading": "Loading stock shafts...",
+    "loadFailed": "Could not load stock shafts. Pick from the shaft list instead.",
+    "brand": "Brand",
+    "model": "Model",
+    "head": "Head",
+    "allHeads": "All heads",
+    "shaft": "Stock shaft",
+    "flex": "Flex",
+    "choose": "Select",
+    "koreaCoverage": "Korea-spec data is available for {{brands}}. For other brands, choose Japan or USA spec.",
+    "weight": "Weight",
+    "torque": "Torque",
+    "launchSpin": "Launch / spin",
+    "kickPoint": "Kick point",
+    "notPublished": "Not published",
+    "source": "Spec source",
+    "types": {
+      "proprietary": "The brand's own shaft",
+      "made_for": "Made for this brand: a different build from the retail shaft with the same name",
+      "real_deal": "Same as the retail shaft",
+      "unknown": "Not confirmed whether this matches the retail shaft with the same name"
+    }
   }
 }

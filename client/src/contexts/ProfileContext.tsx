@@ -162,7 +162,10 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
       bestBag,
       hasQuizDraft: Object.keys(profile.quizDraft || {}).length > 0,
       saveQuizDraft: (draft: Partial<QuizAnswers>) => {
-        setProfile((prev) => ({ ...prev, quizDraft: draft }));
+        setProfile((prev) => {
+          if (prev.quizDraft === draft) return prev;
+          return { ...prev, quizDraft: draft };
+        });
       },
       clearQuizDraft: () => {
         setProfile((prev) => ({ ...prev, quizDraft: {} }));

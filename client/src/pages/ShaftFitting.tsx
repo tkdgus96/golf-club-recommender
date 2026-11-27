@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import type { Shaft, ShaftFilters } from "../types";
 import { getShafts, getShaftVendors, getShaftFlexOptions } from "../services/api";
 import DataTrustBadge from "../components/common/DataTrustBadge";
+import "../styles/non-home.css";
 
 const CATEGORY_KEYS: Record<number, string> = {
   2: "driverWood",
@@ -12,11 +13,13 @@ const CATEGORY_KEYS: Record<number, string> = {
   5: "putter",
 };
 
+const CHART_FONT = '"Pretendard Variable", Pretendard, -apple-system, sans-serif';
+
 const CATEGORY_COLORS: Record<number, string> = {
-  2: "#3498db",
-  3: "#2ecc71",
-  4: "#9b59b6",
-  5: "#e67e22",
+  2: "#0f4c35",
+  3: "#f2622e",
+  4: "#2f6fb0",
+  5: "#a8780f",
 };
 
 export default function ShaftFitting() {
@@ -32,6 +35,7 @@ export default function ShaftFitting() {
   const [filters, setFilters] = useState<ShaftFilters>({ limit: 500 });
   const [selectedShaft, setSelectedShaft] = useState<Shaft | null>(null);
   const [hoveredShaft, setHoveredShaft] = useState<Shaft | null>(null);
+  const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
   const [canvasSize, setCanvasSize] = useState({ width: 600, height: 500 });
 
   useEffect(() => {
@@ -56,8 +60,8 @@ export default function ShaftFitting() {
       if (containerRef.current) {
         const rect = containerRef.current.getBoundingClientRect();
         setCanvasSize({
-          width: Math.max(400, rect.width - 40),
-          height: Math.max(350, Math.min(500, rect.width * 0.6)),
+          width: Math.max(280, rect.width - 40),
+          height: Math.max(300, Math.min(500, rect.width * 0.6)),
         });
       }
     };
@@ -77,14 +81,15 @@ export default function ShaftFitting() {
     const chartWidth = canvasSize.width - padding * 2;
     const chartHeight = canvasSize.height - padding * 2;
 
+    ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
     ctx.clearRect(0, 0, canvasSize.width, canvasSize.height);
 
     // Draw background
-    ctx.fillStyle = "#f8f9fa";
+    ctx.fillStyle = "#ffffff";
     ctx.fillRect(padding, padding, chartWidth, chartHeight);
 
     // Draw grid
-    ctx.strokeStyle = "#e0e0e0";
+    ctx.strokeStyle = "#ecebe5";
     ctx.lineWidth = 1;
     for (let i = 0; i <= 10; i++) {
       const x = padding + (chartWidth * i) / 10;
@@ -100,8 +105,8 @@ export default function ShaftFitting() {
     }
 
     // Draw axes
-    ctx.strokeStyle = "#333";
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#14181a";
+    ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(padding, padding + chartHeight);
     ctx.lineTo(padding + chartWidth, padding + chartHeight);
@@ -112,8 +117,8 @@ export default function ShaftFitting() {
     ctx.stroke();
 
     // Axis labels
-    ctx.fillStyle = "#333";
-    ctx.font = "12px -apple-system, sans-serif";
+    ctx.fillStyle = "#14181a";
+    ctx.font = `600 12px ${CHART_FONT}`;
     ctx.textAlign = "center";
     ctx.fillText(t("chart.xAxis"), padding + chartWidth / 2, canvasSize.height - 10);
     ctx.save();
@@ -123,8 +128,8 @@ export default function ShaftFitting() {
     ctx.restore();
 
     // Scale labels
-    ctx.fillStyle = "#666";
-    ctx.font = "10px -apple-system, sans-serif";
+    ctx.fillStyle = "#5c6661";
+    ctx.font = `11px ${CHART_FONT}`;
     ctx.textAlign = "left";
     ctx.fillText(t("chart.soft"), padding, padding + chartHeight + 15);
     ctx.textAlign = "right";
@@ -143,15 +148,17 @@ export default function ShaftFitting() {
 
       ctx.beginPath();
       ctx.arc(x, y, isSelected || isHovered ? 8 : 5, 0, Math.PI * 2);
-      ctx.fillStyle = isSelected ? "#1a6b3c" : color;
+      ctx.globalAlpha = isSelected || isHovered ? 1 : 0.78;
+      ctx.fillStyle = color;
       ctx.fill();
+      ctx.globalAlpha = 1;
       if (isSelected || isHovered) {
-        ctx.strokeStyle = "#fff";
+        ctx.strokeStyle = "#14181a";
         ctx.lineWidth = 2;
         ctx.stroke();
       }
     });
-  }, [shafts, selectedShaft, hoveredShaft, canvasSize, t]);
+  }, [shafts, selectedShaft, hoveredShaft, canvasSize, pixelRatio, t]);
 
   const handleCanvasClick = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current;
@@ -265,7 +272,7 @@ export default function ShaftFitting() {
             >
               <option value="">{tc("labels.all")}</option>
               {Object.entries(CATEGORY_KEYS).map(([k, key]) => (
-                <option key={k} value={k}>{t(`categories.${key}`)}</option>
+                <option key={k} value={k}>{key === "putter" ? tc("clubTypes.putter") : t(`categories.${key}`)}</option>
               ))}
             </select>
           </div>
@@ -307,7 +314,7 @@ export default function ShaftFitting() {
                   className="legend-dot"
                   style={{ backgroundColor: CATEGORY_COLORS[parseInt(k)] }}
                 />
-                {t(`categories.${key}`)}
+                {key === "putter" ? tc("clubTypes.putter") : t(`categories.${key}`)}
               </div>
             ))}
           </div>
@@ -320,8 +327,9 @@ export default function ShaftFitting() {
             <>
               <canvas
                 ref={canvasRef}
-                width={canvasSize.width}
-                height={canvasSize.height}
+                width={canvasSize.width * pixelRatio}
+                height={canvasSize.height * pixelRatio}
+                style={{ width: canvasSize.width, height: canvasSize.height }}
                 onClick={handleCanvasClick}
                 onMouseMove={handleCanvasMove}
                 onMouseLeave={() => setHoveredShaft(null)}

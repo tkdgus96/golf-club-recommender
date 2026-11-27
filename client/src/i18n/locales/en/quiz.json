@@ -1,4 +1,3 @@
-
 {
   "title": "Find Your Perfect Clubs",
   "variant": {
@@ -89,7 +88,28 @@
     "perClub": "Per club, not total set",
     "min": "Minimum",
     "max": "Maximum",
-    "range": "${{min}} - ${{max}}"
+    "range": "${{min}} - ${{max}}",
+    "presets": {
+      "entry": "Starter Value",
+      "mid": "Mid-Range",
+      "premium": "Premium",
+      "noLimit": "No Limit"
+    },
+    "purchaseLinks": {
+      "title": "Buy now for {{tier}}",
+      "subtitle": "Direct retailer links for this budget tier.",
+      "disclaimer": "Pricing and stock change frequently by retailer.",
+      "labels": {
+        "callawayPreowned": "Callaway Pre-Owned",
+        "secondSwing": "2nd Swing Used Clubs",
+        "pgaTourSuperstore": "PGA TOUR Superstore",
+        "golfGalaxy": "Golf Galaxy",
+        "fairwayJockey": "Fairway Jockey",
+        "taylorMade": "TaylorMade",
+        "titleist": "Titleist",
+        "pxg": "PXG"
+      }
+    }
   },
   "step4": {
     "title": "How often do you play?",
@@ -139,5 +159,22 @@
       "feel": "Better Feel"
     }
   },
-  "submitting": "Finding your perfect clubs..."
+  "stepCurrentClub": {
+    "title": "What club are you currently using?",
+    "subtitle": "Enter your current model so we can compare against it.",
+    "label": "Current club",
+    "placeholder": "e.g., Titleist T200 7-iron or Qi10 Max Driver",
+    "hint": "We use this to avoid recommending your exact current model."
+  },
+  "stepBaseline": {
+    "title": "What are your current carry and dispersion?",
+    "subtitle": "Enter your typical numbers from your recent shots.",
+    "carryLabel": "Typical carry distance",
+    "carryHint": "Average carry for your target club ({{unit}})",
+    "dispersionLabel": "Typical left/right dispersion",
+    "dispersionHint": "Average left-right shot window ({{unit}})",
+    "assist": "These values directly calibrate your recommendation score."
+  },
+  "submitting": "Finding your perfect clubs...",
+  "quickModeNote": "Quick Fit mode: using your saved profile defaults for a sub-60-second fit."
 }

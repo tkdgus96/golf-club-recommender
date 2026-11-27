@@ -1,9 +1,9 @@
 {
-  "title": "杆身比较工具",
-  "subtitle": "比较杆身特性，预测更换杆身对击球的影响",
+  "title": "杆身对比",
+  "subtitle": "对比杆身特性，预测换杆身后击球会有什么变化",
   "currentShaft": "当前杆身",
   "targetShaft": "目标杆身",
-  "yourShotData": "您的击球数据",
+  "yourShotData": "你的击球数据",
   "selectShaft": "选择杆身...",
   "searchShafts": "搜索杆身...",
   "clear": "清除",
@@ -11,7 +11,7 @@
   "applications": {
     "driver": "一号木",
     "fairway_wood": "球道木",
-    "hybrid": "混合杆",
+    "hybrid": "铁木杆",
     "iron": "铁杆",
     "wedge": "挖起杆",
     "putter": "推杆"
@@ -19,56 +19,56 @@
   "modes": {
     "shotData": "击球数据",
     "clubData": "挥杆数据",
-    "shotDescription": "输入您的发射监测数据（球速、起飞角度、旋转）",
-    "clubDescription": "输入您的挥杆数据（杆头速度、杆面角度、挥杆路径）"
+    "shotDescription": "输入弹道监测仪数据（球速、出球角、倒旋量）",
+    "clubDescription": "输入挥杆数据（杆头速度、杆面角、挥杆路径）"
   },
   "inputs": {
     "ballSpeed": "球速",
-    "launchAngle": "起飞角度",
-    "spinRate": "旋转量",
-    "carry": "飞行距离",
+    "launchAngle": "出球角",
+    "spinRate": "倒旋量",
+    "carry": "落点距离",
     "clubSpeed": "杆头速度",
-    "clubFaceAngle": "杆面角度",
+    "clubFaceAngle": "杆面角",
     "clubPathAngle": "挥杆路径",
     "attackAngle": "攻击角",
     "backspin": "倒旋",
-    "closed": "闭合",
-    "open": "开放",
+    "closed": "关闭",
+    "open": "打开",
     "inToOut": "由内向外",
     "outToIn": "由外向内",
-    "down": "向下",
-    "up": "向上"
+    "down": "下击",
+    "up": "上击"
   },
   "buttons": {
-    "compare": "比较杆身",
+    "compare": "对比杆身",
     "reset": "重置"
   },
   "predictedChanges": "预测变化",
   "metrics": {
     "ballSpeed": "球速",
-    "launchAngle": "起飞角度",
-    "spinRate": "旋转量",
-    "carry": "飞行距离",
-    "clubFaceAngle": "杆面角度",
-    "clubPathAngle": "挥杆路径角",
-    "faceToPath": "杆面-路径",
+    "launchAngle": "出球角",
+    "spinRate": "倒旋量",
+    "carry": "落点距离",
+    "clubFaceAngle": "杆面角",
+    "clubPathAngle": "挥杆路径",
+    "faceToPath": "杆面相对路径",
     "offline": "左右偏差"
   },
   "offline": {
     "left": "左",
     "right": "右",
-    "center": "中"
+    "center": "居中"
   },
   "dispersion": {
-    "title": "偏差分解",
-    "startLine": "起始线影响",
-    "curvature": "曲率影响",
-    "band": "90% 偏差带"
+    "title": "左右偏差成因",
+    "startLine": "起始方向的影响",
+    "curvature": "弯曲的影响",
+    "band": "90% 偏差区间"
   },
   "uncertainty": {
-    "carryRange": "预测飞行距离范围",
-    "offlineWindow": "预测左右范围",
-    "modelConfidence": "模型置信度"
+    "carryRange": "预测落点距离范围",
+    "offlineWindow": "预测左右偏差范围",
+    "modelConfidence": "参数来源可信度"
   },
   "units": {
     "mph": "mph",
@@ -80,69 +80,147 @@
   "overallRating": "综合评分",
   "ratings": {
     "distance": "距离",
-    "accuracy": "准确性",
+    "accuracy": "精准度",
     "better": "更好",
     "worse": "更差",
-    "same": "相同"
+    "same": "持平"
   },
   "recommendations": {
-    "better": "推荐选择",
-    "neutral": "中性变化",
+    "better": "很合适",
+    "neutral": "差别不大",
     "worse": "不推荐"
   },
   "reasons": {
-    "moreDistance": "这根杆身可以提供更远的距离",
-    "moreAccuracy": "这根杆身可以提高准确性和稳定性",
-    "betterOverall": "这根杆身在距离和准确性方面都有改善",
-    "lessDistance": "使用这根杆身可能会损失距离",
-    "lessAccuracy": "这根杆身可能会降低准确性和稳定性",
-    "worseOverall": "这根杆身可能不太适合您的挥杆",
-    "neutral": "差异很小 - 两根杆身都应该可以使用",
-    "betterExpectedStrokes": "This setup projects lower expected strokes for the same target window",
-    "worseExpectedStrokes": "This setup projects higher expected strokes with wider miss cost"
+    "moreDistance": "换这支杆身预计能打得更远",
+    "moreAccuracy": "平均落点预计更靠近目标线",
+    "betterOverall": "方向和距离预计都会改善",
+    "lessDistance": "换这支杆身可能会损失距离",
+    "lessAccuracy": "平均落点可能更偏离目标线",
+    "worseOverall": "方向和距离可能都会变差",
+    "neutral": "差别很小，两支杆身都可以用",
+    "betterExpectedStrokes": "在相同目标范围内，这套配置的预期杆数更低",
+    "worseExpectedStrokes": "这套配置失误范围更大，预期杆数更高",
+    "tradeOff": "一方面可能变好，另一方面可能变差。建议实际试打后再决定。",
+    "withinNoise": "预计变化在每杆正常波动的范围内。"
   },
-  "trajectoryComparison": "弹道比较",
+  "trajectoryComparison": "弹道对比",
   "legend": {
     "current": "当前",
     "target": "目标"
   },
   "emptyState": {
-    "title": "比较杆身性能",
-    "description": "选择杆身并输入您的击球数据以查看预测变化",
-    "step1": "选择您当前的杆身",
-    "step2": "选择您想尝试的杆身",
-    "step3": "输入您的典型击球数据",
-    "step4": "点击比较杆身查看预测变化"
+    "title": "对比杆身表现",
+    "description": "选择杆身并输入击球数据，即可查看预测变化",
+    "step1": "选择当前使用的杆身",
+    "step2": "选择想尝试的杆身",
+    "step3": "输入平时的击球数据",
+    "step4": "点击“对比杆身”查看预测变化"
   },
   "fallback": {
-    "title": "3D preview unavailable",
-    "description": "Your browser/device blocked WebGL. The data and recommendation panel still use full calculations."
+    "title": "3D 预览不可用",
+    "description": "你的浏览器或设备屏蔽了 WebGL。数据和推荐结果仍按完整模型计算。"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe"
+    "ultra": "渲染画质：极致",
+    "balanced": "渲染画质：均衡",
+    "safe": "渲染画质：安全模式",
+    "loadingComparison": "正在加载 3D 对比..."
   },
-  "shaftApplication": "Shaft Category",
+  "shaftApplication": "杆身类别",
   "strokes": {
-    "current": "Expected Strokes (Current)",
-    "predicted": "Expected Strokes (Target)",
-    "delta": "Expected Strokes Gain"
+    "current": "预期杆数（当前）",
+    "predicted": "预期杆数（目标）",
+    "delta": "预期杆数改善"
   },
   "probability": {
-    "title": "Probability Bands",
-    "carry": "Carry (P10/P50/P90)",
-    "offline": "Offline (P10/P50/P90)"
+    "title": "概率区间",
+    "carry": "落点距离 (P10/P50/P90)",
+    "offline": "左右偏差 (P10/P50/P90)"
   },
   "calibration": {
-    "title": "Personal Calibration",
-    "subtitle": "Tune this model to your launch monitor tendencies.",
-    "ballSpeedBias": "Ball Speed Bias",
-    "launchAngleBias": "Launch Angle Bias",
-    "spinRateBias": "Spin Rate Bias",
-    "faceAngleBias": "Face Angle Bias",
-    "pathAngleBias": "Path Angle Bias",
-    "dispersionBias": "Dispersion Bias",
-    "reset": "Reset Calibration"
+    "title": "个人校准",
+    "subtitle": "按你的弹道监测仪数据倾向来调整模型。",
+    "ballSpeedBias": "球速修正",
+    "launchAngleBias": "出球角修正",
+    "spinRateBias": "倒旋量修正",
+    "faceAngleBias": "杆面角修正",
+    "pathAngleBias": "挥杆路径修正",
+    "dispersionBias": "左右偏差修正",
+    "reset": "重置校准"
+  },
+  "summary": {
+    "carry": "落点距离变化",
+    "to": "变为",
+    "similar": "基本相同",
+    "withinNoise": "在测量误差范围内",
+    "spinVaries": "有的球手会增加，有的会减少",
+    "carryHelp": "公开的杆身对比测试中，落点距离差为 0~10 码，往往难以和每杆之间的波动区分。",
+    "direction": "左右方向",
+    "right": "右",
+    "left": "左",
+    "noShift": "无变化",
+    "helpsLeftMiss": "常向左偏的球手更适合",
+    "helpsRightMiss": "常向右偏的球手更适合",
+    "closer": "更靠近目标线",
+    "farther": "更偏离目标线",
+    "directionHelpKnown": "球平均落点方向的变化。这是更换杆身后最明确的变化，主要来自扭矩差异。在40人的实验中，扭矩高6°的杆身让杆面多打开约1°，球落点向右约5码。",
+    "directionHelpUnknown": "球平均落点方向的变化。由于不知道你平时的球路，这里不判断好坏。在球杆数据页输入杆面角和挥杆路径后即可判断。",
+    "spreadTitle": "每杆的散布宽度",
+    "spreadText": "目前假设你的球左右散布约 ±{{current}}{{unit}}（标准差），取自 Broadie 2008 对相同距离球手的实测值。受控实验中改变硬度或扭矩不会改变这个宽度，因此杆身带来的变化设为0。"
+  },
+  "basis": {
+    "title": "为什么用范围显示",
+    "text": "在改变杆身硬度、扭矩或重量的受控实验（12~40名球手）中，平均变化都很小，而且常因人而异、方向相反。每个范围都结合了这些实验测得的球手间差异和参数本身的不确定性，表示10名球手中有8名会落入的宽度。",
+    "reasons": {
+      "differentMakers": "两支杆身来自不同厂商。硬度标识没有统一标准，一家的 R 可能比另一家的 S 更硬。",
+      "lowDataConfidence": "其中一支杆身的参数不完整或未经确认。",
+      "largeSpecGap": "两支杆身的差异超出了研究测试的范围（硬度4级、扭矩6°、重量37克），超出部分按相同比例外推计算。",
+      "calibrated": "已应用你输入的个人校准值。",
+      "missingSpecs": "缺少弹道或倒旋标识，或品牌不同无法直接比较，因此把标识差异的不确定性设为一个级别。",
+      "stockUnverified": "尚未确认原厂杆身是否与同名零售杆身相同。",
+      "stockVersion": "原厂杆身是品牌专供版本，可能与同名零售杆身不同，通常扭矩更高。",
+      "torqueEstimated": "未公开扭矩的杆身，按同重量段883支杆身的平均值估算。",
+      "driverStudiesApplied": "杆身硬度和扭矩的研究都使用一号木。此球杆直接沿用一号木的结果。",
+      "stockFlexSofter": "日本市场的原厂杆身实测平均比同硬度标识的零售杆身软一级（同一杆头17组）。已计入此差异。",
+      "stockFlexFirmer": "PING Tour 系列原厂杆身实测比同标识的零售杆身硬约一级。已计入此差异。",
+      "stockFlexUnmeasured": "美国市场的原厂杆身没有硬度实测数据，因此把标识与实际硬度的差异不确定性设为一个级别。"
+    }
+  },
+  "details": {
+    "title": "模型详细数值",
+    "help": "模型计算出的单一数值。请用来判断变化方向，而不是精确幅度。"
+  },
+  "stock": {
+    "sourceStock": "我的一号木原厂杆身",
+    "sourceList": "从杆身列表中选择",
+    "help": "选择你使用的一号木，我们会用它出厂时的杆身来比较。",
+    "market": "销售地区",
+    "markets": {
+      "KR": "韩国",
+      "JP": "日本",
+      "US": "美国"
+    },
+    "loading": "正在载入原厂杆身…",
+    "loadFailed": "无法载入原厂杆身，请从杆身列表中选择。",
+    "brand": "品牌",
+    "model": "型号",
+    "head": "杆头",
+    "allHeads": "全部杆头",
+    "shaft": "原厂杆身",
+    "flex": "硬度",
+    "choose": "选择",
+    "koreaCoverage": "有韩国规格数据的品牌：{{brands}}。其他品牌请选择日本或美国规格。",
+    "weight": "重量",
+    "torque": "扭矩",
+    "launchSpin": "弹道 / 倒旋",
+    "kickPoint": "弯曲点",
+    "notPublished": "未公开",
+    "source": "参数来源",
+    "types": {
+      "proprietary": "品牌自有杆身",
+      "made_for": "该品牌专供版本，与同名零售杆身结构不同。",
+      "real_deal": "与零售杆身相同",
+      "unknown": "尚未确认是否与同名零售杆身相同。"
+    }
   }
 }

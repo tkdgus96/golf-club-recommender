@@ -5,6 +5,8 @@ import type { GolfClub } from "../types";
 import type { ClubOffersResponse } from "../types";
 import { getClub, getClubOffers } from "../services/api";
 import DataTrustBadge from "../components/common/DataTrustBadge";
+import ClubImage from "../components/common/ClubImage";
+import "../styles/non-home.css";
 
 export default function ClubDetail() {
   const { id } = useParams<{ id: string }>();
@@ -60,6 +62,13 @@ export default function ClubDetail() {
               ${Number(club.price).toFixed(2)}
             </p>
           </div>
+          <ClubImage
+            src={club.imageUrl}
+            brand={club.brand}
+            name={club.name}
+            typeLabel={tc(`clubTypes.${club.clubType}`)}
+            className="club-photo-detail"
+          />
         </div>
 
         <div className="club-detail-body">

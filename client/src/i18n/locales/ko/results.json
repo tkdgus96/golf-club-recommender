@@ -1,21 +1,25 @@
 {
   "title": "추천 세트",
-  "subtitle": "퀴즈 결과를 바탕으로 각 클럽 종류별 최고의 추천입니다",
+  "subtitle": "답변을 바탕으로 클럽 종류별로 가장 잘 맞는 클럽을 골랐습니다",
   "totalCost": "세트 총 비용",
   "matchScore": "매칭 점수",
   "whyRecommended": "추천 이유",
-  "noRecommendation": "이 카테고리에 대한 추천이 없습니다",
+  "noRecommendation": "이 종류에는 추천할 클럽이 없습니다",
   "reasons": {
-    "skillMatch": "{{skillLevel}} 수준 골퍼에게 적합",
-    "closeSkillMatch": "실력 수준에 근접한 매치",
+    "skillMatch": "{{skillLevel}} 골퍼에게 적합",
+    "closeSkillMatch": "실력대와 거의 일치",
     "withinBudget": "예산 범위 내",
-    "underBudget": "예산보다 저렴 - 가성비 우수",
+    "underBudget": "예산보다 저렴, 가성비 우수",
     "slightlyOverBudget": "예산 약간 초과",
-    "greatSwingSpeedMatch": "스윙 스피드에 최적",
-    "compatibleSwingSpeed": "스윙 스피드에 호환",
+    "greatSwingSpeedMatch": "스윙 스피드에 딱 맞음",
+    "compatibleSwingSpeed": "스윙 스피드와 맞음",
     "excellentDistance": "우수한 비거리 ({{rating}}/10)",
     "excellentAccuracy": "우수한 정확도 ({{rating}}/10)",
-    "veryForgiving": "뛰어난 관용성 ({{rating}}/10)"
+    "veryForgiving": "뛰어난 관용성 ({{rating}}/10)",
+    "sameAsCurrentClub": "지금 쓰는 모델과 거의 같습니다",
+    "similarToCurrentClub": "지금 쓰는 클럽과 비슷한 모델입니다",
+    "baselineCarryGain": "현재보다 캐리 약 {{yards}} yd 증가 예상",
+    "baselineDispersionTighten": "현재보다 좌우 편차 약 {{yards}} yd 감소 예상"
   },
   "clubCategories": {
     "driver": "드라이버",
@@ -26,32 +30,137 @@
     "putter": "퍼터"
   },
   "confidence": {
-    "title": "Recommendation Confidence",
-    "breakdown": "Model {{model}}% • Data {{data}}% • Signal {{signal}}%",
+    "title": "추천 신뢰도",
+    "breakdown": "모델 {{model}}% • 데이터 {{data}}% • 신호 {{signal}}%",
     "levels": {
-      "high": "High",
-      "medium": "Medium",
-      "low": "Low"
+      "high": "높음",
+      "medium": "보통",
+      "low": "낮음"
     }
   },
   "source": {
-    "title": "Data Source",
-    "updated": "Updated: {{date}}",
-    "dataConfidence": "Data confidence: {{value}}%",
-    "link": "View Source"
+    "title": "데이터 출처",
+    "updated": "업데이트: {{date}}",
+    "dataConfidence": "데이터 신뢰도: {{value}}%",
+    "link": "출처 보기"
   },
   "actions": {
-    "saveBag": "Save Bag",
-    "downloadReport": "Download Fitter Report",
-    "copyLink": "Copy Share Link",
-    "saved": "Bag saved to My Fits.",
-    "downloaded": "Fitter report downloaded.",
-    "linkCopied": "Share link copied."
+    "saveBag": "구성 저장",
+    "downloadReport": "피팅 리포트 다운로드",
+    "copyLink": "공유 링크 복사",
+    "saved": "내 피팅에 구성을 저장했습니다.",
+    "downloaded": "피팅 리포트를 내려받았습니다.",
+    "linkCopied": "공유 링크를 복사했습니다."
   },
   "optimization": {
-    "title": "Optimized Setup",
-    "adjustments": "Loft {{loft}}°, Lie {{lie}}°, Length {{length}}in",
-    "shaft": "Shaft: {{flex}}, {{weight}}, {{torque}}, {{launch}} launch",
-    "ball": "Ball: {{profile}} / {{compression}} compression / {{spin}} spin"
+    "title": "최적 세팅",
+    "adjustments": "로프트 {{loft}}°, 라이각 {{lie}}°, 길이 {{length}}in",
+    "shaft": "샤프트: {{flex}}, {{weight}}, {{torque}}, 탄도 {{launch}}",
+    "ball": "볼: {{profile}} / 컴프레션 {{compression}} / 스핀 {{spin}}"
+  },
+  "quickFit": {
+    "title": "빠른 피팅 추천",
+    "subtitle": "간단한 조작으로 모델 예측 결과와 두 가지 세팅 안을 확인합니다.",
+    "empty": "아직 추천 데이터가 없습니다. 빠른 피팅을 시작해 세팅을 만들어 보세요.",
+    "quickFitCta": "빠른 피팅 (60초)",
+    "quickAgain": "빠른 피팅 다시 하기",
+    "controls": {
+      "intent": "우선순위",
+      "intentMix": "정확도 {{accuracy}}% / 비거리 {{distance}}%",
+      "accuracyFirst": "정확도 우선",
+      "distanceFirst": "비거리 우선",
+      "scenariosTitle": "상황 프리셋"
+    },
+    "scenarios": {
+      "calm": "무풍",
+      "crosswind": "옆바람",
+      "soft": "무른 페어웨이",
+      "firm": "단단한 페어웨이"
+    },
+    "plans": {
+      "safe": {
+        "title": "안정형 세팅",
+        "summary": "좌우 미스를 줄이는 정확도 중심 세팅입니다.",
+        "tradeoff": "좌우 편차를 줄이는 대신 최대 비거리를 조금 양보합니다.",
+        "avoid": "최대 캐리만 원한다면 맞지 않습니다."
+      },
+      "aggressive": {
+        "title": "공격형 세팅",
+        "summary": "최대 캐리를 노리는 비거리 중심 세팅입니다.",
+        "tradeoff": "임팩트가 일정하지 않으면 미스 폭이 커질 수 있습니다.",
+        "avoid": "지금도 좌우 미스 폭이 크다면 피하세요."
+      }
+    },
+    "badges": {
+      "recommended": "추천",
+      "locked": "고정"
+    },
+    "metrics": {
+      "carry": "캐리",
+      "dispersion": "좌우 편차",
+      "strokes": "타수 이득",
+      "confidence": "신뢰도"
+    },
+    "why": {
+      "intentSplit": "정확도 {{accuracy}}% / 비거리 {{distance}}% 비중이 이 세팅과 맞습니다.",
+      "carry": "{{scenario}} 조건에서 예상 캐리 {{carry}} {{unit}}",
+      "horizontalMiss": "좌우 미스 폭 {{trend}} ({{dispersion}} {{unit}}), 신뢰도 {{confidence}}%"
+    },
+    "labels": {
+      "tighter": "감소",
+      "wider": "증가"
+    },
+    "actions": {
+      "useSetup": "이 세팅 사용",
+      "lockSetup": "세팅 고정",
+      "unlockSetup": "세팅 고정 해제",
+      "compareCurrent": "현재 세팅과 비교",
+      "saveToMyFits": "내 피팅에 저장"
+    },
+    "actionMessages": {
+      "activeSetup": "{{plan}}을(를) 현재 세팅으로 적용했습니다.",
+      "locked": "이번 세션 동안 {{plan}}을(를) 고정했습니다.",
+      "unlocked": "{{plan}} 고정을 해제했습니다.",
+      "saved": "내 피팅에 저장했습니다."
+    },
+    "compare": {
+      "title": "현재 세팅 vs {{plan}}",
+      "current": "현재",
+      "selected": "선택",
+      "delta": "차이",
+      "deltaValue": "캐리 {{carry}} {{unit}}, 좌우 편차 {{dispersion}} {{unit}}",
+      "notAvailable": "데이터 없음"
+    },
+    "notes": {
+      "tradeoff": "감수할 점",
+      "avoidIf": "이런 경우 비추천",
+      "shaftTarget": "권장 샤프트",
+      "topClubs": "추천 클럽"
+    },
+    "bundleUnavailable": "지금은 세트 구매 가격을 불러올 수 없습니다."
+  },
+  "copilot": {
+    "title": "Fit AI에게 물어보기",
+    "subtitle": "예산, 좌우 편차, 감수할 점, 신뢰도를 현재 세팅에 맞춰 답해 드립니다.",
+    "placeholder": "예산, 좌우 편차, 신뢰도, 감수할 점을 물어보세요...",
+    "send": "보내기",
+    "thinking": "세팅을 분석하는 중...",
+    "error": "Fit AI를 일시적으로 사용할 수 없습니다. 다시 시도해 주세요.",
+    "missingContext": "Fit AI를 사용하려면 먼저 추천 결과를 불러와 주세요.",
+    "empty": "질문을 입력하면 현재 세팅에 맞춰 답해 드립니다.",
+    "mode": {
+      "llm": "실시간 AI",
+      "fallback": "안내형 AI"
+    },
+    "chips": {
+      "why": "왜 이 세팅인가요?",
+      "budget": "예산 확인",
+      "dispersion": "좌우 미스가 어떻게 바뀌나요?",
+      "compare": "다른 세팅과 비교"
+    },
+    "history": {
+      "assistant": "Fit AI",
+      "you": "나"
+    }
   }
 }

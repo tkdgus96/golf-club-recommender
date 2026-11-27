@@ -1,22 +1,22 @@
 {
-  "title": "Catálogo de Palos de Golf",
-  "subtitle": "Explora nuestra colección completa de palos de las mejores marcas",
+  "title": "Catálogo de palos de golf",
+  "subtitle": "Explora nuestra amplia selección de palos de las mejores marcas",
   "filters": {
     "title": "Filtros",
-    "type": "Tipo de Palo",
+    "type": "Tipo de palo",
     "brand": "Marca",
-    "skillLevel": "Nivel de Habilidad",
-    "priceRange": "Rango de Precio",
+    "skillLevel": "Nivel de juego",
+    "priceRange": "Rango de precio",
     "search": "Buscar palos...",
     "all": "Todos",
-    "clearAll": "Limpiar Filtros",
-    "minPrice": "Precio Mín.",
-    "maxPrice": "Precio Máx."
+    "clearAll": "Borrar todos los filtros",
+    "minPrice": "Precio mín.",
+    "maxPrice": "Precio máx."
   },
   "results": {
-    "showing": "Mostrando {{count}} palos",
-    "noResults": "No hay palos que coincidan con los filtros",
-    "noResultsHint": "Intenta ajustar los filtros o términos de búsqueda"
+    "showing": "{{count}} palos",
+    "noResults": "Ningún palo coincide con tus filtros",
+    "noResultsHint": "Prueba a cambiar los filtros o la búsqueda"
   },
   "pagination": {
     "page": "Página {{current}} de {{total}}",
@@ -25,6 +25,6 @@
   },
   "card": {
     "from": "Desde",
-    "viewDetails": "Ver Detalles"
+    "viewDetails": "Ver detalles"
   }
 }

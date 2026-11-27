@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import type { Shaft } from "../types";
 import { getShaft } from "../services/api";
 import DataTrustBadge from "../components/common/DataTrustBadge";
+import "../styles/non-home.css";
 
 const CATEGORY_KEYS: Record<number, string> = {
   2: "driverWood",

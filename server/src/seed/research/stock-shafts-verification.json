@@ -1,0 +1,759 @@
+[
+ {
+  "id": "stock-dunlop-xxio-x-eks-2024-kr-miyazaki-ax-3-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "stock availability"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Miyazaki is Dunlop's in-house shaft brand and AX-3 appears only as an XXIO X option; proprietary is reasonable.",
+  "confidenceFair": true,
+  "comment": "Spec image on the official KR page: MIYAZAKI AX-3 R = MID, 42 g, 5.7. Caveat: the same image marks R (both lofts) as special order (no dot = 특별주문); only S and SR are regular order. The page does not say special order costs extra, but R is not an off-the-rack stock flex in Korea."
+ },
+ {
+  "id": "stock-callaway-paradym-ai-smoke-2024-kr-jp-tensei-50-for-callaway-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "heads",
+   "market"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on the 'for Callaway' name suffix; the note admits no construction difference was found.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/137 (MAX D) and items/144 (MAX) list TENSEI 50 for Callaway R 52.5 g / 5.3 / 中調子. KR side: danawa pcode=32066987 (Ai Smoke MAX 정품) shows identical weight/torque per flex but no shaft name, so the KR half of 'KR+JP' rests on a numbers match; the row note admits this. Catalog gives release date 2023-02-24 for MAX D, which looks like a catalog error (Ai Smoke is a 2024 model)."
+ },
+ {
+  "id": "stock-dunlop-xxio-12-2022-kr-mp1200k-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "XXIO-branded MP1200K shaft named for this model; proprietary is reasonable.",
+  "confidenceFair": true,
+  "comment": "Spec image on the official KR page: MP1200K R = 39 g, 6.6, MID. The note's side claim about the Japan MP1200 (41/39/36 g) was not checked."
+ },
+ {
+  "id": "stock-yamaha-rmx-vd-2024-kr-speeder-nx-black-50-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is the honest label; no identity statement found.",
+  "confidenceFair": true,
+  "comment": "Spec image on yamahagolf.co.kr q/171 (VD/R): SPEEDER NX BLACK 50 S = 57 g, 4.8, 'middle low', club 306 g."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-kr-diamana-blue-tm50-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on the TM50 suffix; the note admits no construction difference was found.",
+  "confidenceFair": false,
+  "comment": "danawa pcode=74005301 lists S 50 g / 4.2 (no shaft name, no kick point). The shaft name and kickPoint 'MID' come only from a search excerpt of taylormadegolf.co.kr, which I also could not open (redirect loop; no Wayback capture). Japanese sources (golfdigest-minna, kakaku) confirm Diamana BLUE TM50 is the Qi35 stock shaft in Japan, which supports the name, but kickPoint is unverifiable. 'medium' overstates the name/kick-point evidence."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-kr-diamana-black-tm60-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on the OEM suffix. The note is copied from the TM50 rows and wrongly says 'TM50 suffix' for this TM60 shaft.",
+  "confidenceFair": false,
+  "comment": "danawa pcode=74005301 lists S as '50 g or 60 g' and '4.2 or 3.1' without pairing; reading order gives 60 g / 3.1, and a JDM retailer excerpt also lists TM60 S torque 3.1. Shaft name and kickPoint 'HIGH' come only from a search excerpt of the blocked TaylorMade Korea page; the research notes admit the kick-point column alignment was ambiguous. kickPoint is unverifiable."
+ },
+ {
+  "id": "stock-srixon-zx-mk-ii-2023-kr-tour-ad-cq-6-6sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "flex",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "stock availability"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is the honest label.",
+  "confidenceFair": true,
+  "comment": "Spec image on the KR used-club listing: TOUR AD CQ 6 6SR raw 62 / cut 58.5 g, 3.4, LOW-MID; 6SR is regular order in 9.5 and 10.5. The page is a ZX5 Mk II page; ZX7 Mk II as a second head was not confirmed (no KR ZX7 Mk II page found)."
+ },
+ {
+  "id": "stock-callaway-paradym-2023-kr-sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' because no shaft name; correct.",
+  "confidenceFair": true,
+  "comment": "danawa pcode=18919619: SR 50 g / 4.7, D3.5, no shaft name or kick point."
+ },
+ {
+  "id": "stock-dunlop-xxio-13-2024-kr-mp-1300kl-a",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "stock availability"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "XXIO-branded MP1300KL; proprietary is reasonable.",
+  "confidenceFair": true,
+  "comment": "Spec image on the official KR page: MP1300KL A = MID, 36 g, 6.9; A is regular order at 10.5 and 12.5."
+ },
+ {
+  "id": "stock-bridgestone-bx-2025-2025-kr-jp-diamana-bs50ii-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "market"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on the BS suffix; the note admits it.",
+  "confidenceFair": true,
+  "comment": "bsgolf.co.kr (EUC-KR HTML table, 'BX2 드라이버'): Diamana BS50 II R 51 g, torque 5.4 (single value), 미들킥. Japan: nikigolf 155252 'BX2HT ドライバー Diamana BS50II' 55/53/51 g, 5.4, 中調子, 299 g R. Note: in Korea R is custom-only at 9.5 (※) and standard at 10.5; the research note's '9.5 is custom order only' is slightly off (only 9.5 R is)."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-kr-diamana-blue-tm50-sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on the TM50 suffix; the note admits no construction difference was found.",
+  "confidenceFair": false,
+  "comment": "danawa pcode=74005301 lists SR 47 g / 4.5 (no shaft name, no kick point). The shaft name and kickPoint 'MID' come only from a search excerpt of taylormadegolf.co.kr, which I also could not open (redirect loop; no Wayback capture). Japanese sources (golfdigest-minna, kakaku) confirm Diamana BLUE TM50 is the Qi35 stock shaft in Japan, which supports the name, but kickPoint is unverifiable. 'medium' overstates the name/kick-point evidence."
+ },
+ {
+  "id": "stock-srixon-zxi-2025-kr-24-ventus-blue-6s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "heads",
+   "stock availability"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is cautious. Evidence actually leans real_deal: the KR image shows the VeloCore+ logo, and raw weights/torques (5R 58.5/3.7, 5S 58.5/3.5, 6S 65.5/3.3, 6X 66/3.1) equal the retail 'VENTUS BLUE w/ VELOCORE+' rows in TaylorMade's 2025 booklet.",
+  "confidenceFair": true,
+  "comment": "Spec images on KR ZXi (8489), ZXi MAX (8658) and ZXi TR (8659) pages all show 24 VENTUS BLUE 6S cut 61.5 g, 3.3, MID; 6S is regular order (●), 6X/5R special order."
+ },
+ {
+  "id": "stock-ping-g440-k-2026-us-mitsubishi-tensei-1k-black-65-x-stiff",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "The note says Mitsubishi marks the non-Pro TENSEI 1K Black as an OEM-exclusive line. The Sept-2025 Wayback capture of that page shows only a Titleist 'AS FEATURED IN' logo and a $450 sale price, no 'exclusive' wording; the live page returned 429. So 'distinct from 1K Pro Black' is supported by the separate product and different specs, but 'OEM-only construction' is not shown. Also inconsistent with rows 15 (same non-Pro 1K family in Titleist labelled real_deal).",
+  "confidenceFair": true,
+  "comment": "ping.com G440 K: Tensei 1K Black 65 X-Stiff 67.0 g, Low Mid. Torque 3.5 and kick HIGH from Mitsubishi's 1K Black 65 X row (68 g raw, 3.5, HIGH) on https://web.archive.org/web/20250928201238/https://mitsubishigolf.com/products/tensei-1k-black. PING page has no upcharge wording either way."
+ },
+ {
+  "id": "stock-taylormade-qi10-2024-us-diamana-t-60-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "TM booklet 2/2/24: DIAMANA T+ 60 S 68 / 4.6 / Mid / Mid-Low / $-. Launch reprints (Golf Wire, Worldwide Golf Shops) list Diamana T+ 60 for both Qi10 and Qi10 Max."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-us-vanquish-4-a",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on a spec mismatch (note admits). The mismatch is real: Mitsubishi retail sheet Vanquish 4 R2 47 g / 5.4 vs TaylorMade 43.5 g / 6.8. A 1.4 deg torque gap cannot come from trimming, so 'not identical to retail' is likely, but no source describes the construction.",
+  "confidenceFair": true,
+  "comment": "TM booklet 2/25/25: VANQUISH 4 R2-A 43.5 g / 6.8 / High / Mid / $-. Press release: Qi35 Max Lite ships Vanquish 4 (R, R2/A)."
+ },
+ {
+  "id": "stock-titleist-gt-2024-us-tensei-1k-blue-55-a",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "flex mapping"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests on Titleist marketing copy ('authentic high-performance options') plus a Project X VP comment that is about the Titan Black in GTS, not this shaft. No shaft-maker statement for this model. The note admits both limits. Extra problem: Mitsubishi runs a separate non-Pro 'TENSEI 1K Blue' page showing only the Titleist partner logo and $0.00 price (https://web.archive.org/web/20250918032804/https://mitsubishigolf.com/products/tensei-1k-blue), distinct from retail TENSEI 1K Pro Blue. The dataset's own row 12 treats the sibling non-Pro 1K Black as an OEM line, so real_deal here contradicts it.",
+  "confidenceFair": true,
+  "comment": "Titleist GT2 (archived): Tensei 1K Blue 55 R2 55 g / 5.3 / Mid, 'Featured'. R2->A is the researcher's mapping. Mitsubishi's non-Pro 1K Blue 55 R2 row is identical (55 g, 5.3, MID)."
+ },
+ {
+  "id": "stock-titleist-gt-2024-us-hzrdus-black-5g-60-tx",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests on Titleist marketing copy ('authentic high-performance options') plus a Project X VP comment that is about the Titan Black in GTS, not this shaft. No shaft-maker statement for this model. The note admits both limits. Spec match with True Temper's retail HZRDUS Gen 5 Black table (60 TX 67 g / 2.7 per search results) adds some support.",
+  "confidenceFair": true,
+  "comment": "Titleist GT2 (archived): HZRDUS Black 5G 60 TX 67 g / 2.7 / Low-Mid, 'Featured'."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-us-airspeeder-50-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "TM booklet 2/25/25: FUJI AIRSPEEDER 50 S 53 / 4.4 / Mid / Mid / $-. Press release: Qi35 Max ships 2025 AirSpeeder."
+ },
+ {
+  "id": "stock-callaway-quantum-2026-us-ventus-black-70-stiff",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "flex",
+   "weight class",
+   "launch"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Independent Golf Reviews (Ryan Heiman, updated 2026-10-05) says 'The stock Fujikura Ventus Black shaft isn't a Velocore shaft'. Reviewer statement, not OEM, but it names a construction difference.",
+  "confidenceFair": true,
+  "comment": "Callaway Quantum TD (archived 2026-07-22): VENTUS BLACK, flex S/XS, weight class 60/70, launch Low-Mid; configurator name 'Fujikura Ventus Black/Charcoal'."
+ },
+ {
+  "id": "stock-taylormade-qi4d-2026-us-reax-50-mr-mid-rotation-blue-x",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "TaylorMade-only REAX line; booklet credits Mitsubishi Chemical materials/production.",
+  "confidenceFair": true,
+  "comment": "TM booklet 07/31/26: REAX 50 MR X 56 g / 4.4 / $-. mygolfway: Qi4D 'REAX MR 50 Blue (X, S, R)', Qi4D Max 'REAX MR 50 (X, S, R, A)'."
+ },
+ {
+  "id": "stock-titleist-gts-2026-us-tensei-1k-blue-rip-75-tx",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Titleist GTS2 (archived): Tensei 1K Blue RIP 75 TX 79 g / 3.1 / Mid; copy says 'mid launch and mid spin'."
+ },
+ {
+  "id": "stock-titleist-gt-2024-us-hzrdus-black-5g-70-x",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests on Titleist marketing copy ('authentic high-performance options') plus a Project X VP comment that is about the Titan Black in GTS, not this shaft. No shaft-maker statement for this model. The note admits both limits. Spec match with True Temper's retail HZRDUS Gen 5 Black table (60 TX 67 g / 2.7 per search results) adds some support.",
+  "confidenceFair": true,
+  "comment": "Titleist GT2 (archived): HZRDUS Black 5G 70 6.5 (X) 74 g / 2.9 / Low-Mid, 'Featured'."
+ },
+ {
+  "id": "stock-taylormade-qi35-2025-us-2025-ventus-blue-5-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "TaylorMade's own booklet lists '25 VENTUS BLUE' ($0) as a separate item from 'VENTUS BLUE w/ VELOCORE+' ($350) with different specs, so 'not the retail shaft' is documented by the OEM.",
+  "confidenceFair": true,
+  "comment": "TM booklet 2/25/25: 25 VENTUS BLUE S 56 / 3.4 / Mid / Mid / $-. Booklet name has no '5'; press release calls it 2025 Fujikura Ventus Blue (5S, 5R, 5A)."
+ },
+ {
+  "id": "stock-titleist-gts-2026-us-tensei-1k-red-rip-65-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Titleist GTS2 (archived): Tensei 1K Red RIP 65 S 64 g / 4.1 / Mid-High."
+ },
+ {
+  "id": "stock-taylormade-qi4d-2026-us-reax-40-mr-mid-rotation-l",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "heads",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Same as row 19.",
+  "confidenceFair": true,
+  "comment": "TM booklet 07/31/26: REAX 40 MR L 42 g / 6.9 / $-. mygolfway: Qi4D Max Lite 'REAX MR 40 (R, A, L)'. Women's head mapping not checked."
+ },
+ {
+  "id": "stock-ping-g440-k-2026-us-project-x-denali-red-60-6-5",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Name match plus a forum search snippet; the note admits identity is inferred.",
+  "confidenceFair": true,
+  "comment": "ping.com G440 K: Denali Red 60 6.5 58.0 g, Mid. Torque 3.8 matches retail tables for Denali Red 60 6.5 (62 g raw) per Fairway Jockey / Grips4less search results; truetemper.com returned 429 and has no Wayback capture."
+ },
+ {
+  "id": "stock-mizuno-st-g-2024-us-ascent-ultralite-40-a",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Mizuno ST-G page (Nov-2024 Wayback): Aldila Ascent Ultralite 40 R2 44 g High (R2 mapped to A), no 'Up Charge Shaft' label. Caveat: Mizuno shows the same custom menu on every ST page and names no single stock shaft, so 'stock' here means 'no-upcharge menu option', as the research notes say."
+ },
+ {
+  "id": "stock-mizuno-st-g-2024-us-ascent-ultralite-40-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Mizuno ST-G page (Nov-2024 Wayback): Aldila Ascent Ultralite 40 R 47 g High, no 'Up Charge Shaft' label. Caveat: Mizuno shows the same custom menu on every ST page and names no single stock shaft, so 'stock' here means 'no-upcharge menu option', as the research notes say."
+ },
+ {
+  "id": "stock-mizuno-st-max-230-2024-us-helium-nanocore-40-l",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Mizuno ST-MAX 230 page (Nov-2024 Wayback): UST HeLIUM NanoCore 40 'F1 - Ladies' 43 g High, no 'Up Charge Shaft' label. Caveat: Mizuno shows the same custom menu on every ST page and names no single stock shaft, so 'stock' here means 'no-upcharge menu option', as the research notes say."
+ },
+ {
+  "id": "stock-cobra-darkspeed-2024-us-lin-q-m40x-red-5-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Cobra Darkspeed Max (Wayback 2025-04-28) shaft table: UST LIN-Q M40X Red 5 S 58 g, MID-LOW kick, MID-HIGH launch, MID spin, 5.7. Club table on the same page says 'Red 6'; the research notes flag this."
+ },
+ {
+  "id": "stock-mizuno-st-max-230-2024-us-hzrdus-smoke-rdx-green-pvd-70-x",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Mizuno ST-MAX 230 page (Nov-2024 Wayback): HZRDUS Smoke RDX Green PVD 70 6.5 72 g Low, no 'Up Charge Shaft' label. Caveat: Mizuno shows the same custom menu on every ST page and names no single stock shaft, so 'stock' here means 'no-upcharge menu option', as the research notes say."
+ },
+ {
+  "id": "stock-mizuno-st-230-2023-us-hzrdus-smoke-rdx-blue-70-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "Mizuno ST-Z 230 page (Nov-2024 Wayback): HZRDUS Smoke RDX Blue 70 6 75 g Low, no 'Up Charge Shaft' label. Caveat: Mizuno shows the same custom menu on every ST page and names no single stock shaft, so 'stock' here means 'no-upcharge menu option', as the research notes say."
+ },
+ {
+  "id": "stock-cobra-optm-2026-us-mca-kai-li-dark-waves-red-50-s",
+  "verdict": "minor_error",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "spin",
+   "heads/flex availability"
+  ],
+  "discrepancies": [
+   {
+    "field": "heads",
+    "claimed": "OPTM Max-K and Max-D, S flex",
+    "found": "Max-K configuration lists Dark Waves Red 50 only in R and A ('R, A - MCA Kai'li Dark Waves Red 50'); S appears only in the shaft spec table. Page notes some head/shaft/flex combos are custom only. Max-D page not reachable (429, no Wayback).",
+    "sourceUrl": "https://web.archive.org/web/20260124055310/https://www.cobragolf.com/products/optm-max-k-driver"
+   }
+  ],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests only on a spec match (note admits). Confirmed: Mitsubishi retail sheet DW Red 50 A/R/S = 52/54/56 g; Cobra = 51.5/53.5/55.5 g.",
+  "confidenceFair": false,
+  "comment": "Values match Cobra's shaft table (S 55.5 g, Mid-High, Mid-High). But S is not an off-the-rack configuration on Max-K, and the Max-D mapping rests on a search excerpt, so 'high' is too strong for the head/flex claim."
+ },
+ {
+  "id": "stock-titleist-gt-2025-us-air-speeder-next-gen-35-women-l",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "flex mapping"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Rests on Titleist marketing copy ('authentic high-performance options') plus a Project X VP comment that is about the Titan Black in GTS, not this shaft. No shaft-maker statement for this model. The note admits both limits. Titleist also says 'Its tip stiffness and torque have been optimized ... the perfect shaft to pair with GT1 Driver', which points the other way; the note quotes this.",
+  "confidenceFair": true,
+  "comment": "Titleist GT1 (archived): Air Speeder Next Gen 35 (Women) R3 46 g / 8.0 / High."
+ },
+ {
+  "id": "stock-cobra-optm-2026-us-mca-kai-li-dark-waves-blue-60-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "launch",
+   "spin",
+   "heads"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Spec match only (note admits). Mitsubishi retail DW Blue 60 R/S/X 64/66/68 g; Cobra 64.5/66.5/68.5 g.",
+  "confidenceFair": true,
+  "comment": "Cobra OPTM X (Wayback 2026-01-30): Dark Waves Blue 60 S 66.5 g, Mid, Mid; S is a listed config on X and Max-K. OPTM LS not checked."
+ },
+ {
+  "id": "stock-yamaha-inpres-drivestar-2023-kr-jp-speeder-nx-for-yamaha-m423d-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "shaftModel",
+   "market"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Name suffix only; note admits.",
+  "confidenceFair": true,
+  "comment": "KR spec image (yamahagolf.co.kr q/153): R/SR/S 45.5/51.5/58 g, torque 7/5.9/5.5, 中, D5. Japan catalog.egolf.jp items/525: SPEEDER NX for Yamaha M423d, same weights, 中調子, torque blank. KR table does not name the shaft; the name comes from the JP catalog, as the notes say."
+ },
+ {
+  "id": "stock-callaway-paradym-ai-smoke-2024-us-mca-tensei-av-series-blue-65-stiff",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weight class",
+   "launch",
+   "spin",
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Callaway logo does appear under 'AS FEATURED IN' on Mitsubishi's AV Series Blue page (Wayback 2025-08-10), with Titleist, TourEdge and Cleveland. That shows OEM use, not identity; note admits no build documentation.",
+  "confidenceFair": true,
+  "comment": "Callaway Ai Smoke MAX (Wayback 2025-05-25): AV Series Blue 65 Stiff, weight class 60, Mid/Mid, price 0. Weight 68 g, torque 3.9, MID from Mitsubishi's retail 65 S row (same capture)."
+ },
+ {
+  "id": "stock-srixon-zxi-2025-us-ventus-tr-blue-6-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "launch",
+   "spin"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Plugged In Golf (Matt Saternus): 'it's not the aftermarket version' and in a 2025-02-06 reply 'No, the stock versions of Ventus do not have VeloCore.' Plus large torque gap vs retail.",
+  "confidenceFair": true,
+  "comment": "us.dunlopsports.com ZXi: Ventus TR Blue 6 R 62.5 g / 5.0 / Mid / Mid."
+ },
+ {
+  "id": "stock-cobra-optm-2026-jp-speeder-nx-for-cobra-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "flex",
+   "heads"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Name suffix only; note admits.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/1820 (OPTM X, 2026-01-17): SPEEDER NX for cobra R/SR/S, weight/torque/kick blank."
+ },
+ {
+  "id": "stock-callaway-paradym-ai-smoke-2024-us-project-x-denali-black-70-x-stiff",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "heads",
+   "flex",
+   "weightG",
+   "torqueDeg"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Forum search snippet only; note admits it.",
+  "confidenceFair": true,
+  "comment": "2nd Swing: Ai Smoke TD stock 'Project X Denali Black ... (70g - Stiff, X-Stiff, Swingweight D5)'. Retail Denali Black 70 6.5 = 76 g / 3.2 per Grips4less / Golf Club Trader search results (truetemper.com 429). X-Stiff = 6.5 is the researcher's mapping."
+ },
+ {
+  "id": "stock-yamaha-rmx-vd-2024-jp-tensei-tr-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Verified on the KR VD/M page image (yamahagolf.co.kr q/172): '미츠비시케미컬과 야마하가 RMX VD 시리즈 전용으로서 공동개발했습니다' above TENSEI TR. The row's own note only points to other rows, so it is not self-contained.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/552 (VD/X): TENSEI TR S 53.5 g / 4.9 / 中調子."
+ },
+ {
+  "id": "stock-callaway-elyte-2025-us-project-x-denali-charcoal-60-stiff",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "flex",
+   "weight class",
+   "launch"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Based on the absence of a retail 'Denali Charcoal' product and an unverified retailer remark; couldn't confirm the truetemper.com range (429). Callaway-only name supports 'not a retail model' but not what differs.",
+  "confidenceFair": true,
+  "comment": "Callaway Elyte (Wayback 2026-07-22): Project X Denali Charcoal 60 Stiff, weight class 60, Mid, D3, manufacturer True Temper. Elyte X page not checked."
+ },
+ {
+  "id": "stock-yamaha-rmx-dd-2026-jp-tensei-gr-50-sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "heads"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Fetched the cited press release (zaikei.co.jp/releases/3104526): '三菱ケミカル株式会社とヤマハが『RMX DD』専用に共同開発した ... TENSEI GR 50'. The note says it was only a search summary; it is now verified.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/1683 (DD-1): TENSEI GR 50 SR 51.5 g / 5.6 / 中調子. Golf Digest Japan confirms GR50 S/SR/R on DD-2."
+ },
+ {
+  "id": "stock-dunlop-xxio-14-2026-jp-mp1400-sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "shaftModel",
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "XXIO-branded MP1400.",
+  "confidenceFair": true,
+  "comment": "nikigolf 156674: 'ゼクシオ MP1400 ... 重量：41/39/36g、トルク：6.8°、キックポイント：先中調子 (S/SR/R)'."
+ },
+ {
+  "id": "stock-yamaha-rmx-vd-2024-jp-tensei-tr-sr",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Verified on the KR VD/M page image (yamahagolf.co.kr q/172): '미츠비시케미컬과 야마하가 RMX VD 시리즈 전용으로서 공동개발했습니다' above TENSEI TR. The row's own note only points to other rows, so it is not self-contained.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/552 (VD/X): TENSEI TR SR 52.0 g / 5.0 / 中調子."
+ },
+ {
+  "id": "stock-ping-g430-2023-jp-fujikura-speeder-nx-45",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "'unknown' is honest.",
+  "confidenceFair": true,
+  "comment": "clubping.jp G430 HL: SPEEDER NX 45 45 g / 5.1 / 先中, no flex label; only NX 35/45 allowed on HL heads."
+ },
+ {
+  "id": "stock-ping-g440-2025-jp-ping-tour-2-0-chrome-65-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Page heading reads '豊富なPING純正(標準)シャフト' and '4種類のPINGオリジナルシャフト'.",
+  "confidenceFair": true,
+  "comment": "clubping.jp G440 MAX: PING TOUR 2.0 CHROME 65 R 55 g / 4.4 / 中. The 純正(標準) heading also supports no-upcharge status."
+ },
+ {
+  "id": "stock-yamaha-inpres-drivestar-2025-jp-speeder-nx-for-yamaha-tm-425d-r",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Name suffix only; note admits.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/1033: SPEEDER NX for Yamaha TM-425D R 45 g / 7.4 / 先中調子 (10.5 and 11.5)."
+ },
+ {
+  "id": "stock-titleist-tsr-2023-jp-tsp-310-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "upcharge"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "supported",
+  "stockTypeComment": "Listed under 当社オリジナル in the guide.",
+  "confidenceFair": true,
+  "comment": "Titleist Japan custom guide 2024.5.2: TSP 310 S 5.5 / 59.0 g / 中 (Tour S 5.4 / 61.0); driver price ¥88,000 tier with TSP 111/310."
+ },
+ {
+  "id": "stock-srixon-zxi-2025-jp-ventus-zxi6-s",
+  "verdict": "confirmed",
+  "fieldsChecked": [
+   "weightG",
+   "torqueDeg",
+   "kickPoint",
+   "heads",
+   "stock availability"
+  ],
+  "discrepancies": [],
+  "stockTypeVerdict": "weak",
+  "stockTypeComment": "Model-specific name only; note admits.",
+  "confidenceFair": true,
+  "comment": "catalog.egolf.jp items/1104 (ZXi LS): VENTUS ZXi6 marked standard, S 59 g / 4.3 / 中手元調子. items/1102 (ZXi TR): same shaft standard, torque 4.3, weight blank."
+ }
+]

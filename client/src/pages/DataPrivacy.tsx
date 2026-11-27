@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import "../styles/non-home.css";
 
 function downloadJson(fileName: string, payload: unknown) {
   const blob = new Blob([JSON.stringify(payload, null, 2)], {
@@ -13,6 +15,7 @@ function downloadJson(fileName: string, payload: unknown) {
 }
 
 export default function DataPrivacy() {
+  const { t } = useTranslation("common");
   const [message, setMessage] = useState("");
 
   const exportData = () => {
@@ -29,7 +32,7 @@ export default function DataPrivacy() {
       `golffit-data-export-${new Date().toISOString().slice(0, 10)}.json`,
       payload
     );
-    setMessage("Data export downloaded.");
+    setMessage(t("privacy.messages.exported"));
   };
 
   const deleteAllData = () => {
@@ -43,38 +46,29 @@ export default function DataPrivacy() {
     }
 
     keys.forEach((key) => window.localStorage.removeItem(key));
-    setMessage("All local product data deleted. Refresh to start clean.");
+    setMessage(t("privacy.messages.deleted"));
   };
 
   return (
     <div className="privacy-page">
       <div className="catalog-header">
-        <h1>Data & Privacy</h1>
-        <p>Control your local data, exports, and deletion rights.</p>
+        <h1>{t("privacy.title")}</h1>
+        <p>{t("privacy.subtitle")}</p>
       </div>
 
       <div className="quiz-step">
-        <h2>Privacy Policy (MVP)</h2>
-        <p>
-          This app stores fitting profiles, reports, experiment analytics, and compare history on
-          your device storage to personalize recommendations and improve product quality.
-        </p>
-        <p>
-          Data categories: profile inputs, recommendation outputs, comparison metrics, optional
-          shared reports, and anonymous product events.
-        </p>
-        <p>
-          You can export or delete this data at any time from this page. Deletion removes all
-          local records immediately.
-        </p>
+        <h2>{t("privacy.policyTitle")}</h2>
+        <p>{t("privacy.body.p1")}</p>
+        <p>{t("privacy.body.p2")}</p>
+        <p>{t("privacy.body.p3")}</p>
       </div>
 
       <div className="results-actions">
         <button className="btn btn-secondary" onClick={exportData}>
-          Export My Data
+          {t("privacy.actions.export")}
         </button>
         <button className="btn btn-secondary" onClick={deleteAllData}>
-          Delete My Data
+          {t("privacy.actions.delete")}
         </button>
       </div>
 

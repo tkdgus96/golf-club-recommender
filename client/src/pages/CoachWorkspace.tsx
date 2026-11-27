@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { useProfile } from "../contexts/ProfileContext";
+import "../styles/non-home.css";
 
 interface CoachPlayer {
   id: string;
@@ -29,6 +31,7 @@ function savePlayers(players: CoachPlayer[]) {
 }
 
 export default function CoachWorkspace() {
+  const { t } = useTranslation("common");
   const { savedBags } = useProfile();
   const [players, setPlayers] = useState<CoachPlayer[]>(() => loadPlayers());
   const [selectedPlayerId, setSelectedPlayerId] = useState<string>(players[0]?.id || "");
@@ -117,35 +120,35 @@ export default function CoachWorkspace() {
   return (
     <div className="coach-page">
       <div className="catalog-header">
-        <h1>Coach Workspace</h1>
-        <p>Multi-player fitting dashboard with notes and before/after bag comparisons.</p>
+        <h1>{t("coach.title")}</h1>
+        <p>{t("coach.subtitle")}</p>
       </div>
 
       <div className="coach-layout">
         <aside className="filters-sidebar">
-          <h3>Players</h3>
+          <h3>{t("coach.players")}</h3>
 
           <div className="quiz-options">
             <input
               className="dropdown-search"
-              placeholder="Player Name"
+              placeholder={t("coach.fields.playerName")}
               value={name}
               onChange={(e) => setName(e.target.value)}
             />
             <input
               className="dropdown-search"
-              placeholder="Email"
+              placeholder={t("coach.fields.email")}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />
             <input
               className="dropdown-search"
-              placeholder="Handicap"
+              placeholder={t("coach.fields.handicap")}
               value={handicap}
               onChange={(e) => setHandicap(e.target.value)}
             />
             <button className="btn btn-primary btn-sm" onClick={addPlayer}>
-              Add Player
+              {t("coach.actions.addPlayer")}
             </button>
           </div>
 
@@ -157,7 +160,7 @@ export default function CoachWorkspace() {
                 onClick={() => setSelectedPlayerId(player.id)}
               >
                 <strong>{player.name}</strong>
-                <span>{player.email || "No email"}</span>
+                <span>{player.email || t("coach.empty.noEmail")}</span>
               </button>
             ))}
           </div>
@@ -166,8 +169,8 @@ export default function CoachWorkspace() {
         <section className="chart-area coach-main">
           {!selectedPlayer ? (
             <div className="empty-state">
-              <h3>Select a player</h3>
-              <p>Add or select a player to manage fitting notes and outcomes.</p>
+              <h3>{t("coach.empty.selectPlayer")}</h3>
+              <p>{t("coach.empty.manageHint")}</p>
             </div>
           ) : (
             <div className="coach-card">
@@ -177,13 +180,13 @@ export default function CoachWorkspace() {
                   className="btn btn-secondary btn-sm"
                   onClick={() => removePlayer(selectedPlayer.id)}
                 >
-                  Remove Player
+                  {t("coach.actions.removePlayer")}
                 </button>
               </div>
 
               <div className="coach-fields">
                 <label>
-                  Handicap
+                  {t("coach.fields.handicap")}
                   <input
                     className="dropdown-search"
                     value={selectedPlayer.handicap}
@@ -194,7 +197,7 @@ export default function CoachWorkspace() {
                 </label>
 
                 <label>
-                  Before Bag
+                  {t("coach.fields.beforeBag")}
                   <select
                     value={selectedPlayer.beforeBagId}
                     onChange={(e) =>
@@ -202,7 +205,7 @@ export default function CoachWorkspace() {
                     }
                     className="dropdown-vendor"
                   >
-                    <option value="">Select</option>
+                    <option value="">{t("coach.actions.selectOption")}</option>
                     {savedBags.map((bag) => (
                       <option key={bag.id} value={bag.id}>
                         {bag.label}
@@ -212,7 +215,7 @@ export default function CoachWorkspace() {
                 </label>
 
                 <label>
-                  After Bag
+                  {t("coach.fields.afterBag")}
                   <select
                     value={selectedPlayer.afterBagId}
                     onChange={(e) =>
@@ -220,7 +223,7 @@ export default function CoachWorkspace() {
                     }
                     className="dropdown-vendor"
                   >
-                    <option value="">Select</option>
+                    <option value="">{t("coach.actions.selectOption")}</option>
                     {savedBags.map((bag) => (
                       <option key={bag.id} value={bag.id}>
                         {bag.label}
@@ -230,7 +233,7 @@ export default function CoachWorkspace() {
                 </label>
 
                 <label>
-                  Notes
+                  {t("coach.fields.notes")}
                   <textarea
                     className="dropdown-search"
                     value={selectedPlayer.notes}
@@ -242,18 +245,18 @@ export default function CoachWorkspace() {
 
               {(beforeBag || afterBag) && (
                 <div className="coach-comparison">
-                  <h4>Before vs After</h4>
+                  <h4>{t("coach.comparison.title")}</h4>
                   <div className="bundle-offer-list">
                     <div className="bundle-offer-item">
-                      <strong>Before</strong>
+                      <strong>{t("coach.comparison.before")}</strong>
                       <span>{beforeBag ? `$${beforeBag.results.totalPrice.toFixed(2)}` : "-"}</span>
                     </div>
                     <div className="bundle-offer-item">
-                      <strong>After</strong>
+                      <strong>{t("coach.comparison.after")}</strong>
                       <span>{afterBag ? `$${afterBag.results.totalPrice.toFixed(2)}` : "-"}</span>
                     </div>
                     <div className="bundle-offer-item">
-                      <strong>Price Delta</strong>
+                      <strong>{t("coach.comparison.priceDelta")}</strong>
                       <span>
                         {priceDelta === null
                           ? "-"
@@ -261,7 +264,7 @@ export default function CoachWorkspace() {
                       </span>
                     </div>
                     <div className="bundle-offer-item">
-                      <strong>Confidence Delta</strong>
+                      <strong>{t("coach.comparison.confidenceDelta")}</strong>
                       <span>
                         {confidenceDelta === null
                           ? "-"
@@ -274,7 +277,7 @@ export default function CoachWorkspace() {
 
               <div className="coach-actions">
                 <button className="btn btn-primary" onClick={() => window.print()}>
-                  Export Branded PDF
+                  {t("coach.actions.exportPdf")}
                 </button>
               </div>
             </div>

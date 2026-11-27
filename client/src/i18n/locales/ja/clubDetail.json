@@ -1,12 +1,12 @@
 {
   "backToCatalog": "カタログに戻る",
-  "specifications": "仕様",
-  "ratings": "パフォーマンス評価",
-  "suitableFor": "対象レベル",
-  "availableShafts": "シャフトオプション",
-  "availableLofts": "ロフトオプション",
-  "swingSpeedRange": "スイングスピード範囲",
+  "specifications": "スペック",
+  "ratings": "性能評価",
+  "suitableFor": "おすすめの対象",
+  "availableShafts": "選べるシャフト",
+  "availableLofts": "選べるロフト",
+  "swingSpeedRange": "適正ヘッドスピード",
   "notFound": "クラブが見つかりません",
-  "notFoundMessage": "お探しのクラブは存在しないか、削除されました。",
+  "notFoundMessage": "お探しのクラブは存在しないか、削除されています。",
   "outOf": "/10"
 }

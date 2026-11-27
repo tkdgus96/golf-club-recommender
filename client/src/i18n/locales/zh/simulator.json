@@ -1,48 +1,106 @@
 {
-  "title": "球飞行模拟器",
-  "subtitle": "使用我们的3D球飞行模拟器可视化您的击球轨迹",
+  "title": "弹道模拟器",
+  "subtitle": "用 3D 弹道模拟器查看你的击球轨迹",
   "inputs": {
     "title": "击球参数",
     "ballSpeed": "球速",
     "clubSpeed": "杆头速度",
-    "launchAngle": "发射角",
+    "launchAngle": "出球角",
     "clubFaceAngle": "杆面角",
-    "clubPathAngle": "挥杆路径角",
+    "clubPathAngle": "挥杆路径",
     "backspin": "倒旋",
     "closed": "关闭",
     "open": "打开",
     "inToOut": "由内向外",
-    "outToIn": "由外向内"
+    "outToIn": "由外向内",
+    "smashFactor": "击球效率"
   },
   "buttons": {
     "simulate": "模拟击球",
-    "reset": "重置"
+    "reset": "重置",
+    "replay": "重播"
   },
   "results": {
     "title": "击球结果",
-    "empty": "调整参数并点击模拟查看结果",
-    "carry": "空中距离",
+    "empty": "调整击球参数后点击“模拟击球”查看结果",
+    "carry": "落点距离",
     "total": "总距离",
-    "maxHeight": "最大高度",
+    "maxHeight": "最高点",
     "landingAngle": "落地角",
-    "offline": "偏移",
+    "offline": "左右偏差",
     "flightTime": "飞行时间",
     "left": "左",
     "right": "右",
-    "straight": "直线"
+    "straight": "居中",
+    "statusShot": "最近一杆",
+    "statusPreview": "预估",
+    "apex": "最高点",
+    "carryShort": "落点距离",
+    "spinAxis": "旋转轴",
+    "totalSpin": "总转速",
+    "sideSpin": "侧旋",
+    "roll": "滚动距离",
+    "landingSpeed": "落地速度"
   },
   "units": {
     "mph": "mph",
     "kph": "km/h",
     "ms": "m/s",
     "yards": "码",
-    "meters": "m",
+    "meters": "米",
     "seconds": "秒"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe",
-    "fallback": "3D preview switched to compatibility mode due to a WebGL issue."
+    "ultra": "渲染画质：极致",
+    "balanced": "渲染画质：均衡",
+    "safe": "渲染画质：安全模式",
+    "fallback": "WebGL 出现问题，3D 预览已切换到兼容模式。",
+    "loadingScene": "正在加载 3D 场景..."
+  },
+  "fallback": {
+    "title": "3D 模拟器不可用",
+    "message": "此设备无法初始化 WebGL。"
+  },
+  "camera": {
+    "label": "镜头视角",
+    "tee": "发球台后方",
+    "side": "侧面",
+    "top": "俯视",
+    "overview": "全景"
+  },
+  "conditions": {
+    "title": "环境条件",
+    "calm": "无风",
+    "windSpeed": "风速",
+    "windDirection": "风向",
+    "windHelp": "圆盘上方为目标方向，箭头表示风吹去的方向。",
+    "altitude": "海拔",
+    "temperature": "气温",
+    "firmness": "球道硬度",
+    "firmnessOptions": {
+      "soft": "软",
+      "normal": "适中",
+      "firm": "硬"
+    },
+    "wind": {
+      "head": "逆风",
+      "headLeft": "左前方来风",
+      "left": "左侧风",
+      "tailLeft": "左后方来风",
+      "tail": "顺风",
+      "tailRight": "右后方来风",
+      "right": "右侧风",
+      "headRight": "右前方来风"
+    }
+  },
+  "dispersion": {
+    "show": "显示左右偏差分布",
+    "level": "球手水平",
+    "levels": {
+      "tour": "巡回赛职业",
+      "low": "低差点",
+      "mid": "中差点",
+      "high": "高差点"
+    }
   }
 }

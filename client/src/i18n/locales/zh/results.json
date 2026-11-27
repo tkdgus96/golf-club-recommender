@@ -1,57 +1,166 @@
 {
-  "title": "您的推荐套装",
-  "subtitle": "根据测试结果，以下是每种球杆类型的最佳推荐",
-  "totalCost": "套装总费用",
-  "matchScore": "匹配分数",
+  "title": "为你推荐的套杆",
+  "subtitle": "根据你的回答，以下是每类球杆的首选推荐",
+  "totalCost": "整套总价",
+  "matchScore": "匹配度",
   "whyRecommended": "推荐理由",
   "noRecommendation": "该类别暂无推荐",
   "reasons": {
-    "skillMatch": "适合{{skillLevel}}水平球手",
-    "closeSkillMatch": "技术水平接近匹配",
-    "withinBudget": "在您的预算范围内",
-    "underBudget": "低于预算 - 性价比高",
+    "skillMatch": "适合{{skillLevel}}球手",
+    "closeSkillMatch": "与你的水平接近",
+    "withinBudget": "在预算范围内",
+    "underBudget": "低于预算，性价比高",
     "slightlyOverBudget": "略超预算",
-    "greatSwingSpeedMatch": "非常匹配您的挥杆速度",
-    "compatibleSwingSpeed": "兼容您的挥杆速度",
+    "greatSwingSpeedMatch": "与你的挥杆速度非常匹配",
+    "compatibleSwingSpeed": "适合你的挥杆速度",
     "excellentDistance": "出色的距离表现 ({{rating}}/10)",
     "excellentAccuracy": "出色的精准度 ({{rating}}/10)",
-    "veryForgiving": "极高的容错性 ({{rating}}/10)"
+    "veryForgiving": "极高的容错性 ({{rating}}/10)",
+    "sameAsCurrentClub": "该型号与你现在用的球杆几乎相同",
+    "similarToCurrentClub": "该型号与你现在的球杆比较相似",
+    "baselineCarryGain": "预计落点距离比现在增加约 {{yards}} 码",
+    "baselineDispersionTighten": "预计左右偏差比现在缩小约 {{yards}} 码"
   },
   "clubCategories": {
     "driver": "一号木",
     "fairwayWood": "球道木",
-    "hybrid": "混合杆",
-    "ironSet": "铁杆套装",
+    "hybrid": "铁木杆",
+    "ironSet": "铁杆组",
     "wedge": "挖起杆",
     "putter": "推杆"
   },
   "confidence": {
-    "title": "Recommendation Confidence",
-    "breakdown": "Model {{model}}% • Data {{data}}% • Signal {{signal}}%",
+    "title": "推荐置信度",
+    "breakdown": "模型 {{model}}% • 数据 {{data}}% • 信号 {{signal}}%",
     "levels": {
-      "high": "High",
-      "medium": "Medium",
-      "low": "Low"
+      "high": "高",
+      "medium": "中",
+      "low": "低"
     }
   },
   "source": {
-    "title": "Data Source",
-    "updated": "Updated: {{date}}",
-    "dataConfidence": "Data confidence: {{value}}%",
-    "link": "View Source"
+    "title": "数据来源",
+    "updated": "更新于：{{date}}",
+    "dataConfidence": "数据置信度：{{value}}%",
+    "link": "查看来源"
   },
   "actions": {
-    "saveBag": "Save Bag",
-    "downloadReport": "Download Fitter Report",
-    "copyLink": "Copy Share Link",
-    "saved": "Bag saved to My Fits.",
-    "downloaded": "Fitter report downloaded.",
-    "linkCopied": "Share link copied."
+    "saveBag": "保存配置",
+    "downloadReport": "下载定制报告",
+    "copyLink": "复制分享链接",
+    "saved": "配置已保存到“我的定制”。",
+    "downloaded": "定制报告已下载。",
+    "linkCopied": "分享链接已复制。"
   },
   "optimization": {
-    "title": "Optimized Setup",
-    "adjustments": "Loft {{loft}}°, Lie {{lie}}°, Length {{length}}in",
-    "shaft": "Shaft: {{flex}}, {{weight}}, {{torque}}, {{launch}} launch",
-    "ball": "Ball: {{profile}} / {{compression}} compression / {{spin}} spin"
+    "title": "优化方案",
+    "adjustments": "杆面倾角 {{loft}}°，着地角 {{lie}}°，长度 {{length}}in",
+    "shaft": "杆身：{{flex}}、{{weight}}、{{torque}}、{{launch}}弹道",
+    "ball": "球：{{profile}} / 压缩值 {{compression}} / 倒旋 {{spin}}"
+  },
+  "quickFit": {
+    "title": "快速定制推荐",
+    "subtitle": "操作简单，结果有模型支撑，并给出两套清晰的方案。",
+    "empty": "还没有推荐数据。先做一次快速定制来生成方案。",
+    "quickFitCta": "快速定制（60秒）",
+    "quickAgain": "再做一次快速定制",
+    "controls": {
+      "intent": "侧重",
+      "intentMix": "精准度 {{accuracy}}% / 距离 {{distance}}%",
+      "accuracyFirst": "精准度优先",
+      "distanceFirst": "距离优先",
+      "scenariosTitle": "场景预设"
+    },
+    "scenarios": {
+      "calm": "无风",
+      "crosswind": "侧风",
+      "soft": "软球道",
+      "firm": "硬球道"
+    },
+    "plans": {
+      "safe": {
+        "title": "稳健方案",
+        "summary": "以精准度为主，减少左右失误。",
+        "tradeoff": "为减小左右偏差，会牺牲一点最大距离。",
+        "avoid": "如果你只追求最大落点距离，不建议选。"
+      },
+      "aggressive": {
+        "title": "进攻方案",
+        "summary": "以距离为主，追求最大落点距离。",
+        "tradeoff": "如果触球不稳定，失误范围可能变大。",
+        "avoid": "如果你现在的左右偏差已经很大，不建议选。"
+      }
+    },
+    "badges": {
+      "recommended": "推荐",
+      "locked": "已锁定"
+    },
+    "metrics": {
+      "carry": "落点距离",
+      "dispersion": "左右偏差",
+      "strokes": "杆数增益",
+      "confidence": "置信度"
+    },
+    "why": {
+      "intentSplit": "精准度 {{accuracy}}% / 距离 {{distance}}% 的权重与该方案相符。",
+      "carry": "在{{scenario}}条件下，预计落点距离 {{carry}} {{unit}}。",
+      "horizontalMiss": "左右失误范围{{trend}}（{{dispersion}} {{unit}}），置信度 {{confidence}}%。"
+    },
+    "labels": {
+      "tighter": "更小",
+      "wider": "更大"
+    },
+    "actions": {
+      "useSetup": "使用此方案",
+      "lockSetup": "锁定此方案",
+      "unlockSetup": "解除锁定",
+      "compareCurrent": "与我现在的对比",
+      "saveToMyFits": "保存到“我的定制”"
+    },
+    "actionMessages": {
+      "activeSetup": "已将{{plan}}设为当前方案。",
+      "locked": "已在本次会话中锁定{{plan}}。",
+      "unlocked": "已解除{{plan}}的锁定。",
+      "saved": "已保存到“我的定制”。"
+    },
+    "compare": {
+      "title": "当前 vs {{plan}}",
+      "current": "当前",
+      "selected": "已选",
+      "delta": "差值",
+      "deltaValue": "落点距离 {{carry}} {{unit}}，左右偏差 {{dispersion}} {{unit}}",
+      "notAvailable": "暂无数据"
+    },
+    "notes": {
+      "tradeoff": "取舍",
+      "avoidIf": "不适合的情况",
+      "shaftTarget": "建议杆身",
+      "topClubs": "首选球杆"
+    },
+    "bundleUnavailable": "暂时无法获取整套价格。"
+  },
+  "copilot": {
+    "title": "问问 Fit AI",
+    "subtitle": "结合当前方案，回答预算、左右偏差、取舍和置信度方面的问题。",
+    "placeholder": "问问预算、左右偏差、置信度或取舍...",
+    "send": "发送",
+    "thinking": "正在分析你的方案...",
+    "error": "Fit AI 暂时不可用，请重试。",
+    "missingContext": "请先加载推荐结果，再使用 Fit AI。",
+    "empty": "输入问题，即可获得针对当前方案的回答。",
+    "mode": {
+      "llm": "实时 AI",
+      "fallback": "引导式 AI"
+    },
+    "chips": {
+      "why": "为什么推荐这个方案？",
+      "budget": "预算核对",
+      "dispersion": "左右失误会怎么变？",
+      "compare": "与另一套方案对比"
+    },
+    "history": {
+      "assistant": "Fit AI",
+      "you": "你"
+    }
   }
 }

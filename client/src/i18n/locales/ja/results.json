@@ -1,21 +1,25 @@
 {
   "title": "おすすめセット",
-  "subtitle": "診断結果に基づいた、各クラブタイプのベストピックです",
-  "totalCost": "セット合計費用",
-  "matchScore": "マッチスコア",
+  "subtitle": "診断の回答をもとに、クラブの種類ごとにベストな1本を選びました",
+  "totalCost": "セット合計金額",
+  "matchScore": "マッチ度",
   "whyRecommended": "おすすめの理由",
-  "noRecommendation": "このカテゴリーにはおすすめがありません",
+  "noRecommendation": "この種類にはおすすめできるクラブがありません",
   "reasons": {
-    "skillMatch": "{{skillLevel}}レベルのプレーヤーに最適",
-    "closeSkillMatch": "スキルレベルに近いマッチ",
+    "skillMatch": "{{skillLevel}}に最適",
+    "closeSkillMatch": "レベルにほぼ合致",
     "withinBudget": "予算内",
-    "underBudget": "予算以下 - お買い得",
-    "slightlyOverBudget": "予算をわずかに超過",
-    "greatSwingSpeedMatch": "スイングスピードに最適",
-    "compatibleSwingSpeed": "スイングスピードに対応",
+    "underBudget": "予算より安くお買い得",
+    "slightlyOverBudget": "予算をやや超過",
+    "greatSwingSpeedMatch": "ヘッドスピードにぴったり",
+    "compatibleSwingSpeed": "ヘッドスピードに適合",
     "excellentDistance": "優れた飛距離 ({{rating}}/10)",
-    "excellentAccuracy": "優れた正確性 ({{rating}}/10)",
-    "veryForgiving": "高い寛容性 ({{rating}}/10)"
+    "excellentAccuracy": "優れた方向性 ({{rating}}/10)",
+    "veryForgiving": "高い寛容性 ({{rating}}/10)",
+    "sameAsCurrentClub": "今お使いのモデルとほぼ同じです",
+    "similarToCurrentClub": "今お使いのクラブに近いモデルです",
+    "baselineCarryGain": "現状よりキャリーが約{{yards}} yd伸びる見込み",
+    "baselineDispersionTighten": "現状より左右ブレが約{{yards}} yd減る見込み"
   },
   "clubCategories": {
     "driver": "ドライバー",
@@ -26,32 +30,137 @@
     "putter": "パター"
   },
   "confidence": {
-    "title": "Recommendation Confidence",
-    "breakdown": "Model {{model}}% • Data {{data}}% • Signal {{signal}}%",
+    "title": "おすすめの信頼度",
+    "breakdown": "モデル {{model}}% • データ {{data}}% • シグナル {{signal}}%",
     "levels": {
-      "high": "High",
-      "medium": "Medium",
-      "low": "Low"
+      "high": "高",
+      "medium": "中",
+      "low": "低"
     }
   },
   "source": {
-    "title": "Data Source",
-    "updated": "Updated: {{date}}",
-    "dataConfidence": "Data confidence: {{value}}%",
-    "link": "View Source"
+    "title": "データの出典",
+    "updated": "更新日: {{date}}",
+    "dataConfidence": "データの信頼度: {{value}}%",
+    "link": "出典を見る"
   },
   "actions": {
-    "saveBag": "Save Bag",
-    "downloadReport": "Download Fitter Report",
-    "copyLink": "Copy Share Link",
-    "saved": "Bag saved to My Fits.",
-    "downloaded": "Fitter report downloaded.",
-    "linkCopied": "Share link copied."
+    "saveBag": "セッティングを保存",
+    "downloadReport": "フィッティングレポートをダウンロード",
+    "copyLink": "共有リンクをコピー",
+    "saved": "セッティングをマイフィッティングに保存しました。",
+    "downloaded": "フィッティングレポートをダウンロードしました。",
+    "linkCopied": "共有リンクをコピーしました。"
   },
   "optimization": {
-    "title": "Optimized Setup",
-    "adjustments": "Loft {{loft}}°, Lie {{lie}}°, Length {{length}}in",
-    "shaft": "Shaft: {{flex}}, {{weight}}, {{torque}}, {{launch}} launch",
-    "ball": "Ball: {{profile}} / {{compression}} compression / {{spin}} spin"
+    "title": "最適セットアップ",
+    "adjustments": "ロフト {{loft}}°、ライ角 {{lie}}°、長さ {{length}}in",
+    "shaft": "シャフト: {{flex}}、{{weight}}、{{torque}}、弾道 {{launch}}",
+    "ball": "ボール: {{profile}} / コンプレッション {{compression}} / スピン {{spin}}"
+  },
+  "quickFit": {
+    "title": "クイック診断のおすすめ",
+    "subtitle": "かんたんな操作で、モデルの予測結果と2つのセットアップ案を確認できます。",
+    "empty": "おすすめデータがまだありません。クイック診断を始めてセットアップを作成してください。",
+    "quickFitCta": "クイック診断（60秒）",
+    "quickAgain": "もう一度クイック診断",
+    "controls": {
+      "intent": "重視するポイント",
+      "intentMix": "方向性 {{accuracy}}% / 飛距離 {{distance}}%",
+      "accuracyFirst": "方向性重視",
+      "distanceFirst": "飛距離重視",
+      "scenariosTitle": "コンディション設定"
+    },
+    "scenarios": {
+      "calm": "無風",
+      "crosswind": "横風",
+      "soft": "やわらかいフェアウェイ",
+      "firm": "硬いフェアウェイ"
+    },
+    "plans": {
+      "safe": {
+        "title": "安定型セットアップ",
+        "summary": "左右のミスを抑える方向性重視のセットアップです。",
+        "tradeoff": "左右ブレを抑える代わりに、最大飛距離が少し落ちます。",
+        "avoid": "最大キャリーだけを求める場合には向きません。"
+      },
+      "aggressive": {
+        "title": "攻撃型セットアップ",
+        "summary": "最大キャリーを狙う飛距離重視のセットアップです。",
+        "tradeoff": "打点が安定しないと、ミスの幅が広がる可能性があります。",
+        "avoid": "すでに左右のミス幅が大きい場合には向きません。"
+      }
+    },
+    "badges": {
+      "recommended": "おすすめ",
+      "locked": "固定中"
+    },
+    "metrics": {
+      "carry": "キャリー",
+      "dispersion": "左右ブレ",
+      "strokes": "ストロークスゲインド",
+      "confidence": "信頼度"
+    },
+    "why": {
+      "intentSplit": "方向性 {{accuracy}}% / 飛距離 {{distance}}% の配分がこのセットアップに合っています。",
+      "carry": "{{scenario}}の条件でキャリー {{carry}} {{unit}} の見込みです。",
+      "horizontalMiss": "左右のミス幅は{{trend}}（{{dispersion}} {{unit}}）、信頼度 {{confidence}}%。"
+    },
+    "labels": {
+      "tighter": "縮小",
+      "wider": "拡大"
+    },
+    "actions": {
+      "useSetup": "このセットアップを使う",
+      "lockSetup": "このセットアップを固定",
+      "unlockSetup": "固定を解除",
+      "compareCurrent": "現在のクラブと比較",
+      "saveToMyFits": "マイフィッティングに保存"
+    },
+    "actionMessages": {
+      "activeSetup": "{{plan}}を現在のセットアップに設定しました。",
+      "locked": "このセッションでは{{plan}}を固定しました。",
+      "unlocked": "{{plan}}の固定を解除しました。",
+      "saved": "マイフィッティングに保存しました。"
+    },
+    "compare": {
+      "title": "現在 vs {{plan}}",
+      "current": "現在",
+      "selected": "選択",
+      "delta": "差",
+      "deltaValue": "キャリー {{carry}} {{unit}}、左右ブレ {{dispersion}} {{unit}}",
+      "notAvailable": "データなし"
+    },
+    "notes": {
+      "tradeoff": "トレードオフ",
+      "avoidIf": "向かないケース",
+      "shaftTarget": "推奨シャフト",
+      "topClubs": "おすすめクラブ"
+    },
+    "bundleUnavailable": "現在、セット購入価格を取得できません。"
+  },
+  "copilot": {
+    "title": "Fit AI に質問",
+    "subtitle": "予算、左右ブレ、トレードオフ、信頼度について、今のセットアップに合わせて回答します。",
+    "placeholder": "予算、左右ブレ、信頼度、トレードオフについて質問できます...",
+    "send": "送信",
+    "thinking": "セットアップを分析中...",
+    "error": "Fit AI は一時的に利用できません。もう一度お試しください。",
+    "missingContext": "Fit AI を使うには、先におすすめ結果を読み込んでください。",
+    "empty": "質問すると、今のセットアップに合わせて回答します。",
+    "mode": {
+      "llm": "ライブAI",
+      "fallback": "ガイドAI"
+    },
+    "chips": {
+      "why": "なぜこのセットアップ？",
+      "budget": "予算を確認",
+      "dispersion": "左右のミスはどう変わる？",
+      "compare": "別のセットアップと比較"
+    },
+    "history": {
+      "assistant": "Fit AI",
+      "you": "あなた"
+    }
   }
 }

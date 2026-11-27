@@ -1,5 +1,6 @@
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { recordError } from "../../utils/monitoring";
+import i18n from "../../i18n";
 
 interface AppErrorBoundaryProps {
   children: ReactNode;
@@ -38,20 +39,21 @@ export default class AppErrorBoundary extends Component<
     if (this.state.hasError) {
       return (
         <div className="app-error-boundary">
-          <h1>Something went wrong</h1>
+          <h1>{i18n.t("common:errorBoundary.title")}</h1>
           <p>
-            The app hit an unexpected error. A local diagnostics event was captured
-            to support debugging.
+            {i18n.t("common:errorBoundary.description")}
           </p>
           {this.state.eventId && (
-            <p className="app-error-id">Event ID: {this.state.eventId}</p>
+            <p className="app-error-id">
+              {i18n.t("common:errorBoundary.eventId", { id: this.state.eventId })}
+            </p>
           )}
           <div className="app-error-actions">
             <button className="btn btn-primary" onClick={this.handleReload}>
-              Reload App
+              {i18n.t("common:errorBoundary.reload")}
             </button>
             <a className="btn btn-secondary" href="/">
-              Go Home
+              {i18n.t("common:errorBoundary.home")}
             </a>
           </div>
         </div>
@@ -61,4 +63,3 @@ export default class AppErrorBoundary extends Component<
     return this.props.children;
   }
 }
-

@@ -4,9 +4,9 @@
   "ratings": "性能评分",
   "suitableFor": "适合人群",
   "availableShafts": "可选杆身",
-  "availableLofts": "可选杆面角",
-  "swingSpeedRange": "挥杆速度范围",
+  "availableLofts": "可选杆面倾角",
+  "swingSpeedRange": "适用挥杆速度",
   "notFound": "未找到球杆",
-  "notFoundMessage": "您要查找的球杆不存在或已被删除。",
+  "notFoundMessage": "你要找的球杆不存在或已被删除。",
   "outOf": "/10"
 }

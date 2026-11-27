@@ -1,7 +1,7 @@
 {
-  "title": "杆身适配",
-  "subtitle": "使用我们的交互式适配图表找到适合您挥杆的完美杆身",
-  "backToFitting": "返回杆身适配",
+  "title": "杆身定制",
+  "subtitle": "用定制图表找到适合你挥杆的杆身",
+  "backToFitting": "返回杆身定制",
   "filters": {
     "title": "筛选",
     "vendor": "品牌",
@@ -14,13 +14,13 @@
   },
   "chart": {
     "title": "杆身特性图表",
-    "xAxis": "手感 (杆头硬度)",
-    "yAxis": "弹道 (发射角度)",
+    "xAxis": "手感（前端硬度）",
+    "yAxis": "出球（弹道高低）",
     "soft": "软",
     "firm": "硬",
     "low": "低",
     "high": "高",
-    "hint": "点击杆身点查看详情"
+    "hint": "点击图中的点查看杆身详情"
   },
   "legend": {
     "title": "类别"
@@ -34,16 +34,16 @@
     "weight": "重量",
     "flex": "硬度",
     "torque": "扭矩",
-    "tip": "杆头",
-    "butt": "杆尾",
+    "tip": "前端",
+    "butt": "握把端",
     "launch": "弹道",
-    "spin": "旋转"
+    "spin": "倒旋"
   },
   "detail": {
-    "specifications": "规格",
+    "specifications": "规格参数",
     "characteristics": "特性",
-    "description": "描述",
-    "upchargeNote": "可能需要额外付费"
+    "description": "介绍",
+    "upchargeNote": "可能需要加价"
   },
   "errors": {
     "notFound": "未找到杆身"

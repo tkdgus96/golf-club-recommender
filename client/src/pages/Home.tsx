@@ -5,10 +5,10 @@ import { useExperiment } from "../contexts/ExperimentContext";
 
 export default function Home() {
   const { t } = useTranslation("home");
-  const { t: tc } = useTranslation("common");
   const {
     hasQuizDraft,
     lastCompletedQuizAt,
+    lastQuizAnswers,
     onboardingVariant,
     bestBag,
     compareHistory,
@@ -26,108 +26,119 @@ export default function Home() {
     ? Math.floor((Date.now() - new Date(lastCompareAt).getTime()) / (1000 * 60 * 60 * 24))
     : null;
 
+  const tools = [
+    { to: "/quiz", key: "fitting", event: "home_tool_fitting" },
+    { to: "/catalog", key: "catalog", event: "home_catalog_clicked" },
+    { to: "/shafts", key: "shafts", event: "home_tool_shafts" },
+    { to: "/simulator", key: "simulator", event: "home_tool_simulator" },
+    { to: "/compare", key: "compare", event: "home_tool_compare" },
+  ];
+
   return (
     <div className="home-page">
       <section className="hero">
-        <h1>{t(`heroVariants.${activeVariant}.title`, { defaultValue: t("hero.title") })}</h1>
-        <p>
-          {t(`heroVariants.${activeVariant}.subtitle`, {
-            defaultValue: t("hero.subtitle"),
-          })}
-        </p>
-        {lastDate && (
-          <p className="hero-profile-note">
-            {t("hero.lastSession", { date: lastDate })}
+        <div className="hero-copy">
+          <p className="hero-eyebrow">{t("hero.eyebrow")}</p>
+          <h1>{t(`heroVariants.${activeVariant}.title`, { defaultValue: t("hero.title") })}</h1>
+          <p className="hero-sub">
+            {t(`heroVariants.${activeVariant}.subtitle`, {
+              defaultValue: t("hero.subtitle"),
+            })}
           </p>
-        )}
-        <div className="hero-actions">
-          <Link
-            to="/quiz"
-            className="btn btn-primary btn-lg"
-            onClick={() => trackEvent("home_quiz_cta_clicked", { variant: activeVariant })}
-          >
-            {hasQuizDraft ? t("hero.resumeCta") : t("hero.cta")}
-          </Link>
-          <Link
-            to="/catalog"
-            className="btn btn-secondary btn-lg"
-            onClick={() => trackEvent("home_catalog_clicked")}
-          >
-            {tc("buttons.browseAll")}
-          </Link>
-          <Link
-            to="/my-fits"
-            className="btn btn-secondary btn-lg"
-            onClick={() => trackEvent("home_myfits_clicked")}
-          >
-            {tc("nav.myFits")}
-          </Link>
-        </div>
-        {bestBag && (
-          <div className="hero-best-bag">
-            <strong>{tc("myFits.bestBag")}:</strong> {bestBag.label} • $
-            {bestBag.results.totalPrice.toFixed(2)}
+          <div className="hero-actions">
+            <Link
+              to="/quiz?mode=quick"
+              className="btn btn-primary btn-lg"
+              onClick={() => trackEvent("home_quick_fit_clicked", { hasHistory: Boolean(lastQuizAnswers) })}
+            >
+              {t("hero.quickFitCta")}
+            </Link>
+            <Link
+              to="/quiz"
+              className="btn btn-secondary btn-lg"
+              onClick={() => trackEvent("home_quiz_cta_clicked", { variant: activeVariant })}
+            >
+              {hasQuizDraft ? t("hero.resumeCta") : t("hero.cta")}
+            </Link>
           </div>
-        )}
-        <div className="retention-cards">
+          {(lastDate || bestBag) && (
+            <p className="hero-profile-note">
+              {lastDate && t("hero.lastSession", { date: lastDate })}
+              {lastDate && bestBag && " · "}
+              {bestBag && (
+                <Link to="/my-fits" onClick={() => trackEvent("home_myfits_clicked")}>
+                  <strong>{bestBag.label}</strong>{" "}
+                  <span className="num">${bestBag.results.totalPrice.toFixed(2)}</span>
+                </Link>
+              )}
+            </p>
+          )}
+        </div>
+
+        <ol className="tool-index">
+          {tools.map((tool, index) => (
+            <li key={tool.key}>
+              <Link to={tool.to} onClick={() => trackEvent(tool.event)}>
+                <span className="tool-index-no">{String(index + 1).padStart(2, "0")}</span>
+                <span className="tool-index-name">{t(`tools.${tool.key}.name`)}</span>
+                <span className="tool-index-arrow" aria-hidden="true">→</span>
+                <span className="tool-index-desc">{t(`tools.${tool.key}.description`)}</span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {(hasQuizDraft ||
+        (daysSinceFit !== null && daysSinceFit >= 14) ||
+        (daysSinceCompare !== null && daysSinceCompare >= 7)) && (
+        <section className="retention-cards">
           {hasQuizDraft && (
-            <div className="retention-card">
-              <strong>Resume fitting</strong>
-              <span>Your draft is saved. Finish to get current-season recommendations.</span>
-            </div>
+            <Link to="/quiz" className="retention-card">
+              <strong>{t("retention.resumeTitle")}</strong>
+              <span>{t("retention.resumeDescription")}</span>
+            </Link>
           )}
           {daysSinceFit !== null && daysSinceFit >= 14 && (
-            <div className="retention-card">
-              <strong>Time for a re-fit</strong>
-              <span>It has been {daysSinceFit} days since your last fitting.</span>
-            </div>
+            <Link to="/quiz?mode=quick" className="retention-card">
+              <strong>{t("retention.refitTitle")}</strong>
+              <span>{t("retention.refitDescription", { days: daysSinceFit })}</span>
+            </Link>
           )}
           {daysSinceCompare !== null && daysSinceCompare >= 7 && (
-            <div className="retention-card">
-              <strong>Re-check dispersion</strong>
-              <span>Your last shaft compare was {daysSinceCompare} days ago.</span>
-            </div>
+            <Link to="/compare" className="retention-card">
+              <strong>{t("retention.dispersionTitle")}</strong>
+              <span>{t("retention.dispersionDescription", { days: daysSinceCompare })}</span>
+            </Link>
           )}
-        </div>
+        </section>
+      )}
+
+      <section>
+        <h2 className="home-section-title">{t("howItWorks.title")}</h2>
+        <ol className="steps">
+          {(["step1", "step2", "step3"] as const).map((step, index) => (
+            <li className="step" key={step}>
+              <span className="step-number" aria-hidden="true">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <h3>{t(`howItWorks.${step}.title`)}</h3>
+              <p>{t(`howItWorks.${step}.description`)}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
-      <section className="features">
-        <h2>{t("features.title")}</h2>
-        <div className="feature-cards">
-          <div className="feature-card">
-            <h3>{t("features.personalized.title")}</h3>
-            <p>{t("features.personalized.description")}</p>
-          </div>
-          <div className="feature-card">
-            <h3>{t("features.comprehensive.title")}</h3>
-            <p>{t("features.comprehensive.description")}</p>
-          </div>
-          <div className="feature-card">
-            <h3>{t("features.expert.title")}</h3>
-            <p>{t("features.expert.description")}</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="how-it-works">
-        <h2>{t("howItWorks.title")}</h2>
-        <div className="steps">
-          <div className="step">
-            <div className="step-number">{t("howItWorks.step1.number")}</div>
-            <h4>{t("howItWorks.step1.title")}</h4>
-            <p>{t("howItWorks.step1.description")}</p>
-          </div>
-          <div className="step">
-            <div className="step-number">{t("howItWorks.step2.number")}</div>
-            <h4>{t("howItWorks.step2.title")}</h4>
-            <p>{t("howItWorks.step2.description")}</p>
-          </div>
-          <div className="step">
-            <div className="step-number">{t("howItWorks.step3.number")}</div>
-            <h4>{t("howItWorks.step3.title")}</h4>
-            <p>{t("howItWorks.step3.description")}</p>
-          </div>
-        </div>
+      <section>
+        <h2 className="home-section-title">{t("features.title")}</h2>
+        <dl className="feature-list">
+          {(["personalized", "comprehensive", "expert"] as const).map((feature) => (
+            <div key={feature}>
+              <dt>{t(`features.${feature}.title`)}</dt>
+              <dd>{t(`features.${feature}.description`)}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
     </div>
   );

@@ -4,7 +4,9 @@
     "subtitle": "Get personalized club recommendations based on your skill level, swing, and preferences",
     "cta": "Get My Recommendations",
     "resumeCta": "Resume Quiz",
-    "lastSession": "Last completed fitting: {{date}}"
+    "lastSession": "Last completed fitting: {{date}}",
+    "quickFitCta": "Quick Fit (60s)",
+    "eyebrow": "Club fitting, from your own numbers"
   },
   "heroVariants": {
     "guided": {
@@ -47,6 +49,36 @@
       "number": "3",
       "title": "Review & Choose",
       "description": "See your personalized set with scores, reasons, and total cost breakdown."
+    }
+  },
+  "retention": {
+    "resumeTitle": "Resume fitting",
+    "resumeDescription": "Your draft is saved. Finish to get current-season recommendations.",
+    "refitTitle": "Time for a re-fit",
+    "refitDescription": "It has been {{days}} days since your last fitting.",
+    "dispersionTitle": "Re-check dispersion",
+    "dispersionDescription": "Your last shaft compare was {{days}} days ago."
+  },
+  "tools": {
+    "fitting": {
+      "name": "Club fitting",
+      "description": "Answer a few questions and get a full bag matched to your swing."
+    },
+    "catalog": {
+      "name": "Club catalog",
+      "description": "Filter every club by type, brand, skill level and price."
+    },
+    "shafts": {
+      "name": "Shaft fitting",
+      "description": "Find the flex, weight and launch profile that suit your tempo."
+    },
+    "simulator": {
+      "name": "Ball flight simulator",
+      "description": "See carry, apex and curve for any launch condition in 3D."
+    },
+    "compare": {
+      "name": "Shaft compare",
+      "description": "Put two shafts side by side and see how your shot changes."
     }
   }
 }

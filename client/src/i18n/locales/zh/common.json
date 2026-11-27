@@ -4,50 +4,50 @@
     "home": "首页",
     "quiz": "获取推荐",
     "catalog": "浏览球杆",
-    "shafts": "杆身适配",
+    "shafts": "杆身定制",
     "simulator": "模拟器",
-    "compare": "比较",
-    "results": "View Results",
-    "myFits": "My Fits",
-    "coach": "Coach"
+    "compare": "对比",
+    "results": "查看结果",
+    "myFits": "我的定制",
+    "coach": "教练"
   },
   "footer": {
-    "copyright": "高尔夫球杆推荐。帮助您找到完美的球杆。",
-    "disclaimer": "价格和库存可能会有所变动，请咨询授权经销商确认。",
-    "privacy": "Data & Privacy"
+    "copyright": "高尔夫球杆推荐。帮你找到最合适的球杆。",
+    "disclaimer": "价格和库存可能变动，请以授权经销商为准。",
+    "privacy": "数据与隐私"
   },
   "buttons": {
-    "back": "返回",
+    "back": "上一步",
     "next": "下一步",
     "submit": "提交",
     "search": "搜索",
     "reset": "重置",
     "viewDetails": "查看详情",
     "startQuiz": "开始测试",
-    "browseAll": "浏览所有球杆",
+    "browseAll": "浏览全部球杆",
     "backToResults": "返回结果",
     "retakeQuiz": "重新测试"
   },
   "clubTypes": {
     "driver": "一号木",
     "fairway_wood": "球道木",
-    "hybrid": "混合杆",
-    "iron_set": "铁杆套装",
+    "hybrid": "铁木杆",
+    "iron_set": "铁杆组",
     "wedge": "挖起杆",
     "putter": "推杆"
   },
   "skillLevels": {
-    "beginner": "初学者",
+    "beginner": "初学",
     "intermediate": "中级",
     "advanced": "高级",
     "professional": "职业"
   },
   "shaftFlex": {
     "ladies": "女士",
-    "senior": "高龄",
-    "regular": "常规",
+    "senior": "长青",
+    "regular": "普通",
     "stiff": "硬",
-    "extra_stiff": "超硬"
+    "extra_stiff": "特硬"
   },
   "swingSpeed": {
     "slow": "慢",
@@ -64,18 +64,18 @@
     "price": "价格",
     "brand": "品牌",
     "type": "类型",
-    "loft": "杆面角",
+    "loft": "杆面倾角",
     "shaftFlex": "杆身硬度",
-    "skillLevel": "技术水平",
+    "skillLevel": "水平",
     "swingSpeed": "挥杆速度",
     "all": "全部",
-    "noResults": "未找到结果",
+    "noResults": "没有找到结果",
     "loading": "加载中..."
   },
   "errors": {
     "clubNotFound": "未找到该球杆",
     "loadFailed": "数据加载失败",
-    "generic": "出现了问题"
+    "generic": "出了点问题"
   },
   "units": {
     "imperial": "英制",
@@ -89,35 +89,91 @@
     "ja": "日本語"
   },
   "trust": {
-    "confidence": "Confidence {{value}}%",
-    "source": "Source",
-    "updated": "Updated {{date}}",
-    "verify": "Verify"
+    "confidence": "置信度 {{value}}%",
+    "source": "来源",
+    "updated": "更新于 {{date}}",
+    "verify": "核实来源"
   },
   "myFits": {
-    "title": "My Fits",
-    "subtitle": "Saved bags, compare history, and your best fit performance.",
-    "bestBag": "Last Best Fit",
-    "openBag": "Open Bag",
-    "savedBags": "Saved Bags",
-    "noSavedBags": "No saved bags yet. Save one from your Results page.",
-    "remove": "Remove",
-    "compareHistory": "Compare History",
-    "noCompareHistory": "No comparison history yet.",
-    "clearHistory": "Clear History"
+    "title": "我的定制",
+    "subtitle": "查看已保存的球杆配置、对比记录和最佳定制结果。",
+    "bestBag": "最近的最佳定制",
+    "openBag": "打开配置",
+    "savedBags": "已保存的配置",
+    "noSavedBags": "还没有保存的配置，可在结果页保存。",
+    "remove": "删除",
+    "compareHistory": "对比记录",
+    "noCompareHistory": "还没有对比记录。",
+    "clearHistory": "清空记录"
   },
   "report": {
-    "notFound": "Shared report not found",
-    "notFoundHint": "This report link may have expired or was created on another device."
+    "notFound": "未找到分享的报告",
+    "notFoundHint": "该报告链接可能已过期，或是在其他设备上创建的。"
   },
   "commerce": {
-    "title": "Retail Offers",
-    "bundleTitle": "Bundle Pricing",
-    "bestBundle": "Best total: {{retailer}} (${{total}})",
-    "buy": "Buy",
-    "inStock": "In Stock",
-    "limited": "Limited",
-    "out": "Out",
-    "partial": "Partial Stock"
+    "title": "零售商报价",
+    "bundleTitle": "整套价格",
+    "bestBundle": "最低总价：{{retailer}} (${{total}})",
+    "buy": "购买",
+    "inStock": "有货",
+    "limited": "库存紧张",
+    "out": "缺货",
+    "partial": "部分有货"
+  },
+  "coach": {
+    "title": "教练工作台",
+    "subtitle": "管理多名球员的定制备注，并对比定制前后的球杆配置。",
+    "players": "球员",
+    "fields": {
+      "playerName": "球员姓名",
+      "email": "邮箱",
+      "handicap": "差点",
+      "beforeBag": "定制前配置",
+      "afterBag": "定制后配置",
+      "notes": "备注"
+    },
+    "actions": {
+      "addPlayer": "添加球员",
+      "removePlayer": "删除球员",
+      "selectOption": "选择",
+      "exportPdf": "导出带品牌标识的 PDF"
+    },
+    "empty": {
+      "noEmail": "无邮箱",
+      "selectPlayer": "请选择球员",
+      "manageHint": "添加或选择一名球员，即可管理定制备注和结果。"
+    },
+    "comparison": {
+      "title": "定制前后对比",
+      "before": "定制前",
+      "after": "定制后",
+      "priceDelta": "价格差",
+      "confidenceDelta": "置信度差"
+    }
+  },
+  "privacy": {
+    "title": "数据与隐私",
+    "subtitle": "管理保存在本机的数据，可随时导出或删除。",
+    "policyTitle": "隐私政策（MVP）",
+    "body": {
+      "p1": "本应用会把定制档案、报告、实验分析数据和对比记录保存在你的设备上，用于个性化推荐和改进产品质量。",
+      "p2": "数据类别：档案输入、推荐结果、对比指标、分享的报告（可选），以及匿名使用事件。",
+      "p3": "你可以随时在本页导出或删除这些数据。删除后，本机记录会立即清除。"
+    },
+    "actions": {
+      "export": "导出我的数据",
+      "delete": "删除我的数据"
+    },
+    "messages": {
+      "exported": "数据已导出并下载。",
+      "deleted": "本机数据已全部删除。刷新页面即可重新开始。"
+    }
+  },
+  "errorBoundary": {
+    "title": "出了点问题",
+    "description": "应用遇到意外错误。已在本机记录诊断信息，便于排查。",
+    "eventId": "事件 ID：{{id}}",
+    "reload": "重新加载",
+    "home": "返回首页"
   }
 }

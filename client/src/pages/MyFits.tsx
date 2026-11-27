@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useProfile } from "../contexts/ProfileContext";
+import "../styles/non-home.css";
 
 function averageConfidence(results: {
   driver: { confidence: { score: number } } | null;

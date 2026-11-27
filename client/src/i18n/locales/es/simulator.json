@@ -1,48 +1,106 @@
 {
-  "title": "Simulador de Vuelo de Bola",
-  "subtitle": "Visualiza la trayectoria de tu golpe con nuestro simulador de vuelo 3D",
+  "title": "Simulador de vuelo",
+  "subtitle": "Visualiza la trayectoria de tu golpe con nuestro simulador de vuelo en 3D",
   "inputs": {
-    "title": "Parámetros del Golpe",
-    "ballSpeed": "Velocidad de Bola",
-    "clubSpeed": "Velocidad del Palo",
-    "launchAngle": "Ángulo de Lanzamiento",
-    "clubFaceAngle": "Ángulo de la Cara",
-    "clubPathAngle": "Ángulo de Trayectoria",
-    "backspin": "Efecto Retroceso",
-    "closed": "Cerrado",
-    "open": "Abierto",
-    "inToOut": "Interior-Exterior",
-    "outToIn": "Exterior-Interior"
+    "title": "Parámetros del golpe",
+    "ballSpeed": "Velocidad de bola",
+    "clubSpeed": "Velocidad del palo",
+    "launchAngle": "Ángulo de lanzamiento",
+    "clubFaceAngle": "Ángulo de la cara",
+    "clubPathAngle": "Trayectoria del palo",
+    "backspin": "Efecto de retroceso",
+    "closed": "Cerrada",
+    "open": "Abierta",
+    "inToOut": "De dentro a fuera",
+    "outToIn": "De fuera a dentro",
+    "smashFactor": "Smash factor"
   },
   "buttons": {
-    "simulate": "Simular Golpe",
-    "reset": "Reiniciar"
+    "simulate": "Simular golpe",
+    "reset": "Restablecer",
+    "replay": "Repetir"
   },
   "results": {
-    "title": "Resultados del Golpe",
-    "empty": "Ajusta los parámetros y haz clic en Simular para ver resultados",
-    "carry": "Distancia de Vuelo",
-    "total": "Distancia Total",
-    "maxHeight": "Altura Máxima",
-    "landingAngle": "Ángulo de Aterrizaje",
-    "offline": "Desviación",
-    "flightTime": "Tiempo de Vuelo",
-    "left": "Izquierda",
-    "right": "Derecha",
-    "straight": "Recto"
+    "title": "Resultados del golpe",
+    "empty": "Ajusta los parámetros y pulsa Simular golpe para ver los resultados",
+    "carry": "Distancia de vuelo",
+    "total": "Distancia total",
+    "maxHeight": "Altura máxima",
+    "landingAngle": "Ángulo de caída",
+    "offline": "Desviación lateral",
+    "flightTime": "Tiempo de vuelo",
+    "left": "izquierda",
+    "right": "derecha",
+    "straight": "Centrado",
+    "statusShot": "Último golpe",
+    "statusPreview": "Estimación",
+    "apex": "Altura máx.",
+    "carryShort": "Vuelo",
+    "spinAxis": "Eje de efecto",
+    "totalSpin": "Efecto total",
+    "sideSpin": "Efecto lateral",
+    "roll": "Rodada",
+    "landingSpeed": "Velocidad de caída"
   },
   "units": {
     "mph": "mph",
     "kph": "km/h",
     "ms": "m/s",
-    "yards": "yds",
+    "yards": "yd",
     "meters": "m",
     "seconds": "s"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe",
-    "fallback": "3D preview switched to compatibility mode due to a WebGL issue."
+    "ultra": "Calidad gráfica: ultra",
+    "balanced": "Calidad gráfica: equilibrada",
+    "safe": "Calidad gráfica: modo seguro",
+    "fallback": "La vista previa 3D pasó al modo de compatibilidad por un problema con WebGL.",
+    "loadingScene": "Cargando escena 3D..."
+  },
+  "fallback": {
+    "title": "Simulador 3D no disponible",
+    "message": "No se pudo inicializar WebGL en este dispositivo."
+  },
+  "camera": {
+    "label": "Vista de cámara",
+    "tee": "Tee",
+    "side": "Lateral",
+    "top": "Cenital",
+    "overview": "General"
+  },
+  "conditions": {
+    "title": "Condiciones",
+    "calm": "Sin viento",
+    "windSpeed": "Velocidad del viento",
+    "windDirection": "Dirección del viento",
+    "windHelp": "La parte superior del círculo es la línea de tiro. La flecha indica hacia dónde sopla el viento.",
+    "altitude": "Altitud",
+    "temperature": "Temperatura",
+    "firmness": "Firmeza de la calle",
+    "firmnessOptions": {
+      "soft": "Blanda",
+      "normal": "Normal",
+      "firm": "Firme"
+    },
+    "wind": {
+      "head": "En contra",
+      "headLeft": "En contra, de izquierda",
+      "left": "De izquierda",
+      "tailLeft": "A favor, de izquierda",
+      "tail": "A favor",
+      "tailRight": "A favor, de derecha",
+      "right": "De derecha",
+      "headRight": "En contra, de derecha"
+    }
+  },
+  "dispersion": {
+    "show": "Mostrar dispersión",
+    "level": "Nivel del jugador",
+    "levels": {
+      "tour": "Profesional del tour",
+      "low": "Hándicap bajo",
+      "mid": "Hándicap medio",
+      "high": "Hándicap alto"
+    }
   }
 }

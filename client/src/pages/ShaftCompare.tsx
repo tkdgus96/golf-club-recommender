@@ -12,6 +12,7 @@ import { UnitContext } from "../contexts/UnitContext";
 import { useProfile } from "../contexts/ProfileContext";
 import { useExperiment } from "../contexts/ExperimentContext";
 import ShaftSelector from "../components/compare/ShaftSelector";
+import StockShaftPicker from "../components/compare/StockShaftPicker";
 import ComparisonResults from "../components/compare/ComparisonResults";
 import {
   compareShafts,
@@ -29,6 +30,7 @@ import { calculateBallFlight } from "../utils/ballFlight";
 import type { RenderPerformanceSample } from "../utils/monitoring";
 import { recordRenderPerformance } from "../utils/monitoring";
 import type { Shaft, BallFlightInput, BallFlightResult } from "../types";
+import "../styles/non-home.css";
 
 const DualTrajectoryCanvas = lazy(
   () => import("../components/compare/DualTrajectoryCanvas")
@@ -80,6 +82,8 @@ export default function ShaftCompare() {
   const { variants, trackEvent } = useExperiment();
 
   const [currentShaft, setCurrentShaft] = useState<Shaft | null>(null);
+  // Stock data covers drivers only
+  const [currentSource, setCurrentSource] = useState<"stock" | "list">("stock");
   const [targetShaft, setTargetShaft] = useState<Shaft | null>(null);
   const [applicationFilter, setApplicationFilter] =
     useState<ShaftApplication>("driver");
@@ -91,11 +95,6 @@ export default function ShaftCompare() {
     detectRenderQuality()
   );
   const [renderIssue, setRenderIssue] = useState<string | null>(null);
-  const [renderPerf, setRenderPerf] = useState<{
-    fps: number;
-    droppedPercent: number;
-    status: "good" | "warn" | "poor";
-  } | null>(null);
   const lastPerfWarningAt = useRef(0);
   const [trajectories, setTrajectories] = useState<{
     current: BallFlightResult | null;
@@ -115,8 +114,16 @@ export default function ShaftCompare() {
     }
   };
 
+  const handleCurrentSourceChange = (source: "stock" | "list") => {
+    setCurrentSource(source);
+    setCurrentShaft(null);
+    setResult(null);
+    setTrajectories({ current: null, target: null });
+  };
+
   const handleApplicationChange = (app: ShaftApplication) => {
     setApplicationFilter(app);
+    if (app !== "driver" && currentShaft?.isStock) setCurrentShaft(null);
     if (currentShaft && !currentShaft.applications?.includes(app)) {
       setCurrentShaft(null);
     }
@@ -294,14 +301,6 @@ export default function ShaftCompare() {
 
   const handlePerformanceSample = useCallback(
     (sample: RenderPerformanceSample) => {
-      const status =
-        sample.fps >= 52 ? "good" : sample.fps >= 40 ? "warn" : "poor";
-      setRenderPerf({
-        fps: sample.fps,
-        droppedPercent: Math.round(sample.droppedFrameRatio * 100),
-        status,
-      });
-
       const now = Date.now();
       if (sample.lowFps && now - lastPerfWarningAt.current > 15000) {
         recordRenderPerformance(sample);
@@ -325,16 +324,6 @@ export default function ShaftCompare() {
       <div className="compare-header">
         <h1>{t("title")}</h1>
         <p>{t("subtitle")}</p>
-        <div className="simulator-quality-row">
-          <div className="simulator-quality-badge">
-            {t(`quality.${renderQuality}`)}
-          </div>
-          {renderPerf && (
-            <div className={`perf-badge ${renderPerf.status}`}>
-              FPS {Math.round(renderPerf.fps)} | Drop {renderPerf.droppedPercent}%
-            </div>
-          )}
-        </div>
         {renderIssue && <p className="simulator-render-issue">{t("fallback.description")}</p>}
         <div className="compare-application-tabs">
           {SHAFT_APPLICATIONS.map((app) => (
@@ -352,12 +341,40 @@ export default function ShaftCompare() {
       <div className="compare-layout">
         <div className="compare-inputs">
           <div className="shaft-selectors">
-            <ShaftSelector
-              label={t("currentShaft")}
-              selectedShaft={currentShaft}
-              onSelect={handleCurrentShaftSelect}
-              applicationFilter={applicationFilter}
-            />
+            <div className="current-shaft-block">
+              {applicationFilter === "driver" && (
+                <div className="current-source" role="group" aria-label={t("currentShaft")}>
+                  <button
+                    type="button"
+                    aria-pressed={currentSource === "stock"}
+                    onClick={() => handleCurrentSourceChange("stock")}
+                  >
+                    {t("stock.sourceStock")}
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={currentSource === "list"}
+                    onClick={() => handleCurrentSourceChange("list")}
+                  >
+                    {t("stock.sourceList")}
+                  </button>
+                </div>
+              )}
+              {applicationFilter === "driver" && currentSource === "stock" ? (
+                <StockShaftPicker
+                  label={t("currentShaft")}
+                  selectedShaft={currentShaft}
+                  onSelect={handleCurrentShaftSelect}
+                />
+              ) : (
+                <ShaftSelector
+                  label={t("currentShaft")}
+                  selectedShaft={currentShaft}
+                  onSelect={handleCurrentShaftSelect}
+                  applicationFilter={applicationFilter}
+                />
+              )}
+            </div>
             <div className="selector-arrow">→</div>
             <ShaftSelector
               label={t("targetShaft")}
@@ -388,13 +405,8 @@ export default function ShaftCompare() {
               {inputMode === "shot" ? t("modes.shotDescription") : t("modes.clubDescription")}
             </p>
 
-            <div className="calibration-panel">
-              <div className="calibration-header">
-                <h4>{t("calibration.title")}</h4>
-                <button className="btn btn-sm btn-secondary" onClick={resetCalibration}>
-                  {t("calibration.reset")}
-                </button>
-              </div>
+            <details className="calibration-panel">
+              <summary>{t("calibration.title")}</summary>
               <p>{t("calibration.subtitle")}</p>
 
               <div className="calibration-grid">
@@ -488,7 +500,10 @@ export default function ShaftCompare() {
                   />
                 </label>
               </div>
-            </div>
+              <button className="btn btn-sm btn-secondary" onClick={resetCalibration}>
+                {t("calibration.reset")}
+              </button>
+            </details>
 
             {inputMode === "shot" ? (
               <>
@@ -732,7 +747,7 @@ export default function ShaftCompare() {
               <ComparisonResults result={result} isMetric={isMetric} />
               <div className="trajectory-section">
                 <h3>{t("trajectoryComparison")}</h3>
-                <Suspense fallback={<div className="dual-trajectory-fallback">Loading 3D comparison...</div>}>
+                <Suspense fallback={<div className="dual-trajectory-fallback">{t("quality.loadingComparison")}</div>}>
                   <DualTrajectoryCanvas
                     currentResult={trajectories.current}
                     targetResult={trajectories.target}

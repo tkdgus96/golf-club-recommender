@@ -1,6 +1,76 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("Golf Club Recommender UI", () => {
+  test("quick fit results show two setup cards with intent + scenario controls", async ({
+    page,
+  }) => {
+    await page.goto("/quiz?mode=quick");
+    await expect(page.locator(".quiz-page")).toBeVisible();
+
+    for (let i = 0; i < 8; i++) {
+      if (page.url().endsWith("/results")) break;
+
+      const quizStep = page.locator(".quiz-step").first();
+      await expect(quizStep).toBeVisible();
+
+      const optionGroups = quizStep.locator(".quiz-options");
+      const groupCount = await optionGroups.count();
+      for (let groupIndex = 0; groupIndex < groupCount; groupIndex++) {
+        const firstOption = optionGroups.nth(groupIndex).locator(".quiz-option").first();
+        if (await firstOption.count()) {
+          await firstOption.click();
+        }
+      }
+
+      const nextButton = page.locator(".quiz-nav .btn.btn-primary");
+      await expect(nextButton).toBeEnabled();
+      await nextButton.click();
+      await page.waitForTimeout(250);
+    }
+
+    await expect(page).toHaveURL(/\/results$/);
+    await expect(page.locator(".quickfit-results")).toBeVisible();
+    await expect(page.locator(".setup-plan-card")).toHaveCount(2);
+    await expect(page.locator(".intent-slider")).toBeVisible();
+    await expect(page.locator(".scenario-chip")).toHaveCount(4);
+
+    await page.locator(".scenario-chip", { hasText: "Crosswind" }).click();
+    await page.locator(".intent-slider").evaluate((node) => {
+      const input = node as HTMLInputElement;
+      input.value = "80";
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+      input.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+
+    await expect(page.locator(".setup-plan-card").first()).toContainText(/Carry|Strokes Gained/);
+
+    await page.locator("a.nav-link[href='/catalog']").first().click();
+    await expect(page).toHaveURL(/\/catalog$/);
+    await expect(page.locator(".catalog-page")).toBeVisible();
+  });
+
+  test("quiz tab navigation remains responsive when switching to another tab", async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    page.on("console", (msg) => {
+      if (msg.type() === "error") {
+        consoleErrors.push(msg.text());
+      }
+    });
+
+    await page.goto("/quiz");
+    await expect(page.getByRole("heading", { level: 1, name: /Find Your Perfect Clubs/i })).toBeVisible();
+
+    await page.getByRole("link", { name: /Catalog/i }).first().click();
+    await expect(page).toHaveURL(/\/catalog$/);
+    await expect(page.getByRole("heading", { level: 1, name: /Golf Club Catalog/i })).toBeVisible();
+
+    expect(
+      consoleErrors.some((line) => line.includes("Maximum update depth exceeded"))
+    ).toBeFalsy();
+  });
+
   test("home page renders and can enter the quiz flow", async ({ page }) => {
     await page.goto("/");
 

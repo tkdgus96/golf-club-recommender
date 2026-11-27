@@ -1,52 +1,84 @@
 {
   "hero": {
     "title": "나에게 딱 맞는 골프 클럽 찾기",
-    "subtitle": "실력, 스윙, 선호도에 맞춘 맞춤형 클럽 추천을 받아보세요",
+    "subtitle": "실력, 스윙, 취향에 맞는 클럽을 추천해 드립니다",
     "cta": "추천 받기",
-    "resumeCta": "Resume Quiz",
-    "lastSession": "Last completed fitting: {{date}}"
+    "resumeCta": "이어서 하기",
+    "lastSession": "최근 피팅 완료: {{date}}",
+    "quickFitCta": "빠른 피팅 (60초)",
+    "eyebrow": "내 스윙 데이터로 하는 클럽 피팅"
   },
   "features": {
-    "title": "왜 골프클럽 파인더를 사용해야 할까요?",
+    "title": "골프클럽 파인더를 쓰는 이유",
     "personalized": {
       "title": "맞춤형 추천",
-      "description": "실력, 스윙 스피드, 목표를 분석하여 최적의 클럽을 추천합니다."
+      "description": "실력, 스윙 스피드, 목표를 분석해 가장 잘 맞는 클럽을 찾아 드립니다."
     },
     "comprehensive": {
-      "title": "방대한 데이터베이스",
-      "description": "테일러메이드, 캘러웨이, 타이틀리스트, 핑 등 60개 이상의 클럽을 비교하세요."
+      "title": "폭넓은 클럽 데이터",
+      "description": "테일러메이드, 캘러웨이, 타이틀리스트, 핑 등 주요 브랜드 클럽 60종 이상을 살펴볼 수 있습니다."
     },
     "expert": {
       "title": "전문가 수준의 분석",
-      "description": "각 추천에는 해당 클럽이 적합한 이유가 상세히 설명됩니다."
+      "description": "추천마다 그 클럽이 왜 맞는지 이유를 자세히 알려 드립니다."
     }
   },
   "howItWorks": {
     "title": "이용 방법",
     "step1": {
       "number": "1",
-      "title": "퀴즈 풀기",
-      "description": "게임 스타일, 선호도, 예산에 대한 몇 가지 질문에 답하세요."
+      "title": "질문에 답하기",
+      "description": "플레이 스타일, 취향, 예산을 묻는 몇 가지 질문에 답합니다."
     },
     "step2": {
       "number": "2",
-      "title": "매칭 받기",
-      "description": "알고리즘이 모든 클럽을 분석하여 최적의 조합을 찾습니다."
+      "title": "클럽 매칭",
+      "description": "모든 클럽을 내 프로필과 비교해 점수를 매기고 가장 잘 맞는 클럽을 찾습니다."
     },
     "step3": {
       "number": "3",
-      "title": "검토 및 선택",
-      "description": "점수, 추천 이유, 총 비용과 함께 맞춤 세트를 확인하세요."
+      "title": "확인하고 선택",
+      "description": "점수, 추천 이유, 총 비용과 함께 추천 세트를 확인합니다."
     }
   },
   "heroVariants": {
     "guided": {
-      "title": "Build A Precision Bag Setup",
-      "subtitle": "Take the full guided flow for confidence-scored club and shaft recommendations."
+      "title": "정밀하게 맞추는 클럽 구성",
+      "subtitle": "전체 질문에 답하고 신뢰도 점수가 붙은 클럽·샤프트 추천을 받아 보세요."
     },
     "express": {
-      "title": "Express Fitting In Minutes",
-      "subtitle": "Start in fast mode with fewer decisions, then refine with simulator and comparison tools."
+      "title": "몇 분이면 끝나는 빠른 피팅",
+      "subtitle": "질문을 줄인 빠른 모드로 시작하고, 시뮬레이터와 비교 도구로 다듬어 보세요."
+    }
+  },
+  "retention": {
+    "resumeTitle": "피팅 이어서 하기",
+    "resumeDescription": "작성하던 답변을 저장해 두었습니다. 마저 끝내고 이번 시즌 추천을 받아 보세요.",
+    "refitTitle": "다시 피팅할 때입니다",
+    "refitDescription": "마지막 피팅 이후 {{days}}일이 지났습니다.",
+    "dispersionTitle": "좌우 편차 다시 확인",
+    "dispersionDescription": "마지막으로 샤프트를 비교한 지 {{days}}일 지났습니다."
+  },
+  "tools": {
+    "fitting": {
+      "name": "클럽 피팅",
+      "description": "몇 가지 질문에 답하면 스윙에 맞는 클럽 구성을 추천합니다."
+    },
+    "catalog": {
+      "name": "클럽 카탈로그",
+      "description": "종류, 브랜드, 실력, 가격으로 모든 클럽을 찾아봅니다."
+    },
+    "shafts": {
+      "name": "샤프트 피팅",
+      "description": "템포에 맞는 강도, 무게, 탄도 특성을 찾습니다."
+    },
+    "simulator": {
+      "name": "볼 비행 시뮬레이터",
+      "description": "발사 조건을 넣고 캐리, 최고 높이, 휘는 정도를 3D로 봅니다."
+    },
+    "compare": {
+      "name": "샤프트 비교",
+      "description": "샤프트 두 개를 나란히 놓고 샷이 어떻게 달라지는지 봅니다."
     }
   }
 }

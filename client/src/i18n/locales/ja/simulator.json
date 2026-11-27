@@ -1,48 +1,106 @@
 {
-  "title": "ボール飛行シミュレーター",
-  "subtitle": "3Dボール飛行シミュレーターでショットの軌跡を可視化",
+  "title": "弾道シミュレーター",
+  "subtitle": "3Dの弾道シミュレーターでショットの軌道を確認できます",
   "inputs": {
-    "title": "ショットパラメーター",
+    "title": "ショット条件",
     "ballSpeed": "ボールスピード",
-    "clubSpeed": "クラブスピード",
+    "clubSpeed": "ヘッドスピード",
     "launchAngle": "打ち出し角",
     "clubFaceAngle": "フェース角",
-    "clubPathAngle": "クラブパス角",
+    "clubPathAngle": "クラブパス",
     "backspin": "バックスピン",
     "closed": "クローズ",
     "open": "オープン",
     "inToOut": "インサイドアウト",
-    "outToIn": "アウトサイドイン"
+    "outToIn": "アウトサイドイン",
+    "smashFactor": "ミート率"
   },
   "buttons": {
-    "simulate": "ショットをシミュレート",
-    "reset": "リセット"
+    "simulate": "シミュレーション実行",
+    "reset": "リセット",
+    "replay": "リプレイ"
   },
   "results": {
     "title": "ショット結果",
-    "empty": "パラメーターを調整してシミュレートボタンをクリックしてください",
-    "carry": "キャリー距離",
-    "total": "トータル距離",
+    "empty": "ショット条件を調整して「シミュレーション実行」を押してください",
+    "carry": "キャリー",
+    "total": "トータル飛距離",
     "maxHeight": "最高到達点",
-    "landingAngle": "着地角度",
-    "offline": "オフライン",
-    "flightTime": "飛行時間",
+    "landingAngle": "落下角度",
+    "offline": "左右ブレ",
+    "flightTime": "滞空時間",
     "left": "左",
     "right": "右",
-    "straight": "ストレート"
+    "straight": "センター",
+    "statusShot": "直近のショット",
+    "statusPreview": "予測",
+    "apex": "最高到達点",
+    "carryShort": "キャリー",
+    "spinAxis": "スピン軸",
+    "totalSpin": "総スピン量",
+    "sideSpin": "サイドスピン",
+    "roll": "ラン",
+    "landingSpeed": "落下速度"
   },
   "units": {
     "mph": "mph",
     "kph": "km/h",
     "ms": "m/s",
-    "yards": "ヤード",
+    "yards": "yd",
     "meters": "m",
     "seconds": "秒"
   },
   "quality": {
-    "ultra": "Renderer: Ultra",
-    "balanced": "Renderer: Balanced",
-    "safe": "Renderer: Safe",
-    "fallback": "3D preview switched to compatibility mode due to a WebGL issue."
+    "ultra": "描画品質: 最高",
+    "balanced": "描画品質: バランス",
+    "safe": "描画品質: セーフモード",
+    "fallback": "WebGLの問題により、3Dプレビューを互換モードに切り替えました。",
+    "loadingScene": "3Dシーンを読み込み中..."
+  },
+  "fallback": {
+    "title": "3Dシミュレーターを利用できません",
+    "message": "この端末ではWebGLを初期化できませんでした。"
+  },
+  "camera": {
+    "label": "カメラ視点",
+    "tee": "ティー後方",
+    "side": "横",
+    "top": "真上",
+    "overview": "全体"
+  },
+  "conditions": {
+    "title": "コンディション",
+    "calm": "無風",
+    "windSpeed": "風速",
+    "windDirection": "風向",
+    "windHelp": "円の上がターゲット方向です。矢印は風が吹いていく向きを示します。",
+    "altitude": "標高",
+    "temperature": "気温",
+    "firmness": "フェアウェイの硬さ",
+    "firmnessOptions": {
+      "soft": "柔らかい",
+      "normal": "普通",
+      "firm": "硬い"
+    },
+    "wind": {
+      "head": "アゲンスト",
+      "headLeft": "左からのアゲンスト",
+      "left": "左からの横風",
+      "tailLeft": "左からのフォロー",
+      "tail": "フォロー",
+      "tailRight": "右からのフォロー",
+      "right": "右からの横風",
+      "headRight": "右からのアゲンスト"
+    }
+  },
+  "dispersion": {
+    "show": "左右ブレの分布を表示",
+    "level": "プレーヤーレベル",
+    "levels": {
+      "tour": "ツアープロ",
+      "low": "ローハンディ",
+      "mid": "ミドルハンディ",
+      "high": "ハイハンディ"
+    }
   }
 }

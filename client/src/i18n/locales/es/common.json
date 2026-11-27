@@ -2,19 +2,19 @@
   "nav": {
     "logo": "GolfClub Finder",
     "home": "Inicio",
-    "quiz": "Obtener Recomendaciones",
-    "catalog": "Explorar Palos",
-    "shafts": "Ajuste de Varilla",
+    "quiz": "Test",
+    "catalog": "Catálogo",
+    "shafts": "Varillas",
     "simulator": "Simulador",
     "compare": "Comparar",
-    "results": "View Results",
-    "myFits": "My Fits",
-    "coach": "Coach"
+    "results": "Ver resultados",
+    "myFits": "Mis fittings",
+    "coach": "Entrenador"
   },
   "footer": {
-    "copyright": "GolfClub Finder. Ayudándote a encontrar los palos perfectos.",
-    "disclaimer": "Los precios y la disponibilidad pueden variar. Consulte con distribuidores autorizados.",
-    "privacy": "Data & Privacy"
+    "copyright": "GolfClub Finder. Te ayudamos a encontrar los palos perfectos.",
+    "disclaimer": "Los precios y la disponibilidad pueden variar. Consulta siempre con distribuidores autorizados.",
+    "privacy": "Datos y privacidad"
   },
   "buttons": {
     "back": "Atrás",
@@ -22,17 +22,17 @@
     "submit": "Enviar",
     "search": "Buscar",
     "reset": "Restablecer",
-    "viewDetails": "Ver Detalles",
-    "startQuiz": "Iniciar Test",
-    "browseAll": "Ver Todos los Palos",
-    "backToResults": "Volver a Resultados",
-    "retakeQuiz": "Repetir Test"
+    "viewDetails": "Ver detalles",
+    "startQuiz": "Empezar test",
+    "browseAll": "Ver todos los palos",
+    "backToResults": "Volver a resultados",
+    "retakeQuiz": "Repetir test"
   },
   "clubTypes": {
     "driver": "Driver",
-    "fairway_wood": "Madera de Calle",
+    "fairway_wood": "Madera de calle",
     "hybrid": "Híbrido",
-    "iron_set": "Juego de Hierros",
+    "iron_set": "Juego de hierros",
     "wedge": "Wedge",
     "putter": "Putter"
   },
@@ -43,17 +43,17 @@
     "professional": "Profesional"
   },
   "shaftFlex": {
-    "ladies": "Damas",
-    "senior": "Senior",
+    "ladies": "Lady",
+    "senior": "Sénior",
     "regular": "Regular",
-    "stiff": "Rígido",
-    "extra_stiff": "Extra Rígido"
+    "stiff": "Rígida",
+    "extra_stiff": "Extra rígida"
   },
   "swingSpeed": {
-    "slow": "Lento",
-    "moderate": "Moderado",
-    "fast": "Rápido",
-    "very_fast": "Muy Rápido"
+    "slow": "Lenta",
+    "moderate": "Media",
+    "fast": "Rápida",
+    "very_fast": "Muy rápida"
   },
   "ratings": {
     "forgiveness": "Tolerancia",
@@ -65,16 +65,16 @@
     "brand": "Marca",
     "type": "Tipo",
     "loft": "Loft",
-    "shaftFlex": "Flexibilidad de Varilla",
-    "skillLevel": "Nivel de Habilidad",
-    "swingSpeed": "Velocidad de Swing",
+    "shaftFlex": "Flexión de la varilla",
+    "skillLevel": "Nivel de juego",
+    "swingSpeed": "Velocidad de swing",
     "all": "Todos",
     "noResults": "Sin resultados",
     "loading": "Cargando..."
   },
   "errors": {
     "clubNotFound": "Palo no encontrado",
-    "loadFailed": "Error al cargar datos",
+    "loadFailed": "No se pudieron cargar los datos",
     "generic": "Algo salió mal"
   },
   "units": {
@@ -89,35 +89,91 @@
     "ja": "日本語"
   },
   "trust": {
-    "confidence": "Confidence {{value}}%",
-    "source": "Source",
-    "updated": "Updated {{date}}",
-    "verify": "Verify"
+    "confidence": "Confianza {{value}}%",
+    "source": "Fuente",
+    "updated": "Actualizado el {{date}}",
+    "verify": "Verificar"
   },
   "myFits": {
-    "title": "My Fits",
-    "subtitle": "Saved bags, compare history, and your best fit performance.",
-    "bestBag": "Last Best Fit",
-    "openBag": "Open Bag",
-    "savedBags": "Saved Bags",
-    "noSavedBags": "No saved bags yet. Save one from your Results page.",
-    "remove": "Remove",
-    "compareHistory": "Compare History",
-    "noCompareHistory": "No comparison history yet.",
-    "clearHistory": "Clear History"
+    "title": "Mis fittings",
+    "subtitle": "Tus bolsas guardadas, el historial de comparaciones y tu mejor fitting.",
+    "bestBag": "Último mejor fitting",
+    "openBag": "Abrir bolsa",
+    "savedBags": "Bolsas guardadas",
+    "noSavedBags": "Aún no tienes bolsas guardadas. Guarda una desde la página de resultados.",
+    "remove": "Eliminar",
+    "compareHistory": "Historial de comparaciones",
+    "noCompareHistory": "Aún no hay comparaciones.",
+    "clearHistory": "Borrar historial"
   },
   "report": {
-    "notFound": "Shared report not found",
-    "notFoundHint": "This report link may have expired or was created on another device."
+    "notFound": "No se encontró el informe compartido",
+    "notFoundHint": "Puede que el enlace haya caducado o que el informe se creara en otro dispositivo."
   },
   "commerce": {
-    "title": "Retail Offers",
-    "bundleTitle": "Bundle Pricing",
-    "bestBundle": "Best total: {{retailer}} (${{total}})",
-    "buy": "Buy",
-    "inStock": "In Stock",
-    "limited": "Limited",
-    "out": "Out",
-    "partial": "Partial Stock"
+    "title": "Ofertas de tiendas",
+    "bundleTitle": "Precio del conjunto",
+    "bestBundle": "Mejor total: {{retailer}} (${{total}})",
+    "buy": "Comprar",
+    "inStock": "En stock",
+    "limited": "Pocas unidades",
+    "out": "Agotado",
+    "partial": "Stock parcial"
+  },
+  "coach": {
+    "title": "Espacio del entrenador",
+    "subtitle": "Panel de fitting para varios jugadores, con notas y comparación de la bolsa antes y después.",
+    "players": "Jugadores",
+    "fields": {
+      "playerName": "Nombre del jugador",
+      "email": "Correo",
+      "handicap": "Hándicap",
+      "beforeBag": "Bolsa antes",
+      "afterBag": "Bolsa después",
+      "notes": "Notas"
+    },
+    "actions": {
+      "addPlayer": "Añadir jugador",
+      "removePlayer": "Eliminar jugador",
+      "selectOption": "Seleccionar",
+      "exportPdf": "Exportar PDF con tu marca"
+    },
+    "empty": {
+      "noEmail": "Sin correo",
+      "selectPlayer": "Selecciona un jugador",
+      "manageHint": "Añade o selecciona un jugador para gestionar sus notas y resultados de fitting."
+    },
+    "comparison": {
+      "title": "Antes y después",
+      "before": "Antes",
+      "after": "Después",
+      "priceDelta": "Diferencia de precio",
+      "confidenceDelta": "Diferencia de confianza"
+    }
+  },
+  "privacy": {
+    "title": "Datos y privacidad",
+    "subtitle": "Controla tus datos locales: expórtalos o elimínalos cuando quieras.",
+    "policyTitle": "Política de privacidad (MVP)",
+    "body": {
+      "p1": "Esta app guarda en tu dispositivo perfiles de fitting, informes, analíticas de experimentos e historial de comparaciones para personalizar las recomendaciones y mejorar el producto.",
+      "p2": "Categorías de datos: datos de tu perfil, recomendaciones generadas, métricas de comparación, informes compartidos (opcional) y eventos anónimos de uso.",
+      "p3": "Puedes exportar o eliminar estos datos en cualquier momento desde esta página. Al eliminarlos, todos los registros locales se borran de inmediato."
+    },
+    "actions": {
+      "export": "Exportar mis datos",
+      "delete": "Eliminar mis datos"
+    },
+    "messages": {
+      "exported": "Datos exportados y descargados.",
+      "deleted": "Se eliminaron todos los datos locales. Recarga la página para empezar de cero."
+    }
+  },
+  "errorBoundary": {
+    "title": "Algo salió mal",
+    "description": "La app encontró un error inesperado. Se guardó un registro de diagnóstico local para investigarlo.",
+    "eventId": "ID del evento: {{id}}",
+    "reload": "Recargar la app",
+    "home": "Ir al inicio"
   }
 }

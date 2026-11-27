@@ -12,17 +12,20 @@
     "closed": "Closed",
     "open": "Open",
     "inToOut": "In-to-Out",
-    "outToIn": "Out-to-In"
+    "outToIn": "Out-to-In",
+    "smashFactor": "Smash factor"
   },
   "buttons": {
     "simulate": "Simulate Shot",
-    "reset": "Reset"
+    "reset": "Reset",
+    "replay": "Replay"
   },
   "quality": {
     "ultra": "Renderer: Ultra",
     "balanced": "Renderer: Balanced",
     "safe": "Renderer: Safe",
-    "fallback": "3D preview switched to compatibility mode due to a WebGL issue."
+    "fallback": "3D preview switched to compatibility mode due to a WebGL issue.",
+    "loadingScene": "Loading 3D scene..."
   },
   "results": {
     "title": "Shot Results",
@@ -35,7 +38,16 @@
     "flightTime": "Flight Time",
     "left": "Left",
     "right": "Right",
-    "straight": "Straight"
+    "straight": "Straight",
+    "statusShot": "Last shot",
+    "statusPreview": "Estimate",
+    "apex": "Apex",
+    "carryShort": "Carry",
+    "spinAxis": "Spin axis",
+    "totalSpin": "Total spin",
+    "sideSpin": "Side spin",
+    "roll": "Roll",
+    "landingSpeed": "Landing speed"
   },
   "units": {
     "mph": "mph",
@@ -44,5 +56,51 @@
     "yards": "yds",
     "meters": "m",
     "seconds": "s"
+  },
+  "fallback": {
+    "title": "3D simulator unavailable",
+    "message": "WebGL could not be initialized on this device."
+  },
+  "camera": {
+    "label": "Camera view",
+    "tee": "Tee",
+    "side": "Side",
+    "top": "Top",
+    "overview": "Overview"
+  },
+  "conditions": {
+    "title": "Conditions",
+    "calm": "Calm",
+    "windSpeed": "Wind speed",
+    "windDirection": "Wind direction",
+    "windHelp": "The top of the dial is the target line. The arrow shows where the wind blows.",
+    "altitude": "Altitude",
+    "temperature": "Temperature",
+    "firmness": "Fairway firmness",
+    "firmnessOptions": {
+      "soft": "Soft",
+      "normal": "Normal",
+      "firm": "Firm"
+    },
+    "wind": {
+      "head": "Headwind",
+      "headLeft": "Head, from left",
+      "left": "From the left",
+      "tailLeft": "Tail, from left",
+      "tail": "Tailwind",
+      "tailRight": "Tail, from right",
+      "right": "From the right",
+      "headRight": "Head, from right"
+    }
+  },
+  "dispersion": {
+    "show": "Show dispersion",
+    "level": "Player level",
+    "levels": {
+      "tour": "Tour pro",
+      "low": "Low handicap",
+      "mid": "Mid handicap",
+      "high": "High handicap"
+    }
   }
 }

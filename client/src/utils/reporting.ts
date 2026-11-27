@@ -39,6 +39,13 @@ export function buildFitterReportText(payload: FitterReportPayload): string {
   lines.push(`- Problem: ${payload.answers.problem || "n/a"}`);
   lines.push(`- Skill Level: ${payload.answers.skillLevel}`);
   lines.push(`- Swing Speed: ${payload.answers.swingSpeed}`);
+  lines.push(`- Current Club: ${payload.answers.currentClub || "n/a"}`);
+  if ((payload.answers.baselineCarry ?? 0) > 0) {
+    lines.push(`- Baseline Carry: ${payload.answers.baselineCarry} yd`);
+  }
+  if ((payload.answers.baselineDispersion ?? 0) > 0) {
+    lines.push(`- Baseline Dispersion: ${payload.answers.baselineDispersion} yd`);
+  }
   lines.push(`- Budget: $${payload.answers.budgetMin} - $${payload.answers.budgetMax}`);
   lines.push(`- Playing Frequency: ${payload.answers.playingFrequency}`);
   lines.push(

@@ -28,6 +28,11 @@ router.get("/", async (req: Request, res: Response) => {
       .orderBy("shaft.vendor", "ASC")
       .addOrderBy("shaft.title", "ASC");
 
+    // Stock shafts have their own endpoint and are not on the fitting chart
+    if (req.query.includeStock !== "true") {
+      qb.andWhere("shaft.isStock = false");
+    }
+
     if (vendor) {
       qb.andWhere("shaft.vendor = :vendor", { vendor });
     }
@@ -106,12 +111,33 @@ router.get("/", async (req: Request, res: Response) => {
   }
 });
 
+// GET /api/shafts/stock - Stock (OEM-supplied) driver shafts
+router.get("/stock", async (req: Request, res: Response) => {
+  try {
+    const qb = shaftRepo()
+      .createQueryBuilder("shaft")
+      .where("shaft.isStock = true")
+      .orderBy("shaft.stockOem", "ASC")
+      .addOrderBy("shaft.stockYear", "DESC")
+      .addOrderBy("shaft.stockFamily", "ASC")
+      .addOrderBy("shaft.title", "ASC");
+    if (req.query.market) {
+      qb.andWhere("shaft.stockMarket LIKE :market", { market: `%${req.query.market}%` });
+    }
+    res.json(await qb.getMany());
+  } catch (error) {
+    console.error("Error fetching stock shafts:", error);
+    res.status(500).json({ error: "Failed to fetch stock shafts" });
+  }
+});
+
 // GET /api/shafts/vendors - Get distinct vendors
 router.get("/vendors", async (_req: Request, res: Response) => {
   try {
     const vendors = await shaftRepo()
       .createQueryBuilder("shaft")
       .select("DISTINCT shaft.vendor", "vendor")
+      .where("shaft.isStock = false")
       .orderBy("shaft.vendor", "ASC")
       .getRawMany();
 
@@ -163,6 +189,7 @@ router.get("/flex-options", async (_req: Request, res: Response) => {
     const flexOptions = await shaftRepo()
       .createQueryBuilder("shaft")
       .select("DISTINCT shaft.flex", "flex")
+      .where("shaft.isStock = false")
       .orderBy("shaft.flex", "ASC")
       .getRawMany();
 

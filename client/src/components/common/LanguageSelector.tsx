@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { changeAppLanguage, getCurrentLanguage } from "../../i18n";
 
 const LANGUAGES = [
   { code: "en", label: "EN" },
@@ -12,13 +13,13 @@ export default function LanguageSelector() {
   const { i18n } = useTranslation();
 
   const handleChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-    i18n.changeLanguage(e.target.value);
+    void changeAppLanguage(e.target.value);
   };
 
   return (
     <select
       className="language-selector"
-      value={i18n.language?.substring(0, 2) || "en"}
+      value={i18n.resolvedLanguage?.substring(0, 2) || getCurrentLanguage()}
       onChange={handleChange}
       aria-label="Language"
     >

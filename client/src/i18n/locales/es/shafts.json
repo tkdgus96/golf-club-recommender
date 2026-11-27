@@ -1,26 +1,26 @@
 {
-  "title": "Ajuste de Varilla",
-  "subtitle": "Encuentra la varilla perfecta para tu swing usando nuestro gráfico interactivo",
-  "backToFitting": "Volver al Ajuste de Varilla",
+  "title": "Fitting de varillas",
+  "subtitle": "Encuentra la varilla ideal para tu swing con nuestro gráfico interactivo",
+  "backToFitting": "Volver al fitting de varillas",
   "filters": {
     "title": "Filtros",
     "vendor": "Fabricante",
-    "flex": "Flex",
+    "flex": "Flexión",
     "category": "Categoría",
     "weightRange": "Peso (g)",
     "min": "Mín",
     "max": "Máx",
-    "clearAll": "Limpiar Filtros"
+    "clearAll": "Borrar filtros"
   },
   "chart": {
-    "title": "Gráfico de Perfil de Varilla",
-    "xAxis": "Sensación (Rigidez de Punta)",
-    "yAxis": "Lanzamiento (Trayectoria)",
-    "soft": "Suave",
+    "title": "Gráfico de perfiles de varilla",
+    "xAxis": "Sensación (rigidez de la punta)",
+    "yAxis": "Lanzamiento (trayectoria)",
+    "soft": "Blanda",
     "firm": "Firme",
     "low": "Bajo",
     "high": "Alto",
-    "hint": "Haz clic en un punto de varilla para ver detalles"
+    "hint": "Haz clic en un punto para ver los detalles de la varilla"
   },
   "legend": {
     "title": "Categorías"
@@ -32,10 +32,10 @@
   },
   "specs": {
     "weight": "Peso",
-    "flex": "Flex",
+    "flex": "Flexión",
     "torque": "Torque",
     "tip": "Punta",
-    "butt": "Culata",
+    "butt": "Grip",
     "launch": "Lanzamiento",
     "spin": "Efecto"
   },
@@ -43,7 +43,7 @@
     "specifications": "Especificaciones",
     "characteristics": "Características",
     "description": "Descripción",
-    "upchargeNote": "Puede aplicar cargo adicional"
+    "upchargeNote": "Puede tener un recargo"
   },
   "errors": {
     "notFound": "Varilla no encontrada"
